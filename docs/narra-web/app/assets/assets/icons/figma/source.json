@@ -277,6 +277,47 @@
       "format": "SVG",
       "sha256": "f9d1dba29cfc56d0f512e905adf40fb6b9faaf533eaab3665f5639ebb16ffce2",
       "method": "Original browser Figma Export SVG; unchanged paths, mask and #B9A6F9 fill. Mini-player right action only; small status choice icon remains original."
+    },
+    "continue_series": {
+      "node": "2175:1584",
+      "source_file": "continue_menu.source.svg",
+      "source_sha256": "b15b0f40ddad82e8dba124709a8660e5167b236e58935aa0e863f1895e0f13d8",
+      "source_child_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_view_box": [
+        36,
+        32,
+        14,
+        14
+      ],
+      "sha256": "70184e08c998ba9c19e02cd847cb86e6ec56cbcbb7371d2c4c9554c9bd2d320e",
+      "derivation": "Unmodified original icon paths extracted from Figma native menu SVG; viewport only."
+    },
+    "continue_remove": {
+      "node": "2175:1584",
+      "source_file": "continue_menu.source.svg",
+      "source_sha256": "b15b0f40ddad82e8dba124709a8660e5167b236e58935aa0e863f1895e0f13d8",
+      "source_child_indices": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source_view_box": [
+        36,
+        79,
+        14,
+        14
+      ],
+      "sha256": "09a06439da97f919c2deb2abedbe417cd18908903982355ed4d889b686b05cf1",
+      "derivation": "Unmodified original icon paths extracted from Figma native menu SVG; viewport only."
     }
   }
 }
