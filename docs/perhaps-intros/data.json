@@ -115,42 +115,42 @@
   ],
   "caps": [
    {
-    "s": 28.5,
-    "e": 30.5,
+    "s": 28.35,
+    "e": 30.3,
     "who": "COLE",
     "en": "You benched me in the third period.",
     "zh": "第三节你把我按在了替补席上。"
    },
    {
-    "s": 30.72,
-    "e": 32.69,
+    "s": 30.45,
+    "e": 32.57,
     "who": "ME",
     "en": "You failed the concussion check.",
     "zh": "你脑震荡检查没过。"
    },
    {
-    "s": 35.1,
-    "e": 38.83,
+    "s": 35.62,
+    "e": 38.67,
     "who": "COLE",
     "en": "Ask me anything. Name, date... your number.",
     "zh": "随便问。名字、日期……你的电话。"
    },
    {
-    "s": 40.22,
-    "e": 42.31,
+    "s": 40.25,
+    "e": 42.13,
     "who": "COLE",
     "en": "Your pulse is faster than mine.",
     "zh": "你的心跳比我还快。"
    },
    {
-    "s": 44.12,
-    "e": 47.25,
+    "s": 44.0,
+    "e": 47.07,
     "who": "COLE",
     "en": "Clear me, doc. One drink, just us.",
     "zh": "批准我吧，医生。就喝一杯，就我们俩。"
    }
   ],
-  "cost": 442.0,
+  "cost": "",
   "poster": true
  },
  {
@@ -307,8 +307,8 @@
    "zh": "已读 11:42"
   },
   "hook": {
-   "en": "Your ex texted at 11:42 last night. Your boyfriend of three years read every word - and now he wants to watch you answer.",
-   "zh": "前任昨晚 11:42 发来消息。交往三年的男友一个字不落全看完了——现在他要看着你回。"
+   "en": "You come home with tulips, calling for him. He doesn't answer - he's holding your phone, and your ex texted at 11:42.",
+   "zh": "你抱着郁金香回家，喊他。他没应——他拿着你的手机，前任昨晚 11:42 发来了消息。"
   },
   "tags": [
    "established couple / jealousy",
@@ -332,42 +332,49 @@
   ],
   "caps": [
    {
-    "s": 10.26,
-    "e": 11.94,
+    "s": 1.16,
+    "e": 2.61,
+    "who": "ME",
+    "en": "Babe, I'm home!",
+    "zh": "亲爱的，我回来啦！"
+   },
+   {
+    "s": 7.56,
+    "e": 9.43,
     "who": "NOAH",
     "en": "You still have him saved as 'Home'.",
     "zh": "你还把他存成“家”。"
    },
    {
-    "s": 11.94,
-    "e": 13.31,
+    "s": 9.5,
+    "e": 10.97,
     "who": "ME",
     "en": "I didn't answer him.",
     "zh": "我没回他。"
    },
    {
-    "s": 15.1,
-    "e": 17.21,
+    "s": 12.48,
+    "e": 14.59,
     "who": "NOAH",
     "en": "I know. I read the whole thread.",
     "zh": "我知道。整段聊天我都看完了。"
    },
    {
-    "s": 18.82,
-    "e": 22.09,
+    "s": 16.12,
+    "e": 19.23,
     "who": "NOAH",
     "en": "Three years. I've never once asked for your password.",
     "zh": "三年了。我一次都没问过你的密码。"
    },
    {
-    "s": 25.9,
-    "e": 29.05,
+    "s": 23.66,
+    "e": 26.85,
     "who": "NOAH",
     "en": "So answer him. Right now. While I watch.",
     "zh": "那就回他。现在。当着我的面。"
    }
   ],
-  "cost": 394.0,
+  "cost": 164.0,
   "poster": true
  },
  {
