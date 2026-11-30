@@ -115,36 +115,36 @@
   ],
   "caps": [
    {
-    "s": 24.6,
-    "e": 26.62,
+    "s": 26.92,
+    "e": 28.58,
     "who": "COLE",
     "en": "You benched me in the third period.",
     "zh": "第三节你把我按在了替补席上。"
    },
    {
-    "s": 26.62,
-    "e": 28.41,
+    "s": 28.58,
+    "e": 30.59,
     "who": "ME",
     "en": "You failed the concussion check.",
     "zh": "你脑震荡检查没过。"
    },
    {
-    "s": 31.54,
-    "e": 35.11,
+    "s": 33.64,
+    "e": 37.27,
     "who": "COLE",
     "en": "Ask me anything. Name, date... your number.",
     "zh": "随便问。名字、日期……你的电话。"
    },
    {
-    "s": 36.98,
-    "e": 38.63,
+    "s": 39.12,
+    "e": 40.79,
     "who": "COLE",
     "en": "Your pulse is faster than mine.",
     "zh": "你的心跳比我还快。"
    },
    {
-    "s": 40.4,
-    "e": 43.47,
+    "s": 42.5,
+    "e": 45.63,
     "who": "COLE",
     "en": "Clear me, doc. One drink, just us.",
     "zh": "批准我吧，医生。就喝一杯，就我们俩。"
