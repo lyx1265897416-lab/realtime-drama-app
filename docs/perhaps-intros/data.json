@@ -255,7 +255,14 @@
   "him": {
    "name": "Rafe Kader",
    "age": 28,
-   "lib": []
+   "lib": [
+    2684,
+    2685,
+    2686,
+    2687,
+    2688,
+    2689
+   ]
   },
   "options": [
    {
@@ -269,35 +276,35 @@
   ],
   "caps": [
    {
-    "s": 8.6,
-    "e": 9.79,
+    "s": 8.12,
+    "e": 9.18,
     "who": "RAFE",
     "en": "Are you hurt?",
     "zh": "你受伤了吗？"
    },
    {
-    "s": 9.9,
-    "e": 11.71,
+    "s": 9.54,
+    "e": 11.04,
     "who": "ME",
     "en": "No. What's happening?",
     "zh": "没有。到底怎么了？"
    },
    {
-    "s": 13.78,
-    "e": 15.57,
+    "s": 13.12,
+    "e": 14.68,
     "who": "RAFE",
     "en": "Stay behind me. Don't let go.",
     "zh": "跟在我后面。别松手。"
    },
    {
-    "s": 27.58,
-    "e": 31.17,
+    "s": 29.58,
+    "e": 32.22,
     "who": "RAFE",
     "en": "When I say go, you run. Don't look back for me.",
     "zh": "我说走，你就跑。别回头找我。"
    }
   ],
-  "cost": 291.0,
+  "cost": 257.0,
   "poster": true
  },
  {
