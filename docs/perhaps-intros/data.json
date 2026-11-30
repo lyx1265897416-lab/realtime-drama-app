@@ -332,43 +332,43 @@
   ],
   "caps": [
    {
-    "s": 2.68,
-    "e": 4.07,
+    "s": 2.24,
+    "e": 3.75,
     "who": "ME",
     "en": "Babe, I'm home!",
     "zh": "亲爱的，我回来啦！"
    },
    {
-    "s": 15.54,
-    "e": 17.19,
+    "s": 10.64,
+    "e": 12.61,
     "who": "NOAH",
     "en": "You still have him saved as 'Home'.",
     "zh": "你还把他存成“家”。"
    },
    {
-    "s": 17.36,
-    "e": 18.83,
+    "s": 12.62,
+    "e": 14.13,
     "who": "ME",
     "en": "I didn't answer him.",
     "zh": "我没回他。"
    },
    {
-    "s": 20.12,
-    "e": 21.89,
+    "s": 15.66,
+    "e": 17.77,
     "who": "NOAH",
     "en": "I know. I read the whole thread.",
     "zh": "我知道。整段聊天我都看完了。"
    },
    {
-    "s": 25.02,
-    "e": 27.55,
+    "s": 19.28,
+    "e": 22.41,
     "who": "NOAH",
     "en": "Three years. I've never once asked for your password.",
     "zh": "三年了。我一次都没问过你的密码。"
    },
    {
-    "s": 29.38,
-    "e": 32.33,
+    "s": 26.28,
+    "e": 29.47,
     "who": "NOAH",
     "en": "So answer him. Right now. While I watch.",
     "zh": "那就回他。现在。当着我的面。"
