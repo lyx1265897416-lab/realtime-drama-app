@@ -90,8 +90,8 @@
    "zh": "受罚席"
   },
   "hook": {
-   "en": "He owns the ice. You benched him anyway. Now the arena is dark - and he can feel your pulse.",
-   "zh": "冰场是他的主场，你还是把他按上了替补席。现在全场熄灯——他摸到了你的心跳。"
+   "en": "He won the final for them. Then he walked into your medical room - and asked you to clear him.",
+   "zh": "他为全队拿下了决赛。然后他走进你的医务室——要你批准他。"
   },
   "tags": [
    "campus / sports romance",
@@ -109,48 +109,48 @@
     "zh": "放行他：“就一杯。喝完你继续坐冷板凳。”"
    },
    {
-    "en": "Slip past him into the locker room: \"Rules are rules, captain.\"",
-    "zh": "从他身边钻进更衣室：“守规矩，队长。”"
+    "en": "Sign \"NOT CLEARED\" on his chart and walk out: \"Rules are rules, captain.\"",
+    "zh": "在他的报告上签下“不予放行”，转身就走：“守规矩，队长。”"
    }
   ],
   "caps": [
    {
-    "s": 12.8,
-    "e": 14.4,
+    "s": 28.5,
+    "e": 30.5,
     "who": "COLE",
     "en": "You benched me in the third period.",
     "zh": "第三节你把我按在了替补席上。"
    },
    {
-    "s": 14.85,
-    "e": 16.61,
+    "s": 30.72,
+    "e": 32.69,
     "who": "ME",
     "en": "You failed the concussion check.",
     "zh": "你脑震荡检查没过。"
    },
    {
-    "s": 22.3,
-    "e": 26.09,
+    "s": 35.1,
+    "e": 38.83,
     "who": "COLE",
     "en": "Ask me anything. Name, date... your number.",
     "zh": "随便问。名字、日期……你的电话。"
    },
    {
-    "s": 27.53,
-    "e": 29.31,
+    "s": 40.22,
+    "e": 42.31,
     "who": "COLE",
     "en": "Your pulse is faster than mine.",
     "zh": "你的心跳比我还快。"
    },
    {
-    "s": 30.52,
-    "e": 33.23,
+    "s": 44.12,
+    "e": 47.25,
     "who": "COLE",
     "en": "Clear me, doc. One drink, just us.",
     "zh": "批准我吧，医生。就喝一杯，就我们俩。"
    }
   ],
-  "cost": 194.0,
+  "cost": 442.0,
   "poster": true
  },
  {
