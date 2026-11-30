@@ -1,0 +1,85 @@
+{
+  "id": "rafael",
+  "title": "这次，不是演的",
+  "lead": "Rafael Ortega · 同居三年的室友，昨晚假扮你男友，还吻了你",
+  "hook": "朋友六年，室友三年。昨晚他替你挡前任，假扮了一次男朋友，还有一个吻。今天早上他承认：临时的是身份，不是心意。你怎么回答，由你决定。",
+  "tags": [
+    "室友",
+    "假扮情侣",
+    "告白",
+    "第三视角"
+  ],
+  "genres": [
+    "Romance",
+    "Friends to lovers",
+    "Fake dating"
+  ],
+  "accent": "#c8743c",
+  "style": "real",
+  "cover": {
+    "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/rafael.jpg",
+    "md": "https://storage.googleapis.com/narra-pv-media/covers/rafael.jpg",
+    "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/rafael.jpg"
+  },
+  "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/rafael.jpg",
+  "stats": null,
+  "ep1": {
+    "title": "临时的只是身份",
+    "dur": 185.9,
+    "ready": true
+  },
+  "max_eps": 12,
+  "synopsis": "朋友六年，室友三年。他总把关心说得像顺手：多做的一份早餐，修好的灯，深夜接你回家的那趟车。昨晚为了替你挡住前任，他临时当了一回你的男朋友，还吻了你。今天早上，他没有拿玩笑岔开：“临时的是身份，不是心意。”这一次他没喝酒，你也没有。他说喜欢你有一阵子了，想正式约你。可你们还住在同一个屋檐下，冰箱上贴着共同的购物清单，钥匙丢在同一只碗里。答应他，暂缓，还是退回朋友？这一次，没有人在演。",
+  "cast": [
+    {
+      "key": "Rafael",
+      "name": "拉斐尔·奥尔特加",
+      "role": "老工业区定制摩托车店老板，你六年的朋友、三年的室友，今晨向你告白",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Rafael.jpg",
+      "voice": "James Gao",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Maya",
+      "name": "玛雅·柯林斯",
+      "role": "你和 Rafael 共同的大学朋友",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Maya.jpg",
+      "voice": "Yun",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Cole",
+      "name": "科尔·贝内特",
+      "role": "Rafael 的骑友，昨晚那间小酒吧的老板",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Cole.jpg",
+      "voice": "Adam Li",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Ryan",
+      "name": "瑞安·布莱克",
+      "role": "摩托车店学徒",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Ryan.jpg",
+      "voice": "Tung Wong",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "NARR",
+      "name": "旁白",
+      "role": "旁白",
+      "narr": true,
+      "avatar": null,
+      "voice": "Susan",
+      "quote": null,
+      "quote_audio": null
+    }
+  ]
+}

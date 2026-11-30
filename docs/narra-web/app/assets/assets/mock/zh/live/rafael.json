@@ -1,0 +1,112 @@
+{
+ "n": 2,
+ "kind": "live",
+ "title": "他没有松手",
+ "complete": true,
+ "lines": [
+  {
+   "i": 0,
+   "who": "NARR",
+   "text": "你的话音刚落，空气像是停了一拍。",
+   "url": "",
+   "dur": null,
+   "clip": "c07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 1,
+   "who": "Rafael",
+   "text": "你确定？说出口，就收不回去了。",
+   "url": "",
+   "dur": null,
+   "clip": "c08",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c08.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c08.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 2,
+   "who": "NARR",
+   "text": "他靠近了一点，声音压得很低。",
+   "url": "",
+   "dur": null,
+   "clip": "c09",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c09.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c09.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 3,
+   "who": "Rafael",
+   "text": "那就别后悔。",
+   "url": "",
+   "dur": null,
+   "clip": "c07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 4,
+   "who": "NARR",
+   "text": "远处传来脚步声，越来越近。",
+   "url": "",
+   "dur": null,
+   "clip": "c08",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c08.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c08.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 5,
+   "who": "Rafael",
+   "text": "跟我走，现在。",
+   "url": "",
+   "dur": null,
+   "clip": "c09",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c09.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c09.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 6,
+   "who": "NARR",
+   "text": "你只有一秒钟做决定。",
+   "url": "",
+   "dur": null,
+   "clip": "c07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  }
+ ],
+ "prompt": "他在等你的回答。",
+ "choices": [
+  "我跟你走。",
+  "我留下来。"
+ ],
+ "ending": false
+}

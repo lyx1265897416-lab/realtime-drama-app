@@ -1,0 +1,2721 @@
+{
+ "series": "magnus",
+ "n": 1,
+ "kind": "produced",
+ "title": "Ten Minutes to His Engagement",
+ "audio": "https://storage.googleapis.com/narra-pv-media/ep1/magnus.en.mp3",
+ "dur": 196.9,
+ "cues": [
+  {
+   "i": 0,
+   "s": 0.6,
+   "e": 11.91,
+   "who": "NARR",
+   "text": "The elevator doors slide open onto cold air and concrete. Your earpiece crackles. It's the wedding planner, frantic. The groom is missing, and the Thornes are asking for him.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.034,
+     0.39
+    ],
+    [
+     0.069,
+     0.78
+    ],
+    [
+     0.103,
+     1.17
+    ],
+    [
+     0.138,
+     1.56
+    ],
+    [
+     0.172,
+     1.95
+    ],
+    [
+     0.207,
+     2.34
+    ],
+    [
+     0.241,
+     2.73
+    ],
+    [
+     0.276,
+     3.12
+    ],
+    [
+     0.31,
+     3.51
+    ],
+    [
+     0.345,
+     3.9
+    ],
+    [
+     0.379,
+     4.29
+    ],
+    [
+     0.414,
+     4.68
+    ],
+    [
+     0.448,
+     5.07
+    ],
+    [
+     0.483,
+     5.46
+    ],
+    [
+     0.517,
+     5.85
+    ],
+    [
+     0.552,
+     6.24
+    ],
+    [
+     0.586,
+     6.63
+    ],
+    [
+     0.621,
+     7.02
+    ],
+    [
+     0.655,
+     7.41
+    ],
+    [
+     0.69,
+     7.8
+    ],
+    [
+     0.724,
+     8.19
+    ],
+    [
+     0.759,
+     8.58
+    ],
+    [
+     0.793,
+     8.97
+    ],
+    [
+     0.828,
+     9.36
+    ],
+    [
+     0.862,
+     9.75
+    ],
+    [
+     0.897,
+     10.14
+    ],
+    [
+     0.931,
+     10.53
+    ],
+    [
+     0.966,
+     10.92
+    ],
+    [
+     1.0,
+     11.31
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "s": 12.26,
+   "e": 16.68,
+   "who": "NARR",
+   "text": "Check the garage, she snaps. No groom, no photos. No photos, no pay.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.077,
+     0.34
+    ],
+    [
+     0.154,
+     0.68
+    ],
+    [
+     0.231,
+     1.02
+    ],
+    [
+     0.308,
+     1.36
+    ],
+    [
+     0.385,
+     1.7
+    ],
+    [
+     0.462,
+     2.04
+    ],
+    [
+     0.538,
+     2.38
+    ],
+    [
+     0.615,
+     2.72
+    ],
+    [
+     0.692,
+     3.06
+    ],
+    [
+     0.769,
+     3.4
+    ],
+    [
+     0.846,
+     3.74
+    ],
+    [
+     0.923,
+     4.08
+    ],
+    [
+     1.0,
+     4.42
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "s": 17.03,
+   "e": 28.73,
+   "who": "NARR",
+   "text": "So here you are on Level B2. Your camera strap bites into your shoulder. Your press badge swings against your chest. Overhead, the fluorescent tubes buzz, and one of them flickers.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.032,
+     0.38
+    ],
+    [
+     0.065,
+     0.75
+    ],
+    [
+     0.097,
+     1.13
+    ],
+    [
+     0.129,
+     1.51
+    ],
+    [
+     0.161,
+     1.89
+    ],
+    [
+     0.194,
+     2.26
+    ],
+    [
+     0.226,
+     2.64
+    ],
+    [
+     0.258,
+     3.02
+    ],
+    [
+     0.29,
+     3.4
+    ],
+    [
+     0.323,
+     3.77
+    ],
+    [
+     0.355,
+     4.15
+    ],
+    [
+     0.387,
+     4.53
+    ],
+    [
+     0.419,
+     4.91
+    ],
+    [
+     0.452,
+     5.28
+    ],
+    [
+     0.484,
+     5.66
+    ],
+    [
+     0.516,
+     6.04
+    ],
+    [
+     0.548,
+     6.42
+    ],
+    [
+     0.581,
+     6.79
+    ],
+    [
+     0.613,
+     7.17
+    ],
+    [
+     0.645,
+     7.55
+    ],
+    [
+     0.677,
+     7.93
+    ],
+    [
+     0.71,
+     8.3
+    ],
+    [
+     0.742,
+     8.68
+    ],
+    [
+     0.774,
+     9.06
+    ],
+    [
+     0.806,
+     9.44
+    ],
+    [
+     0.839,
+     9.81
+    ],
+    [
+     0.871,
+     10.19
+    ],
+    [
+     0.903,
+     10.57
+    ],
+    [
+     0.935,
+     10.95
+    ],
+    [
+     0.968,
+     11.32
+    ],
+    [
+     1.0,
+     11.7
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "s": 29.08,
+   "e": 38.77,
+   "who": "NARR",
+   "text": "Your footsteps echo down the rows of black cars. One sits longer and quieter than the rest. A Maybach. The engine is off and the back window is dark.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.034,
+     0.33
+    ],
+    [
+     0.069,
+     0.67
+    ],
+    [
+     0.103,
+     1.0
+    ],
+    [
+     0.138,
+     1.34
+    ],
+    [
+     0.172,
+     1.67
+    ],
+    [
+     0.207,
+     2.0
+    ],
+    [
+     0.241,
+     2.34
+    ],
+    [
+     0.276,
+     2.67
+    ],
+    [
+     0.31,
+     3.01
+    ],
+    [
+     0.345,
+     3.34
+    ],
+    [
+     0.379,
+     3.67
+    ],
+    [
+     0.414,
+     4.01
+    ],
+    [
+     0.448,
+     4.34
+    ],
+    [
+     0.483,
+     4.68
+    ],
+    [
+     0.517,
+     5.01
+    ],
+    [
+     0.552,
+     5.34
+    ],
+    [
+     0.586,
+     5.68
+    ],
+    [
+     0.621,
+     6.01
+    ],
+    [
+     0.655,
+     6.35
+    ],
+    [
+     0.69,
+     6.68
+    ],
+    [
+     0.724,
+     7.01
+    ],
+    [
+     0.759,
+     7.35
+    ],
+    [
+     0.793,
+     7.68
+    ],
+    [
+     0.828,
+     8.02
+    ],
+    [
+     0.862,
+     8.35
+    ],
+    [
+     0.897,
+     8.68
+    ],
+    [
+     0.931,
+     9.02
+    ],
+    [
+     0.966,
+     9.35
+    ],
+    [
+     1.0,
+     9.69
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "s": 39.12,
+   "e": 43.8,
+   "who": "NARR",
+   "text": "The earpiece crackles again. Find the groom. The announcement is in ten.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.39
+    ],
+    [
+     0.167,
+     0.78
+    ],
+    [
+     0.25,
+     1.17
+    ],
+    [
+     0.333,
+     1.56
+    ],
+    [
+     0.417,
+     1.95
+    ],
+    [
+     0.5,
+     2.34
+    ],
+    [
+     0.583,
+     2.73
+    ],
+    [
+     0.667,
+     3.12
+    ],
+    [
+     0.75,
+     3.51
+    ],
+    [
+     0.833,
+     3.9
+    ],
+    [
+     0.917,
+     4.29
+    ],
+    [
+     1.0,
+     4.68
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "s": 44.15,
+   "e": 50.19,
+   "who": "NARR",
+   "text": "You pass the rear door. Inside, someone draws a sharp breath, like a man torn out of a dream.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.053,
+     0.32
+    ],
+    [
+     0.105,
+     0.64
+    ],
+    [
+     0.158,
+     0.95
+    ],
+    [
+     0.211,
+     1.27
+    ],
+    [
+     0.263,
+     1.59
+    ],
+    [
+     0.316,
+     1.91
+    ],
+    [
+     0.368,
+     2.23
+    ],
+    [
+     0.421,
+     2.55
+    ],
+    [
+     0.474,
+     2.86
+    ],
+    [
+     0.526,
+     3.18
+    ],
+    [
+     0.579,
+     3.5
+    ],
+    [
+     0.632,
+     3.82
+    ],
+    [
+     0.684,
+     4.14
+    ],
+    [
+     0.737,
+     4.45
+    ],
+    [
+     0.789,
+     4.77
+    ],
+    [
+     0.842,
+     5.09
+    ],
+    [
+     0.895,
+     5.41
+    ],
+    [
+     0.947,
+     5.73
+    ],
+    [
+     1.0,
+     6.04
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "s": 50.54,
+   "e": 56.72,
+   "who": "NARR",
+   "text": "The door swings open. A hand closes around your wrist. It's warm and firm, and it doesn't hurt.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.056,
+     0.34
+    ],
+    [
+     0.111,
+     0.69
+    ],
+    [
+     0.167,
+     1.03
+    ],
+    [
+     0.222,
+     1.37
+    ],
+    [
+     0.278,
+     1.72
+    ],
+    [
+     0.333,
+     2.06
+    ],
+    [
+     0.389,
+     2.4
+    ],
+    [
+     0.444,
+     2.74
+    ],
+    [
+     0.5,
+     3.09
+    ],
+    [
+     0.556,
+     3.43
+    ],
+    [
+     0.611,
+     3.77
+    ],
+    [
+     0.667,
+     4.12
+    ],
+    [
+     0.722,
+     4.46
+    ],
+    [
+     0.778,
+     4.8
+    ],
+    [
+     0.833,
+     5.15
+    ],
+    [
+     0.889,
+     5.49
+    ],
+    [
+     0.944,
+     5.83
+    ],
+    [
+     1.0,
+     6.17
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "s": 57.07,
+   "e": 58.67,
+   "who": "Magnus",
+   "text": "[low] Don't move.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.333,
+     0.53
+    ],
+    [
+     0.667,
+     1.07
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "s": 59.02,
+   "e": 73.64,
+   "who": "NARR",
+   "text": "He's tall, taller than he looked in the portraits upstairs. His dark hair is pushed back, with a few strands loose across his forehead. Stubble shadows a hard jaw. He breathes in slowly, as if he's tasting the air around you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.024,
+     0.36
+    ],
+    [
+     0.049,
+     0.71
+    ],
+    [
+     0.073,
+     1.07
+    ],
+    [
+     0.098,
+     1.43
+    ],
+    [
+     0.122,
+     1.78
+    ],
+    [
+     0.146,
+     2.14
+    ],
+    [
+     0.171,
+     2.5
+    ],
+    [
+     0.195,
+     2.85
+    ],
+    [
+     0.22,
+     3.21
+    ],
+    [
+     0.244,
+     3.57
+    ],
+    [
+     0.268,
+     3.92
+    ],
+    [
+     0.293,
+     4.28
+    ],
+    [
+     0.317,
+     4.64
+    ],
+    [
+     0.341,
+     4.99
+    ],
+    [
+     0.366,
+     5.35
+    ],
+    [
+     0.39,
+     5.71
+    ],
+    [
+     0.415,
+     6.06
+    ],
+    [
+     0.439,
+     6.42
+    ],
+    [
+     0.463,
+     6.78
+    ],
+    [
+     0.488,
+     7.13
+    ],
+    [
+     0.512,
+     7.49
+    ],
+    [
+     0.537,
+     7.85
+    ],
+    [
+     0.561,
+     8.2
+    ],
+    [
+     0.585,
+     8.56
+    ],
+    [
+     0.61,
+     8.92
+    ],
+    [
+     0.634,
+     9.27
+    ],
+    [
+     0.659,
+     9.63
+    ],
+    [
+     0.683,
+     9.99
+    ],
+    [
+     0.707,
+     10.34
+    ],
+    [
+     0.732,
+     10.7
+    ],
+    [
+     0.756,
+     11.06
+    ],
+    [
+     0.78,
+     11.41
+    ],
+    [
+     0.805,
+     11.77
+    ],
+    [
+     0.829,
+     12.13
+    ],
+    [
+     0.854,
+     12.48
+    ],
+    [
+     0.878,
+     12.84
+    ],
+    [
+     0.902,
+     13.2
+    ],
+    [
+     0.927,
+     13.55
+    ],
+    [
+     0.951,
+     13.91
+    ],
+    [
+     0.976,
+     14.27
+    ],
+    [
+     1.0,
+     14.62
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "s": 73.99,
+   "e": 80.3,
+   "who": "NARR",
+   "text": "Then you see his eyes. A second ago they were brown. You're sure of it. Now they're burning gold.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.053,
+     0.33
+    ],
+    [
+     0.105,
+     0.66
+    ],
+    [
+     0.158,
+     1.0
+    ],
+    [
+     0.211,
+     1.33
+    ],
+    [
+     0.263,
+     1.66
+    ],
+    [
+     0.316,
+     1.99
+    ],
+    [
+     0.368,
+     2.32
+    ],
+    [
+     0.421,
+     2.65
+    ],
+    [
+     0.474,
+     2.99
+    ],
+    [
+     0.526,
+     3.32
+    ],
+    [
+     0.579,
+     3.65
+    ],
+    [
+     0.632,
+     3.98
+    ],
+    [
+     0.684,
+     4.31
+    ],
+    [
+     0.737,
+     4.65
+    ],
+    [
+     0.789,
+     4.98
+    ],
+    [
+     0.842,
+     5.31
+    ],
+    [
+     0.895,
+     5.64
+    ],
+    [
+     0.947,
+     5.97
+    ],
+    [
+     1.0,
+     6.31
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "s": 80.65,
+   "e": 82.25,
+   "who": "Magnus",
+   "text": "Tell me...",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 11,
+   "s": 82.6,
+   "e": 84.2,
+   "who": "Magnus",
+   "text": "Where did you come from?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.32
+    ],
+    [
+     0.4,
+     0.64
+    ],
+    [
+     0.6,
+     0.96
+    ],
+    [
+     0.8,
+     1.28
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 12,
+   "s": 84.55,
+   "e": 89.49,
+   "who": "NARR",
+   "text": "You tell him you came from upstairs, from the party. You tell him to let go.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.31
+    ],
+    [
+     0.125,
+     0.62
+    ],
+    [
+     0.188,
+     0.93
+    ],
+    [
+     0.25,
+     1.24
+    ],
+    [
+     0.312,
+     1.54
+    ],
+    [
+     0.375,
+     1.85
+    ],
+    [
+     0.438,
+     2.16
+    ],
+    [
+     0.5,
+     2.47
+    ],
+    [
+     0.562,
+     2.78
+    ],
+    [
+     0.625,
+     3.09
+    ],
+    [
+     0.688,
+     3.4
+    ],
+    [
+     0.75,
+     3.71
+    ],
+    [
+     0.812,
+     4.01
+    ],
+    [
+     0.875,
+     4.32
+    ],
+    [
+     0.938,
+     4.63
+    ],
+    [
+     1.0,
+     4.94
+    ]
+   ]
+  },
+  {
+   "i": 13,
+   "s": 89.84,
+   "e": 95.1,
+   "who": "NARR",
+   "text": "His grip eases, but he doesn't let go. His gaze drops to the badge on your chest.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.059,
+     0.31
+    ],
+    [
+     0.118,
+     0.62
+    ],
+    [
+     0.176,
+     0.93
+    ],
+    [
+     0.235,
+     1.24
+    ],
+    [
+     0.294,
+     1.55
+    ],
+    [
+     0.353,
+     1.86
+    ],
+    [
+     0.412,
+     2.17
+    ],
+    [
+     0.471,
+     2.48
+    ],
+    [
+     0.529,
+     2.79
+    ],
+    [
+     0.588,
+     3.1
+    ],
+    [
+     0.647,
+     3.41
+    ],
+    [
+     0.706,
+     3.72
+    ],
+    [
+     0.765,
+     4.03
+    ],
+    [
+     0.824,
+     4.34
+    ],
+    [
+     0.882,
+     4.65
+    ],
+    [
+     0.941,
+     4.96
+    ],
+    [
+     1.0,
+     5.27
+    ]
+   ]
+  },
+  {
+   "i": 14,
+   "s": 95.45,
+   "e": 97.05,
+   "who": "Magnus",
+   "text": "The photographer.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 15,
+   "s": 97.4,
+   "e": 99.42,
+   "who": "Magnus",
+   "text": "They sent you down here for me.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.29
+    ],
+    [
+     0.286,
+     0.58
+    ],
+    [
+     0.429,
+     0.86
+    ],
+    [
+     0.571,
+     1.15
+    ],
+    [
+     0.714,
+     1.44
+    ],
+    [
+     0.857,
+     1.73
+    ],
+    [
+     1.0,
+     2.02
+    ]
+   ]
+  },
+  {
+   "i": 16,
+   "s": 99.77,
+   "e": 110.62,
+   "who": "NARR",
+   "text": "You tell him the planner wants the groom, and the announcement is in ten minutes. Standing this close, you finally understand whose engagement you were hired to shoot.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.036,
+     0.39
+    ],
+    [
+     0.071,
+     0.78
+    ],
+    [
+     0.107,
+     1.16
+    ],
+    [
+     0.143,
+     1.55
+    ],
+    [
+     0.179,
+     1.94
+    ],
+    [
+     0.214,
+     2.33
+    ],
+    [
+     0.25,
+     2.71
+    ],
+    [
+     0.286,
+     3.1
+    ],
+    [
+     0.321,
+     3.49
+    ],
+    [
+     0.357,
+     3.88
+    ],
+    [
+     0.393,
+     4.26
+    ],
+    [
+     0.429,
+     4.65
+    ],
+    [
+     0.464,
+     5.04
+    ],
+    [
+     0.5,
+     5.43
+    ],
+    [
+     0.536,
+     5.82
+    ],
+    [
+     0.571,
+     6.2
+    ],
+    [
+     0.607,
+     6.59
+    ],
+    [
+     0.643,
+     6.98
+    ],
+    [
+     0.679,
+     7.37
+    ],
+    [
+     0.714,
+     7.75
+    ],
+    [
+     0.75,
+     8.14
+    ],
+    [
+     0.786,
+     8.53
+    ],
+    [
+     0.821,
+     8.92
+    ],
+    [
+     0.857,
+     9.3
+    ],
+    [
+     0.893,
+     9.69
+    ],
+    [
+     0.929,
+     10.08
+    ],
+    [
+     0.964,
+     10.47
+    ],
+    [
+     1.0,
+     10.86
+    ]
+   ]
+  },
+  {
+   "i": 17,
+   "s": 110.97,
+   "e": 112.57,
+   "who": "Magnus",
+   "text": "Give me the camera.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.75,
+     1.2
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 18,
+   "s": 112.92,
+   "e": 115.26,
+   "who": "NARR",
+   "text": "You hold it tighter and ask him why.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.29
+    ],
+    [
+     0.25,
+     0.58
+    ],
+    [
+     0.375,
+     0.88
+    ],
+    [
+     0.5,
+     1.17
+    ],
+    [
+     0.625,
+     1.46
+    ],
+    [
+     0.75,
+     1.75
+    ],
+    [
+     0.875,
+     2.05
+    ],
+    [
+     1.0,
+     2.34
+    ]
+   ]
+  },
+  {
+   "i": 19,
+   "s": 115.61,
+   "e": 117.76,
+   "who": "Magnus",
+   "text": "Because no one sees me like this.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.31
+    ],
+    [
+     0.286,
+     0.61
+    ],
+    [
+     0.429,
+     0.92
+    ],
+    [
+     0.571,
+     1.23
+    ],
+    [
+     0.714,
+     1.53
+    ],
+    [
+     0.857,
+     1.84
+    ],
+    [
+     1.0,
+     2.15
+    ]
+   ]
+  },
+  {
+   "i": 20,
+   "s": 118.11,
+   "e": 125.0,
+   "who": "NARR",
+   "text": "His phone buzzes on the leather seat behind him. He answers it on speaker without taking his eyes off you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.05,
+     0.34
+    ],
+    [
+     0.1,
+     0.69
+    ],
+    [
+     0.15,
+     1.03
+    ],
+    [
+     0.2,
+     1.38
+    ],
+    [
+     0.25,
+     1.72
+    ],
+    [
+     0.3,
+     2.07
+    ],
+    [
+     0.35,
+     2.41
+    ],
+    [
+     0.4,
+     2.76
+    ],
+    [
+     0.45,
+     3.1
+    ],
+    [
+     0.5,
+     3.45
+    ],
+    [
+     0.55,
+     3.79
+    ],
+    [
+     0.6,
+     4.13
+    ],
+    [
+     0.65,
+     4.48
+    ],
+    [
+     0.7,
+     4.82
+    ],
+    [
+     0.75,
+     5.17
+    ],
+    [
+     0.8,
+     5.51
+    ],
+    [
+     0.85,
+     5.86
+    ],
+    [
+     0.9,
+     6.2
+    ],
+    [
+     0.95,
+     6.55
+    ],
+    [
+     1.0,
+     6.89
+    ]
+   ]
+  },
+  {
+   "i": 21,
+   "s": 125.35,
+   "e": 132.82,
+   "who": "Luca",
+   "text": "[urgent] Sir. Harland moved the engagement announcement up. Ten minutes. They're sending people down to the garage.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.059,
+     0.44
+    ],
+    [
+     0.118,
+     0.88
+    ],
+    [
+     0.176,
+     1.32
+    ],
+    [
+     0.235,
+     1.76
+    ],
+    [
+     0.294,
+     2.2
+    ],
+    [
+     0.353,
+     2.64
+    ],
+    [
+     0.412,
+     3.08
+    ],
+    [
+     0.471,
+     3.52
+    ],
+    [
+     0.529,
+     3.96
+    ],
+    [
+     0.588,
+     4.4
+    ],
+    [
+     0.647,
+     4.84
+    ],
+    [
+     0.706,
+     5.28
+    ],
+    [
+     0.765,
+     5.72
+    ],
+    [
+     0.824,
+     6.16
+    ],
+    [
+     0.882,
+     6.6
+    ],
+    [
+     0.941,
+     7.04
+    ],
+    [
+     1.0,
+     7.48
+    ]
+   ]
+  },
+  {
+   "i": 22,
+   "s": 133.17,
+   "e": 135.9,
+   "who": "Magnus",
+   "text": "Kill the cameras. Every one on this level.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.34
+    ],
+    [
+     0.25,
+     0.68
+    ],
+    [
+     0.375,
+     1.02
+    ],
+    [
+     0.5,
+     1.36
+    ],
+    [
+     0.625,
+     1.71
+    ],
+    [
+     0.75,
+     2.05
+    ],
+    [
+     0.875,
+     2.39
+    ],
+    [
+     1.0,
+     2.73
+    ]
+   ]
+  },
+  {
+   "i": 23,
+   "s": 136.25,
+   "e": 138.33,
+   "who": "Luca",
+   "text": "Sir, the Arkwrights are already—",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.42
+    ],
+    [
+     0.4,
+     0.83
+    ],
+    [
+     0.6,
+     1.25
+    ],
+    [
+     0.8,
+     1.66
+    ],
+    [
+     1.0,
+     2.08
+    ]
+   ]
+  },
+  {
+   "i": 24,
+   "s": 138.68,
+   "e": 140.28,
+   "who": "Magnus",
+   "text": "Now, Luca.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 25,
+   "s": 140.63,
+   "e": 149.02,
+   "who": "NARR",
+   "text": "One by one, the tiny red lights in the ceiling go dark. The hum of the garage seems to grow louder. Far away, an elevator chimes.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.038,
+     0.32
+    ],
+    [
+     0.077,
+     0.65
+    ],
+    [
+     0.115,
+     0.97
+    ],
+    [
+     0.154,
+     1.29
+    ],
+    [
+     0.192,
+     1.61
+    ],
+    [
+     0.231,
+     1.94
+    ],
+    [
+     0.269,
+     2.26
+    ],
+    [
+     0.308,
+     2.58
+    ],
+    [
+     0.346,
+     2.9
+    ],
+    [
+     0.385,
+     3.22
+    ],
+    [
+     0.423,
+     3.55
+    ],
+    [
+     0.462,
+     3.87
+    ],
+    [
+     0.5,
+     4.19
+    ],
+    [
+     0.538,
+     4.51
+    ],
+    [
+     0.577,
+     4.84
+    ],
+    [
+     0.615,
+     5.16
+    ],
+    [
+     0.654,
+     5.48
+    ],
+    [
+     0.692,
+     5.81
+    ],
+    [
+     0.731,
+     6.13
+    ],
+    [
+     0.769,
+     6.45
+    ],
+    [
+     0.808,
+     6.77
+    ],
+    [
+     0.846,
+     7.09
+    ],
+    [
+     0.885,
+     7.42
+    ],
+    [
+     0.923,
+     7.74
+    ],
+    [
+     0.962,
+     8.06
+    ],
+    [
+     1.0,
+     8.38
+    ]
+   ]
+  },
+  {
+   "i": 26,
+   "s": 149.37,
+   "e": 156.19,
+   "who": "NARR",
+   "text": "He lets go of your wrist slowly, as if it costs him something. The heat of his hand lingers on your skin.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.045,
+     0.31
+    ],
+    [
+     0.091,
+     0.62
+    ],
+    [
+     0.136,
+     0.93
+    ],
+    [
+     0.182,
+     1.24
+    ],
+    [
+     0.227,
+     1.55
+    ],
+    [
+     0.273,
+     1.86
+    ],
+    [
+     0.318,
+     2.17
+    ],
+    [
+     0.364,
+     2.48
+    ],
+    [
+     0.409,
+     2.79
+    ],
+    [
+     0.455,
+     3.1
+    ],
+    [
+     0.5,
+     3.41
+    ],
+    [
+     0.545,
+     3.72
+    ],
+    [
+     0.591,
+     4.03
+    ],
+    [
+     0.636,
+     4.34
+    ],
+    [
+     0.682,
+     4.65
+    ],
+    [
+     0.727,
+     4.96
+    ],
+    [
+     0.773,
+     5.27
+    ],
+    [
+     0.818,
+     5.58
+    ],
+    [
+     0.864,
+     5.89
+    ],
+    [
+     0.909,
+     6.2
+    ],
+    [
+     0.955,
+     6.51
+    ],
+    [
+     1.0,
+     6.83
+    ]
+   ]
+  },
+  {
+   "i": 27,
+   "s": 156.54,
+   "e": 167.66,
+   "who": "NARR",
+   "text": "Then he steps closer. He doesn't touch you, but he's close enough that you smell cedar, smoke and rain on leather. Close enough to hear his breathing, ragged at the edges.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.032,
+     0.36
+    ],
+    [
+     0.065,
+     0.72
+    ],
+    [
+     0.097,
+     1.08
+    ],
+    [
+     0.129,
+     1.43
+    ],
+    [
+     0.161,
+     1.79
+    ],
+    [
+     0.194,
+     2.15
+    ],
+    [
+     0.226,
+     2.51
+    ],
+    [
+     0.258,
+     2.87
+    ],
+    [
+     0.29,
+     3.23
+    ],
+    [
+     0.323,
+     3.59
+    ],
+    [
+     0.355,
+     3.94
+    ],
+    [
+     0.387,
+     4.3
+    ],
+    [
+     0.419,
+     4.66
+    ],
+    [
+     0.452,
+     5.02
+    ],
+    [
+     0.484,
+     5.38
+    ],
+    [
+     0.516,
+     5.74
+    ],
+    [
+     0.548,
+     6.1
+    ],
+    [
+     0.581,
+     6.45
+    ],
+    [
+     0.613,
+     6.81
+    ],
+    [
+     0.645,
+     7.17
+    ],
+    [
+     0.677,
+     7.53
+    ],
+    [
+     0.71,
+     7.89
+    ],
+    [
+     0.742,
+     8.25
+    ],
+    [
+     0.774,
+     8.61
+    ],
+    [
+     0.806,
+     8.96
+    ],
+    [
+     0.839,
+     9.32
+    ],
+    [
+     0.871,
+     9.68
+    ],
+    [
+     0.903,
+     10.04
+    ],
+    [
+     0.935,
+     10.4
+    ],
+    [
+     0.968,
+     10.76
+    ],
+    [
+     1.0,
+     11.12
+    ]
+   ]
+  },
+  {
+   "i": 28,
+   "s": 168.01,
+   "e": 170.35,
+   "who": "Magnus",
+   "text": "[quietly] I need to touch you. Once.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.33
+    ],
+    [
+     0.286,
+     0.67
+    ],
+    [
+     0.429,
+     1.0
+    ],
+    [
+     0.571,
+     1.34
+    ],
+    [
+     0.714,
+     1.67
+    ],
+    [
+     0.857,
+     2.01
+    ],
+    [
+     1.0,
+     2.34
+    ]
+   ]
+  },
+  {
+   "i": 29,
+   "s": 170.7,
+   "e": 173.36,
+   "who": "NARR",
+   "text": "You ask him what that's supposed to mean.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.33
+    ],
+    [
+     0.25,
+     0.67
+    ],
+    [
+     0.375,
+     1.0
+    ],
+    [
+     0.5,
+     1.33
+    ],
+    [
+     0.625,
+     1.67
+    ],
+    [
+     0.75,
+     2.0
+    ],
+    [
+     0.875,
+     2.33
+    ],
+    [
+     1.0,
+     2.67
+    ]
+   ]
+  },
+  {
+   "i": 30,
+   "s": 173.71,
+   "e": 175.31,
+   "who": "Magnus",
+   "text": "To know you're real.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.75,
+     1.2
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 31,
+   "s": 175.66,
+   "e": 182.55,
+   "who": "NARR",
+   "text": "His hand rises and stops an inch from your cheek. It's trembling. The gold in his eyes flares, then holds.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.05,
+     0.34
+    ],
+    [
+     0.1,
+     0.69
+    ],
+    [
+     0.15,
+     1.03
+    ],
+    [
+     0.2,
+     1.38
+    ],
+    [
+     0.25,
+     1.72
+    ],
+    [
+     0.3,
+     2.07
+    ],
+    [
+     0.35,
+     2.41
+    ],
+    [
+     0.4,
+     2.76
+    ],
+    [
+     0.45,
+     3.1
+    ],
+    [
+     0.5,
+     3.45
+    ],
+    [
+     0.55,
+     3.79
+    ],
+    [
+     0.6,
+     4.13
+    ],
+    [
+     0.65,
+     4.48
+    ],
+    [
+     0.7,
+     4.82
+    ],
+    [
+     0.75,
+     5.17
+    ],
+    [
+     0.8,
+     5.51
+    ],
+    [
+     0.85,
+     5.86
+    ],
+    [
+     0.9,
+     6.2
+    ],
+    [
+     0.95,
+     6.55
+    ],
+    [
+     1.0,
+     6.89
+    ]
+   ]
+  },
+  {
+   "i": 32,
+   "s": 182.9,
+   "e": 184.98,
+   "who": "Magnus",
+   "text": "Say yes, or say no. I'll listen.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.3
+    ],
+    [
+     0.286,
+     0.59
+    ],
+    [
+     0.429,
+     0.89
+    ],
+    [
+     0.571,
+     1.19
+    ],
+    [
+     0.714,
+     1.49
+    ],
+    [
+     0.857,
+     1.78
+    ],
+    [
+     1.0,
+     2.08
+    ]
+   ]
+  },
+  {
+   "i": 33,
+   "s": 185.33,
+   "e": 196.06,
+   "who": "NARR",
+   "text": "Footsteps echo on the ramp, and voices come closer. The elevator doors slide open again. Nine minutes now. He still hasn't touched you. He's waiting for your answer.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.036,
+     0.38
+    ],
+    [
+     0.071,
+     0.77
+    ],
+    [
+     0.107,
+     1.15
+    ],
+    [
+     0.143,
+     1.53
+    ],
+    [
+     0.179,
+     1.92
+    ],
+    [
+     0.214,
+     2.3
+    ],
+    [
+     0.25,
+     2.68
+    ],
+    [
+     0.286,
+     3.06
+    ],
+    [
+     0.321,
+     3.45
+    ],
+    [
+     0.357,
+     3.83
+    ],
+    [
+     0.393,
+     4.21
+    ],
+    [
+     0.429,
+     4.6
+    ],
+    [
+     0.464,
+     4.98
+    ],
+    [
+     0.5,
+     5.36
+    ],
+    [
+     0.536,
+     5.75
+    ],
+    [
+     0.571,
+     6.13
+    ],
+    [
+     0.607,
+     6.51
+    ],
+    [
+     0.643,
+     6.89
+    ],
+    [
+     0.679,
+     7.28
+    ],
+    [
+     0.714,
+     7.66
+    ],
+    [
+     0.75,
+     8.04
+    ],
+    [
+     0.786,
+     8.43
+    ],
+    [
+     0.821,
+     8.81
+    ],
+    [
+     0.857,
+     9.19
+    ],
+    [
+     0.893,
+     9.58
+    ],
+    [
+     0.929,
+     9.96
+    ],
+    [
+     0.964,
+     10.34
+    ],
+    [
+     1.0,
+     10.72
+    ]
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "s": 0.0,
+   "e": 17.03,
+   "clip": "p015",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p015.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p015.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 17.03,
+   "e": 29.08,
+   "clip": "p011",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p011.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p011.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 29.08,
+   "e": 44.15,
+   "clip": "p003",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p003.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p003.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 44.15,
+   "e": 50.54,
+   "clip": "p002",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p002.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p002.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 50.54,
+   "e": 59.02,
+   "clip": "p005",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p005.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p005.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 59.02,
+   "e": 73.99,
+   "clip": "p006",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p006.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p006.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 73.99,
+   "e": 80.65,
+   "clip": "p105",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p105.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p105.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 80.65,
+   "e": 84.55,
+   "clip": "p006",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p006.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p006.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 84.55,
+   "e": 95.45,
+   "clip": "p007",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p007.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p007.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 95.45,
+   "e": 99.77,
+   "clip": "p008",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p008.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p008.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 99.77,
+   "e": 110.97,
+   "clip": "p009",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p009.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p009.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 110.97,
+   "e": 118.11,
+   "clip": "p106",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p106.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p106.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 118.11,
+   "e": 138.68,
+   "clip": "p010",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p010.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p010.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 138.68,
+   "e": 149.37,
+   "clip": "p011",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p011.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p011.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 149.37,
+   "e": 156.54,
+   "clip": "p009",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p009.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p009.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 156.54,
+   "e": 168.01,
+   "clip": "p013",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p013.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p013.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 168.01,
+   "e": 175.66,
+   "clip": "p012",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p012.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p012.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 175.66,
+   "e": 182.9,
+   "clip": "p013",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p013.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p013.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 182.9,
+   "e": 185.33,
+   "clip": "p014",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p014.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p014.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 185.33,
+   "e": 196.9,
+   "clip": "p016",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/md/p016.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/magnus/still/lo/p016.jpg",
+    "hd": null
+   }
+  }
+ ],
+ "prompt": "His hand hovers an inch from your face, and footsteps are closing in. Will you let him touch you?",
+ "choices": [
+  "Yes. Once. Then tell me what's happening to your eyes.",
+  "I step back and say: let me go back upstairs. Now."
+ ],
+ "ending": false,
+ "_mock_timing": true
+}

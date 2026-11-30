@@ -1,0 +1,41 @@
+{
+ "contract": "0.0.1-r5",
+ "server_version": "mock",
+ "min_build": {
+  "android": 1,
+  "ios": 1
+ },
+ "latest_build": {
+  "android": 1,
+  "ios": 1
+ },
+ "update_url": {
+  "android": null,
+  "ios": null
+ },
+ "update_message": {
+  "zh": "有新版本，请更新后继续收听",
+  "en": "A new version is available. Please update to keep listening."
+ },
+ "features": {
+  "voice_input": false,
+  "word_highlight": true,
+  "sse": false,
+  "bgm": false,
+  "cast_quote": true,
+  "free_text": true
+ },
+ "poll": {
+  "wait_max_s": 8,
+  "retry_base_ms": 800
+ },
+ "limits": {
+  "per_minute": 120,
+  "sessions_per_hour": 20,
+  "choices_per_minute": 8,
+  "choices_per_day": 200,
+  "concurrent_jobs": 2,
+  "max_eps": 12
+ },
+ "media_base": "https://storage.googleapis.com/narra-pv-media/"
+}

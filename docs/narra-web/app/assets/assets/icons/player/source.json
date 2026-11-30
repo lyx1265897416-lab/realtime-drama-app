@@ -1,0 +1,126 @@
+{
+ "figma": {
+  "file": "qLX8bjgSigNvgF7rQBjs8J",
+  "page": "14:5",
+  "exported": "2026-11-28",
+  "nodes": {
+   "caret_down": "14:39",
+   "star": "14:68",
+   "list_bullets": "14:70",
+   "dots_vertical": "14:62",
+   "headphones": "14:85",
+   "timer": "14:82",
+   "pause": "14:107",
+   "play": "46:278",
+   "spinner": "801:647",
+   "retry": "1484:4209",
+   "microphone": "778:18",
+   "speed_1x": "14:87",
+   "check": "961:2025",
+   "sort_ascending": "1011:6356",
+   "lock_simple_fill": "1011:6301",
+   "lock_simple": "1146:2865",
+   "close": "1146:2966",
+   "microphone_duotone": "995:5803",
+   "hand_tap_duotone": "995:5829",
+   "arrows_counter_clockwise": "1146:3822",
+   "arrow_u_up_left": "1146:3829"
+  }
+ },
+ "phosphor": {
+  "source": "https://github.com/phosphor-icons/core (MIT)",
+  "files": {
+   "star_fill.svg": "assets/fill/star-fill.svg",
+   "hand_tap.svg": "assets/bold/hand-tap-bold.svg",
+   "arrow_line_down.svg": "assets/bold/arrow-line-down-bold.svg",
+   "sort_descending.svg": "assets/bold/sort-descending-bold.svg",
+   "lock_simple_open.svg": "assets/bold/lock-simple-open-bold.svg",
+  "flag_bold.svg": "67f6ecd9c589678d7321e064ae7e83604ceb3b48f14ec89f6cb8e11dafee7688",
+   "flag_bold.svg": "assets/bold/flag-bold.svg",
+  "copy_bold.svg": "bfe1a2b036b4517e18f3d4afa81bae1ca1b331459837b8cfd1da0f30b2e1b6ef",
+   "copy_bold.svg": "assets/bold/copy-bold.svg",
+   "share_network.svg": "assets/fill/share-network-fill.svg",
+   "flag.svg": "assets/fill/flag-fill.svg",
+   "quotes.svg": "assets/fill/quotes-fill.svg",
+   "copy.svg": "assets/fill/copy-fill.svg",
+   "headphones_duotone.svg": "assets/duotone/headphones-duotone.svg"
+  }
+ },
+ "speed": {
+  "font": "Funnel Display (OFL)",
+  "wght": 700,
+  "size": 16.0,
+  "baseline": 15.5,
+  "labels": {
+   "0.75x": {
+    "file": "speed_0_75x.svg",
+    "inkWidth": 40.021,
+    "top": 4.54,
+    "bottom": 15.66
+   },
+   "1x": {
+    "file": "speed_1x.svg",
+    "inkWidth": 17.213,
+    "top": 4.7,
+    "bottom": 15.5
+   },
+   "1.25x": {
+    "file": "speed_1_25x.svg",
+    "inkWidth": 39.507,
+    "top": 4.54,
+    "bottom": 15.66
+   },
+   "1.5x": {
+    "file": "speed_1_5x.svg",
+    "inkWidth": 30.307,
+    "top": 4.7,
+    "bottom": 15.66
+   },
+   "2x": {
+    "file": "speed_2x.svg",
+    "inkWidth": 17.643,
+    "top": 4.54,
+    "bottom": 15.5
+   }
+  }
+ },
+ "sha256": {
+  "arrow_u_up_left.svg": "5f78e645bdf244b1f4966630c55fdf5b51df872502f07ae959ea3541df4a0e77",
+  "arrows_counter_clockwise.svg": "4ade8cfff7824ff98e8792cd0aae746a40aa46760a9a1e5ef965aacc5281c549",
+  "arrow_line_down.svg": "7953f705749f2969dc2c2d5ad07eb6d1fc54fc4d65a63cda47eddeb09f49fafc",
+  "caret_down.svg": "77990962569147df3cdd56eadad8072bc57bc6fe19fbd8fb75e5e3397a985192",
+  "check.svg": "07b8c815cea76b9e5044ab33222147b0295feac7b1c115270ddabaec96bddcdd",
+  "close.svg": "0707580966e76c39f2bb2d4d0d510a5cd76402f8e3fcf1affe31ae9258db9f93",
+  "copy.svg": "3809f65ff387c6a329b1411f5615cf57d0f2f99b18858e3734c0155529193082",
+  "dots_vertical.svg": "5f6faa53621cb572763d1040e13836283d7f231d706210b054b837f526b28e37",
+  "flag.svg": "01c6100ff683086a9d058c40e1601e3c0dc351d18597a5a0075d3ec88a7bc671",
+  "hand_tap.svg": "c6f4170e4ec2f670806859f35920a9d51d4d2770e89c94b3ab0cd6a0c8bdbf44",
+  "hand_tap_duotone.svg": "dbb00ad07fd9a870db8dfdd69bdf68b1456aea6a5058ad1c8d538b8726f8bbd0",
+  "headphones.svg": "5379625ddcec364092924836a9856fd6f5fc36c52d1d820c55c89f7a511df247",
+  "headphones_duotone.svg": "21c91cf8a4783f30a4043a176179466cf59744f3f876b77b6a78cb524aa1cb0b",
+  "list_bullets.svg": "87b268d7a7f696f9db58bd3950e4236a86ceaeb61ed5a724e9a7e9e94763af81",
+  "lock_simple.svg": "77abc7dfc7f80648224dc8eda48f9e70f73b8d2fed241b753bd9524259cb3fad",
+  "lock_simple_fill.svg": "8c2f284ce94cf3d21b03298db5b2dd27850151948b2d907164f50faaf87d7bc7",
+  "lock_simple_open.svg": "85113df67ebadc6d50b0aa9b9e75ec453d7d45010107d0f182137e923f4d1421",
+  "microphone.svg": "b83beba3f793def64b6d32c82341e7873cb321c99c10a4c53e58c4a586c6cdc7",
+  "microphone_duotone.svg": "ce77067f506ef18f5cc0179e38249b1b9fb1879d651cc2f75c5791fe58b67bbf",
+  "note_pencil.svg": "214dc02d1c26663f23a3929f1ac16ca0425b6f4c68852c73154d34390c8e9ad7",
+  "paper_plane.svg": "36d93ce11f3b7a3a78b3f7c27b5e4af1940b0cc64cbe3b51c0c604b5bdfc35b8",
+  "pause.svg": "b6df435380970a524a29373c4ee8eb1312e67743c73e01f3d8dfb657714ac26e",
+  "play.svg": "1c95e131974d912587a12863c202e939617e9c5dc32ced2cd0551cd9c22e6ff6",
+  "quotes.svg": "7bd7c9775770a4465ad77f4173eff6a989421e8b0de2ace43aabf97f2e981673",
+  "retry.svg": "18bf06881da2b1c3419340cb39f06637705843253603fd8f967825df2c00409e",
+  "share_network.svg": "6eb35eb87d61bc53b41ab15c254beb61ea25fb2921af06d06a6a671a39776981",
+  "sort_ascending.svg": "635fc01f7104b5b2875c084dd3285e3a6fb471fcd4d35161160e2c4c8ffaf6e3",
+  "sort_descending.svg": "f2915fbc933862ce3eab2f09100c9d872664b60a5061c653da2a8142da25da2d",
+  "speed_0_75x.svg": "a9ea67a483e83abe5ed4c4727fb25adf77fb0789f5b202f503b78da719ae0f00",
+  "speed_1_25x.svg": "9242ff2276111cadec6226667c162be8c4d1ff1683d2c7e3f2372f09eb4bb08b",
+  "speed_1_5x.svg": "ba81bdafa9a42702c8174211a26f90947ee3d54eac6f863dd70354a1365c01a3",
+  "speed_1x.svg": "0d111029f69fad57e77fdc0c69f2cdd4c5a1fefc40e70c5ce881a21e31dcb88e",
+  "speed_2x.svg": "6bc0caf446d15f1905e279490f26f6f8b5b2820979f5e690c6d2dd12733eb02d",
+  "spinner.svg": "4d05005635b71d26601f11f8b7b2ac74c6bec7a86df4aaf4c8347ae03e213b93",
+  "star.svg": "30d7bc04de1f8b6be830f96e9f696a4618ce4e576651e0cd8b8d2a61f263433e",
+  "star_fill.svg": "58822d4e9d00cfb26b2444341b6563869821e624fc2c70ae9187c3e3e431c03b",
+  "timer.svg": "8a875c7dd9d11c8442e6b808e81bab224ad90b2f379d110fa85aee5ac3fa85a5"
+ }
+}

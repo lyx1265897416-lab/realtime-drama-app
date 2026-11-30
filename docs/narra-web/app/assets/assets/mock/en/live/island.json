@@ -1,0 +1,112 @@
+{
+ "n": 2,
+ "kind": "live",
+ "title": "He Didn't Let Go",
+ "complete": true,
+ "lines": [
+  {
+   "i": 0,
+   "who": "NARR",
+   "text": "The moment you answer, the air seems to hold still.",
+   "url": "",
+   "dur": null,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 1,
+   "who": "Wes",
+   "text": "You're sure? Once it's said, you can't take it back.",
+   "url": "",
+   "dur": null,
+   "clip": "c00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c00.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 2,
+   "who": "NARR",
+   "text": "He leans in, his voice dropping low.",
+   "url": "",
+   "dur": null,
+   "clip": "o01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o01.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 3,
+   "who": "Wes",
+   "text": "Then don't regret it.",
+   "url": "",
+   "dur": null,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 4,
+   "who": "NARR",
+   "text": "Footsteps echo somewhere behind you, getting closer.",
+   "url": "",
+   "dur": null,
+   "clip": "c00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c00.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 5,
+   "who": "Wes",
+   "text": "Come with me. Now.",
+   "url": "",
+   "dur": null,
+   "clip": "o01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o01.jpg",
+    "hd": null
+   },
+   "sfx": null
+  },
+  {
+   "i": 6,
+   "who": "NARR",
+   "text": "You have one second to decide.",
+   "url": "",
+   "dur": null,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   },
+   "sfx": null
+  }
+ ],
+ "prompt": "He is waiting for your answer.",
+ "choices": [
+  "I go with him.",
+  "I stay right here."
+ ],
+ "ending": false
+}

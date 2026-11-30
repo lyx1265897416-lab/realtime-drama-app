@@ -1,0 +1,85 @@
+{
+  "id": "magnus",
+  "title": "Running with Wolves",
+  "lead": "Magnus · An Alpha about to marry someone else, who just claimed you as his mate",
+  "hook": "He gets engaged in ten minutes, yet he's holding your wrist in the garage. Every scene after this is generated live from what you say.",
+  "tags": [
+    "Werewolf",
+    "Fated mate",
+    "Engagement night",
+    "First person"
+  ],
+  "genres": [
+    "Werewolf",
+    "Billionaire",
+    "Fated mates"
+  ],
+  "accent": "#c9a227",
+  "style": "real",
+  "cover": {
+    "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/magnus.jpg",
+    "md": "https://storage.googleapis.com/narra-pv-media/covers/magnus.jpg",
+    "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/magnus.jpg"
+  },
+  "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/magnus.jpg",
+  "stats": null,
+  "ep1": {
+    "title": "Ten Minutes to His Engagement",
+    "dur": 196.9,
+    "ready": true
+  },
+  "max_eps": 12,
+  "synopsis": "Upstairs, the engagement party is still raising toasts. Down in the underground garage, under cold white lights, the door of a black Maybach swings open and a tall stranger catches your wrist. His voice is rough, as if he's holding something back: \"Don't move.\" His name is Magnus Thorne, chairman of a shipping empire, and in ten minutes he is supposed to announce his engagement. Yet he looks at you like a man who has been searching for you for years. The exits are sealed. His phone won't stop ringing. The people upstairs are looking for him, and now they're looking for you too. He says he's keeping you safe. Do you believe him? Every answer is yours, and the story follows wherever your words lead.",
+  "cast": [
+    {
+      "key": "Magnus",
+      "name": "Magnus Thorne",
+      "role": "Pure-blooded werewolf Alpha and head of his bloodline, chairman of Thorne Maritime & Holdings, the man who was supposed to announce his engagement tonight",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Magnus.jpg",
+      "voice": "Brian",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Luca",
+      "name": "Luca Marlowe",
+      "role": "Beta, Magnus's right hand and executive assistant",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Luca.jpg",
+      "voice": "Eric",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Selene",
+      "name": "Selene Arkwright",
+      "role": "Pure-blooded she-wolf, Magnus's arranged political fiancée",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Selene.jpg",
+      "voice": "Charlotte",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Harland",
+      "name": "Harland Royce",
+      "role": "Conservative elder who engineered the engagement and can convene the Council",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Harland.jpg",
+      "voice": "George",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "NARR",
+      "name": "Narrator",
+      "role": "Narrator",
+      "narr": true,
+      "avatar": null,
+      "voice": "Sarah",
+      "quote": null,
+      "quote_audio": null
+    }
+  ]
+}

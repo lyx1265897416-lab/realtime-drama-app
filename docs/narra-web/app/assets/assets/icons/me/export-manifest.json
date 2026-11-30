@@ -1,0 +1,152 @@
+{
+  "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=824-12086",
+  "source_file": "profile.svg",
+  "source_sha256": "2bd71500c4c6554c29f0987614085274bea771155e746d69095a6f039a41ccbc",
+  "extraction": "Original elements, coordinates, fills, strokes, and opacity retained. Full rectangular viewport masks are represented by the SVG viewBox. No redrawn paths.",
+  "icons": {
+    "settings.svg": {
+      "viewBox": "352.916 63.5 24 24",
+      "source_child_path": "0/34/{6,7,8}",
+      "sha256": "ef5e633e397966f5a8e85e83bf9cd6ba13ca3e681cee09a4309d349870534673"
+    },
+    "avatar_edit.svg": {
+      "viewBox": "64 182 28 28",
+      "source_child_path": "0/6/*",
+      "sha256": "bdef7487e68910403ae85aed1748bc671bab538a0cbcd46705b2900d5e46c4bd"
+    },
+    "pencil.svg": {
+      "viewBox": "72 190 12 12",
+      "source_child_path": "0/6/2",
+      "sha256": "c018c10fb9a50c8c7a427e17e4e745997ccfe93699e32c411466b3aa390a4755"
+    },
+    "stat_series.svg": {
+      "viewBox": "116 191.218 12 12",
+      "source_child_path": "0/9/1/*",
+      "sha256": "abc1b4ddfb8b611248caca282291086eb884c2faf4a2272c604dc5fcaafd56d1"
+    },
+    "stat_episodes.svg": {
+      "viewBox": "191 191.218 12 12",
+      "source_child_path": "0/11/1/*",
+      "sha256": "0ce9fb7361d289b2c03c89f9698716e9986c1622978bf312f3b73dce5977f604"
+    },
+    "stat_choices.svg": {
+      "viewBox": "280 191.218 12 12",
+      "source_child_path": "0/13/1/*",
+      "sha256": "f5c0bef593fc46dfde9ad09a69cd7d1dc26ab2c359b9858e346a26fd0991e626"
+    },
+    "wallet_info.svg": {
+      "viewBox": "185 348.5 12 12",
+      "source_child_path": "0/{27,28,29}",
+      "sha256": "f20ebe830a5963d23cb0401ab988261394a9285a68bcdc3c07e3cd9af1eed0c7"
+    },
+    "chevron_right.svg": {
+      "viewBox": "341 348.5 12 12",
+      "source_child_path": "0/31",
+      "sha256": "b6957adef4ebf06f878bc22bf3616b55ebe5228605a371e3e3d30c934674e3b3"
+    },
+    "play.svg": {
+      "viewBox": "160.5 693.335 24 24",
+      "source_child_path": "0/32/8/2",
+      "sha256": "ae7796dd3bf2135d6b66cbab429aa1860249754d15da1e3cc6a90f0418eb7913"
+    },
+    "shelf_episodes.svg": {
+      "viewBox": "198.5 756.335 12 12",
+      "source_child_path": "0/32/17/*",
+      "sha256": "e8c6adc62b64a777eb4129a1dd8d82addd535613bd6f50c06fbca2b8f3671a1e"
+    },
+    "your_move.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=824-16150",
+      "source_node": "824:16150",
+      "logical_size": [
+        12,
+        12
+      ],
+      "export_scale": 12,
+      "pixel_size": [
+        144,
+        144
+      ],
+      "extraction": "Unmodified transparent PNG exported directly from Figma; retains filled Boolean bubble and knockout question mark.",
+      "sha256": "59101e12bb0a28c54405d1b04dfd1e91aae2a7f254ba0dbd17ee855b96110751"
+    },
+    "editor_back.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21353",
+      "source_node": "889:21353",
+      "logical_size": [
+        12,
+        12
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "a08db859f4f17a35ccbe069206073991019d905baf3ab9a2794c53bd1deb60cb"
+    },
+    "editor_save_active.svg": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21357",
+      "source_node": "889:21357",
+      "logical_size": [
+        12,
+        12
+      ],
+      "extraction": "Original Figma vector path and its coordinates, fill and 12x12 frame retained without redraw.",
+      "sha256": "4dadc23c5441c2888bc34b029693102deaa667d4fa26fbd0ff1cf64eb23702bd"
+    },
+    "editor_save_inactive.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21359",
+      "source_node": "889:21359",
+      "logical_size": [
+        12,
+        12
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "2dff00522e21ec1bd67eab47b7a9c4f7ee5041c7d6121271b291b4e1e9883f2e"
+    },
+    "editor_clear.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21295",
+      "source_node": "889:21295",
+      "logical_size": [
+        16,
+        16
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "9878dee9824d7b33d3ed2ee04b4d271b4ddf76116cc0a7f69c38e9a387d45a78"
+    },
+    "editor_swap.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21333",
+      "source_node": "889:21333",
+      "logical_size": [
+        16,
+        16
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "5ebf873be519a7a801ff9610237ad7be41c2dc6d27f03ae33664547058a50d7a"
+    },
+    "editor_delete.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=889-21341",
+      "source_node": "889:21341",
+      "logical_size": [
+        16,
+        16
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "b8d1c378b8d588cb819176b6d32bafc1aa9c28c6423de896c42714bfd34801f9"
+    },
+    "language_check.png": {
+      "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=899-22104",
+      "source_node": "899:22104",
+      "logical_size": [
+        16,
+        16
+      ],
+      "extraction": "Unmodified transparent Figma PNG exported at 6x. Original opacity retained.",
+      "sha256": "e7226e58c7778bb785ce4d0c85fb73a042a36f8ed45a79133583a046de138e4a"
+    }
+  },
+  "shelf_remove.svg": {
+    "source_node": "1160:10288",
+    "logical_size": [
+      12,
+      12
+    ],
+    "export": "Original Figma SVG from Downloads/Draft UI (13).zip",
+    "sha256": "6f10590b6974bbfa722412a8a3f02c2c90459bd5675c8d1094011c340fcea91e"
+  }
+}

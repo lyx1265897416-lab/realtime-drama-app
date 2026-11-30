@@ -1,0 +1,85 @@
+{
+  "id": "magnus",
+  "title": "与狼为伍",
+  "lead": "Magnus · 十分钟后就要订婚的狼人 Alpha，却认定你是他的命定伴侣",
+  "hook": "十分钟后他就要订婚了，却在车库扣住了你的手腕。之后每一幕，都由你说的话实时生成。",
+  "tags": [
+    "狼人",
+    "命定之番",
+    "订婚前夜",
+    "第一视角"
+  ],
+  "genres": [
+    "Werewolf",
+    "Billionaire",
+    "Fated mates"
+  ],
+  "accent": "#c9a227",
+  "style": "real",
+  "cover": {
+    "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/magnus.jpg",
+    "md": "https://storage.googleapis.com/narra-pv-media/covers/magnus.jpg",
+    "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/magnus.jpg"
+  },
+  "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/magnus.jpg",
+  "stats": null,
+  "ep1": {
+    "title": "十分钟后他订婚",
+    "dur": 183.8,
+    "ready": true
+  },
+  "max_eps": 12,
+  "synopsis": "楼上的订婚宴还在敬酒，你刚走进地下车库。冷白的灯管下，一辆黑色 Maybach 的车门猛地推开，一个高大的男人扣住你的手腕，嗓音哑得像在拼命压着什么：“别动。”他叫 Magnus Thorne，是航运集团的董事长，十分钟后就要宣布订婚。可他看你的样子，像是找了你很多年。出口被封了，他的手机一直在响，楼上的人开始找他，也开始找你。他说他是在保护你。你要信他吗？每一句回答都由你来说，故事也会顺着你说的话往下走。",
+  "cast": [
+    {
+      "key": "Magnus",
+      "name": "马格努斯·索恩",
+      "role": "纯血狼人 Alpha 族长，Thorne Maritime & Holdings 董事长，今晚本该宣布政治联姻的人",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Magnus.jpg",
+      "voice": "Guan Tang Bao",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Luca",
+      "name": "卢卡·马洛",
+      "role": "Beta，Magnus 的心腹兼执行助理",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Luca.jpg",
+      "voice": "Kevin Tu",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Selene",
+      "name": "塞琳·阿克赖特",
+      "role": "纯血女狼人，Magnus 的政治联姻对象",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Selene.jpg",
+      "voice": "Stella Gu",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Harland",
+      "name": "哈兰·罗伊斯",
+      "role": "保守派长老，联姻的推动者，能召集长老会",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/magnus.Harland.jpg",
+      "voice": "Adam Li",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "NARR",
+      "name": "旁白",
+      "role": "旁白",
+      "narr": true,
+      "avatar": null,
+      "voice": "Susan",
+      "quote": null,
+      "quote_audio": null
+    }
+  ]
+}

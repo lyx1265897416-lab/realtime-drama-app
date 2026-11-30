@@ -1,0 +1,2764 @@
+{
+ "series": "island",
+ "n": 1,
+ "kind": "produced",
+ "title": "Pick One Before Midnight",
+ "audio": "https://storage.googleapis.com/narra-pv-media/ep1/island.en.mp3",
+ "dur": 186.3,
+ "cues": [
+  {
+   "i": 0,
+   "s": 0.6,
+   "e": 5.15,
+   "who": "Mei",
+   "text": "Seven gorgeous men. Three of them are millionaires looking for a wife.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.38
+    ],
+    [
+     0.167,
+     0.76
+    ],
+    [
+     0.25,
+     1.14
+    ],
+    [
+     0.333,
+     1.52
+    ],
+    [
+     0.417,
+     1.9
+    ],
+    [
+     0.5,
+     2.27
+    ],
+    [
+     0.583,
+     2.65
+    ],
+    [
+     0.667,
+     3.03
+    ],
+    [
+     0.75,
+     3.41
+    ],
+    [
+     0.833,
+     3.79
+    ],
+    [
+     0.917,
+     4.17
+    ],
+    [
+     1.0,
+     4.55
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "s": 5.5,
+   "e": 11.74,
+   "who": "NARR",
+   "text": "The bonfire cracks. Sparks drift past your face. The clock above the bar says eleven fifty-five.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.39
+    ],
+    [
+     0.125,
+     0.78
+    ],
+    [
+     0.188,
+     1.17
+    ],
+    [
+     0.25,
+     1.56
+    ],
+    [
+     0.312,
+     1.95
+    ],
+    [
+     0.375,
+     2.34
+    ],
+    [
+     0.438,
+     2.73
+    ],
+    [
+     0.5,
+     3.12
+    ],
+    [
+     0.562,
+     3.51
+    ],
+    [
+     0.625,
+     3.9
+    ],
+    [
+     0.688,
+     4.29
+    ],
+    [
+     0.75,
+     4.68
+    ],
+    [
+     0.812,
+     5.07
+    ],
+    [
+     0.875,
+     5.46
+    ],
+    [
+     0.938,
+     5.85
+    ],
+    [
+     1.0,
+     6.24
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "s": 12.09,
+   "e": 16.25,
+   "who": "Mei",
+   "text": "The other four are broke... and faking it for a million dollars.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.35
+    ],
+    [
+     0.167,
+     0.69
+    ],
+    [
+     0.25,
+     1.04
+    ],
+    [
+     0.333,
+     1.39
+    ],
+    [
+     0.417,
+     1.73
+    ],
+    [
+     0.5,
+     2.08
+    ],
+    [
+     0.583,
+     2.43
+    ],
+    [
+     0.667,
+     2.77
+    ],
+    [
+     0.75,
+     3.12
+    ],
+    [
+     0.833,
+     3.47
+    ],
+    [
+     0.917,
+     3.81
+    ],
+    [
+     1.0,
+     4.16
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "s": 16.6,
+   "e": 19.98,
+   "who": "Mei",
+   "text": "Fall for a fake, and he's the one you fly home with.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.28
+    ],
+    [
+     0.167,
+     0.56
+    ],
+    [
+     0.25,
+     0.85
+    ],
+    [
+     0.333,
+     1.13
+    ],
+    [
+     0.417,
+     1.41
+    ],
+    [
+     0.5,
+     1.69
+    ],
+    [
+     0.583,
+     1.97
+    ],
+    [
+     0.667,
+     2.25
+    ],
+    [
+     0.75,
+     2.53
+    ],
+    [
+     0.833,
+     2.82
+    ],
+    [
+     0.917,
+     3.1
+    ],
+    [
+     1.0,
+     3.38
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "s": 20.33,
+   "e": 26.31,
+   "who": "NARR",
+   "text": "She lifts a blank cream card and turns it slowly, so everyone can see there's nothing on it.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.056,
+     0.33
+    ],
+    [
+     0.111,
+     0.66
+    ],
+    [
+     0.167,
+     1.0
+    ],
+    [
+     0.222,
+     1.33
+    ],
+    [
+     0.278,
+     1.66
+    ],
+    [
+     0.333,
+     1.99
+    ],
+    [
+     0.389,
+     2.33
+    ],
+    [
+     0.444,
+     2.66
+    ],
+    [
+     0.5,
+     2.99
+    ],
+    [
+     0.556,
+     3.32
+    ],
+    [
+     0.611,
+     3.65
+    ],
+    [
+     0.667,
+     3.99
+    ],
+    [
+     0.722,
+     4.32
+    ],
+    [
+     0.778,
+     4.65
+    ],
+    [
+     0.833,
+     4.98
+    ],
+    [
+     0.889,
+     5.32
+    ],
+    [
+     0.944,
+     5.65
+    ],
+    [
+     1.0,
+     5.98
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "s": 26.66,
+   "e": 32.9,
+   "who": "Mei",
+   "text": "At midnight, ladies, you couple up. Same suite. Same team. And when you vote, everyone hears it.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.059,
+     0.37
+    ],
+    [
+     0.118,
+     0.73
+    ],
+    [
+     0.176,
+     1.1
+    ],
+    [
+     0.235,
+     1.47
+    ],
+    [
+     0.294,
+     1.84
+    ],
+    [
+     0.353,
+     2.2
+    ],
+    [
+     0.412,
+     2.57
+    ],
+    [
+     0.471,
+     2.94
+    ],
+    [
+     0.529,
+     3.3
+    ],
+    [
+     0.588,
+     3.67
+    ],
+    [
+     0.647,
+     4.04
+    ],
+    [
+     0.706,
+     4.4
+    ],
+    [
+     0.765,
+     4.77
+    ],
+    [
+     0.824,
+     5.14
+    ],
+    [
+     0.882,
+     5.51
+    ],
+    [
+     0.941,
+     5.87
+    ],
+    [
+     1.0,
+     6.24
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "s": 33.25,
+   "e": 37.41,
+   "who": "NARR",
+   "text": "Heels click on stone right behind you. Perfume, sweet and sharp.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.091,
+     0.38
+    ],
+    [
+     0.182,
+     0.76
+    ],
+    [
+     0.273,
+     1.13
+    ],
+    [
+     0.364,
+     1.51
+    ],
+    [
+     0.455,
+     1.89
+    ],
+    [
+     0.545,
+     2.27
+    ],
+    [
+     0.636,
+     2.65
+    ],
+    [
+     0.727,
+     3.03
+    ],
+    [
+     0.818,
+     3.4
+    ],
+    [
+     0.909,
+     3.78
+    ],
+    [
+     1.0,
+     4.16
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "s": 37.76,
+   "e": 42.18,
+   "who": "Sloane",
+   "text": "Champagne dress, night one? Bold. Shame you won't make it to Friday.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.37
+    ],
+    [
+     0.167,
+     0.74
+    ],
+    [
+     0.25,
+     1.1
+    ],
+    [
+     0.333,
+     1.47
+    ],
+    [
+     0.417,
+     1.84
+    ],
+    [
+     0.5,
+     2.21
+    ],
+    [
+     0.583,
+     2.58
+    ],
+    [
+     0.667,
+     2.95
+    ],
+    [
+     0.75,
+     3.31
+    ],
+    [
+     0.833,
+     3.68
+    ],
+    [
+     0.917,
+     4.05
+    ],
+    [
+     1.0,
+     4.42
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "s": 42.53,
+   "e": 45.26,
+   "who": "NARR",
+   "text": "\"Then I'd better work fast,\" you tell her.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.34
+    ],
+    [
+     0.25,
+     0.68
+    ],
+    [
+     0.375,
+     1.02
+    ],
+    [
+     0.5,
+     1.36
+    ],
+    [
+     0.625,
+     1.71
+    ],
+    [
+     0.75,
+     2.05
+    ],
+    [
+     0.875,
+     2.39
+    ],
+    [
+     1.0,
+     2.73
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "s": 45.61,
+   "e": 48.02,
+   "who": "Sloane",
+   "text": "Fast. Cute. I'll try to remember you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.34
+    ],
+    [
+     0.286,
+     0.69
+    ],
+    [
+     0.429,
+     1.03
+    ],
+    [
+     0.571,
+     1.37
+    ],
+    [
+     0.714,
+     1.72
+    ],
+    [
+     0.857,
+     2.06
+    ],
+    [
+     1.0,
+     2.41
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "s": 48.37,
+   "e": 53.83,
+   "who": "NARR",
+   "text": "Ice rattles in a shaker. A glass lands beside your hand, cold against your knuckles.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.067,
+     0.36
+    ],
+    [
+     0.133,
+     0.73
+    ],
+    [
+     0.2,
+     1.09
+    ],
+    [
+     0.267,
+     1.46
+    ],
+    [
+     0.333,
+     1.82
+    ],
+    [
+     0.4,
+     2.18
+    ],
+    [
+     0.467,
+     2.55
+    ],
+    [
+     0.533,
+     2.91
+    ],
+    [
+     0.6,
+     3.28
+    ],
+    [
+     0.667,
+     3.64
+    ],
+    [
+     0.733,
+     4.0
+    ],
+    [
+     0.8,
+     4.37
+    ],
+    [
+     0.867,
+     4.73
+    ],
+    [
+     0.933,
+     5.1
+    ],
+    [
+     1.0,
+     5.46
+    ]
+   ]
+  },
+  {
+   "i": 11,
+   "s": 54.18,
+   "e": 58.86,
+   "who": "Wes",
+   "text": "Ignore her. I'm Wes. This one's yours. Lime, no sugar, no tiny umbrella.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.077,
+     0.36
+    ],
+    [
+     0.154,
+     0.72
+    ],
+    [
+     0.231,
+     1.08
+    ],
+    [
+     0.308,
+     1.44
+    ],
+    [
+     0.385,
+     1.8
+    ],
+    [
+     0.462,
+     2.16
+    ],
+    [
+     0.538,
+     2.52
+    ],
+    [
+     0.615,
+     2.88
+    ],
+    [
+     0.692,
+     3.24
+    ],
+    [
+     0.769,
+     3.6
+    ],
+    [
+     0.846,
+     3.96
+    ],
+    [
+     0.923,
+     4.32
+    ],
+    [
+     1.0,
+     4.68
+    ]
+   ]
+  },
+  {
+   "i": 12,
+   "s": 59.21,
+   "e": 64.86,
+   "who": "NARR",
+   "text": "Earlier you told a stranger at check-in that you hate sweet drinks. You never told him.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.35
+    ],
+    [
+     0.125,
+     0.71
+    ],
+    [
+     0.188,
+     1.06
+    ],
+    [
+     0.25,
+     1.41
+    ],
+    [
+     0.312,
+     1.77
+    ],
+    [
+     0.375,
+     2.12
+    ],
+    [
+     0.438,
+     2.47
+    ],
+    [
+     0.5,
+     2.83
+    ],
+    [
+     0.562,
+     3.18
+    ],
+    [
+     0.625,
+     3.53
+    ],
+    [
+     0.688,
+     3.89
+    ],
+    [
+     0.75,
+     4.24
+    ],
+    [
+     0.812,
+     4.59
+    ],
+    [
+     0.875,
+     4.95
+    ],
+    [
+     0.938,
+     5.3
+    ],
+    [
+     1.0,
+     5.66
+    ]
+   ]
+  },
+  {
+   "i": 13,
+   "s": 65.21,
+   "e": 70.35,
+   "who": "Wes",
+   "text": "I listen. Also, the girl at check-in talks a lot. Mostly the first one, though.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.067,
+     0.34
+    ],
+    [
+     0.133,
+     0.68
+    ],
+    [
+     0.2,
+     1.03
+    ],
+    [
+     0.267,
+     1.37
+    ],
+    [
+     0.333,
+     1.71
+    ],
+    [
+     0.4,
+     2.05
+    ],
+    [
+     0.467,
+     2.4
+    ],
+    [
+     0.533,
+     2.74
+    ],
+    [
+     0.6,
+     3.08
+    ],
+    [
+     0.667,
+     3.42
+    ],
+    [
+     0.733,
+     3.77
+    ],
+    [
+     0.8,
+     4.11
+    ],
+    [
+     0.867,
+     4.45
+    ],
+    [
+     0.933,
+     4.79
+    ],
+    [
+     1.0,
+     5.13
+    ]
+   ]
+  },
+  {
+   "i": 14,
+   "s": 70.7,
+   "e": 74.01,
+   "who": "NARR",
+   "text": "You ask him straight out whether he's real or fake.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.33
+    ],
+    [
+     0.2,
+     0.66
+    ],
+    [
+     0.3,
+     0.99
+    ],
+    [
+     0.4,
+     1.33
+    ],
+    [
+     0.5,
+     1.66
+    ],
+    [
+     0.6,
+     1.99
+    ],
+    [
+     0.7,
+     2.32
+    ],
+    [
+     0.8,
+     2.65
+    ],
+    [
+     0.9,
+     2.98
+    ],
+    [
+     1.0,
+     3.31
+    ]
+   ]
+  },
+  {
+   "i": 15,
+   "s": 74.36,
+   "e": 77.16,
+   "who": "Wes",
+   "text": "Ask me again in a week. I'll still be here.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.28
+    ],
+    [
+     0.2,
+     0.56
+    ],
+    [
+     0.3,
+     0.84
+    ],
+    [
+     0.4,
+     1.12
+    ],
+    [
+     0.5,
+     1.4
+    ],
+    [
+     0.6,
+     1.68
+    ],
+    [
+     0.7,
+     1.96
+    ],
+    [
+     0.8,
+     2.24
+    ],
+    [
+     0.9,
+     2.52
+    ],
+    [
+     1.0,
+     2.79
+    ]
+   ]
+  },
+  {
+   "i": 16,
+   "s": 77.51,
+   "e": 83.68,
+   "who": "Wes",
+   "text": "[chuckles softly] That came out fast, didn't it? I practiced it in the mirror. Kidding. Mostly.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.39
+    ],
+    [
+     0.125,
+     0.77
+    ],
+    [
+     0.188,
+     1.16
+    ],
+    [
+     0.25,
+     1.54
+    ],
+    [
+     0.312,
+     1.93
+    ],
+    [
+     0.375,
+     2.32
+    ],
+    [
+     0.438,
+     2.7
+    ],
+    [
+     0.5,
+     3.09
+    ],
+    [
+     0.562,
+     3.47
+    ],
+    [
+     0.625,
+     3.86
+    ],
+    [
+     0.688,
+     4.25
+    ],
+    [
+     0.75,
+     4.63
+    ],
+    [
+     0.812,
+     5.02
+    ],
+    [
+     0.875,
+     5.4
+    ],
+    [
+     0.938,
+     5.79
+    ],
+    [
+     1.0,
+     6.17
+    ]
+   ]
+  },
+  {
+   "i": 17,
+   "s": 84.03,
+   "e": 91.44,
+   "who": "NARR",
+   "text": "Before he made the drink, he flicked the shaker, caught it, and poured, all in one easy motion. You remember that.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.048,
+     0.35
+    ],
+    [
+     0.095,
+     0.71
+    ],
+    [
+     0.143,
+     1.06
+    ],
+    [
+     0.19,
+     1.41
+    ],
+    [
+     0.238,
+     1.76
+    ],
+    [
+     0.286,
+     2.12
+    ],
+    [
+     0.333,
+     2.47
+    ],
+    [
+     0.381,
+     2.82
+    ],
+    [
+     0.429,
+     3.18
+    ],
+    [
+     0.476,
+     3.53
+    ],
+    [
+     0.524,
+     3.88
+    ],
+    [
+     0.571,
+     4.23
+    ],
+    [
+     0.619,
+     4.59
+    ],
+    [
+     0.667,
+     4.94
+    ],
+    [
+     0.714,
+     5.29
+    ],
+    [
+     0.762,
+     5.65
+    ],
+    [
+     0.81,
+     6.0
+    ],
+    [
+     0.857,
+     6.35
+    ],
+    [
+     0.905,
+     6.7
+    ],
+    [
+     0.952,
+     7.06
+    ],
+    [
+     1.0,
+     7.41
+    ]
+   ]
+  },
+  {
+   "i": 18,
+   "s": 91.79,
+   "e": 96.73,
+   "who": "NARR",
+   "text": "Up on the stairs, someone isn't drinking or smiling. He's just watching you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.077,
+     0.38
+    ],
+    [
+     0.154,
+     0.76
+    ],
+    [
+     0.231,
+     1.14
+    ],
+    [
+     0.308,
+     1.52
+    ],
+    [
+     0.385,
+     1.9
+    ],
+    [
+     0.462,
+     2.28
+    ],
+    [
+     0.538,
+     2.66
+    ],
+    [
+     0.615,
+     3.04
+    ],
+    [
+     0.692,
+     3.42
+    ],
+    [
+     0.769,
+     3.8
+    ],
+    [
+     0.846,
+     4.18
+    ],
+    [
+     0.923,
+     4.56
+    ],
+    [
+     1.0,
+     4.94
+    ]
+   ]
+  },
+  {
+   "i": 19,
+   "s": 97.08,
+   "e": 99.88,
+   "who": "Jasper",
+   "text": "You want a straight answer? Not down there.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.35
+    ],
+    [
+     0.25,
+     0.7
+    ],
+    [
+     0.375,
+     1.05
+    ],
+    [
+     0.5,
+     1.4
+    ],
+    [
+     0.625,
+     1.75
+    ],
+    [
+     0.75,
+     2.1
+    ],
+    [
+     0.875,
+     2.45
+    ],
+    [
+     1.0,
+     2.79
+    ]
+   ]
+  },
+  {
+   "i": 20,
+   "s": 100.23,
+   "e": 106.6,
+   "who": "NARR",
+   "text": "You set the glass down on the bar and leave it there. The wooden steps creak under your bare feet.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.05,
+     0.32
+    ],
+    [
+     0.1,
+     0.64
+    ],
+    [
+     0.15,
+     0.96
+    ],
+    [
+     0.2,
+     1.27
+    ],
+    [
+     0.25,
+     1.59
+    ],
+    [
+     0.3,
+     1.91
+    ],
+    [
+     0.35,
+     2.23
+    ],
+    [
+     0.4,
+     2.55
+    ],
+    [
+     0.45,
+     2.87
+    ],
+    [
+     0.5,
+     3.19
+    ],
+    [
+     0.55,
+     3.5
+    ],
+    [
+     0.6,
+     3.82
+    ],
+    [
+     0.65,
+     4.14
+    ],
+    [
+     0.7,
+     4.46
+    ],
+    [
+     0.75,
+     4.78
+    ],
+    [
+     0.8,
+     5.1
+    ],
+    [
+     0.85,
+     5.41
+    ],
+    [
+     0.9,
+     5.73
+    ],
+    [
+     0.95,
+     6.05
+    ],
+    [
+     1.0,
+     6.37
+    ]
+   ]
+  },
+  {
+   "i": 21,
+   "s": 106.95,
+   "e": 116.83,
+   "who": "NARR",
+   "text": "On the roof the wind is cooler. String lights hum, the ocean is a long way off, and the crickets are loud. He leans on the rail and doesn't turn around.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.032,
+     0.32
+    ],
+    [
+     0.065,
+     0.64
+    ],
+    [
+     0.097,
+     0.96
+    ],
+    [
+     0.129,
+     1.27
+    ],
+    [
+     0.161,
+     1.59
+    ],
+    [
+     0.194,
+     1.91
+    ],
+    [
+     0.226,
+     2.23
+    ],
+    [
+     0.258,
+     2.55
+    ],
+    [
+     0.29,
+     2.87
+    ],
+    [
+     0.323,
+     3.19
+    ],
+    [
+     0.355,
+     3.51
+    ],
+    [
+     0.387,
+     3.82
+    ],
+    [
+     0.419,
+     4.14
+    ],
+    [
+     0.452,
+     4.46
+    ],
+    [
+     0.484,
+     4.78
+    ],
+    [
+     0.516,
+     5.1
+    ],
+    [
+     0.548,
+     5.42
+    ],
+    [
+     0.581,
+     5.74
+    ],
+    [
+     0.613,
+     6.06
+    ],
+    [
+     0.645,
+     6.37
+    ],
+    [
+     0.677,
+     6.69
+    ],
+    [
+     0.71,
+     7.01
+    ],
+    [
+     0.742,
+     7.33
+    ],
+    [
+     0.774,
+     7.65
+    ],
+    [
+     0.806,
+     7.97
+    ],
+    [
+     0.839,
+     8.29
+    ],
+    [
+     0.871,
+     8.61
+    ],
+    [
+     0.903,
+     8.92
+    ],
+    [
+     0.935,
+     9.24
+    ],
+    [
+     0.968,
+     9.56
+    ],
+    [
+     1.0,
+     9.88
+    ]
+   ]
+  },
+  {
+   "i": 22,
+   "s": 117.18,
+   "e": 121.92,
+   "who": "Jasper",
+   "text": "Everyone down there's selling something. Even the ones who don't need to.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.4
+    ],
+    [
+     0.167,
+     0.79
+    ],
+    [
+     0.25,
+     1.19
+    ],
+    [
+     0.333,
+     1.58
+    ],
+    [
+     0.417,
+     1.98
+    ],
+    [
+     0.5,
+     2.37
+    ],
+    [
+     0.583,
+     2.77
+    ],
+    [
+     0.667,
+     3.16
+    ],
+    [
+     0.75,
+     3.56
+    ],
+    [
+     0.833,
+     3.95
+    ],
+    [
+     0.917,
+     4.35
+    ],
+    [
+     1.0,
+     4.75
+    ]
+   ]
+  },
+  {
+   "i": 23,
+   "s": 122.27,
+   "e": 124.22,
+   "who": "NARR",
+   "text": "You ask him what he's selling.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.167,
+     0.33
+    ],
+    [
+     0.333,
+     0.65
+    ],
+    [
+     0.5,
+     0.98
+    ],
+    [
+     0.667,
+     1.3
+    ],
+    [
+     0.833,
+     1.62
+    ],
+    [
+     1.0,
+     1.95
+    ]
+   ]
+  },
+  {
+   "i": 24,
+   "s": 124.57,
+   "e": 127.24,
+   "who": "Jasper",
+   "text": "Nothing. Would you believe me either way?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.38
+    ],
+    [
+     0.286,
+     0.76
+    ],
+    [
+     0.429,
+     1.14
+    ],
+    [
+     0.571,
+     1.52
+    ],
+    [
+     0.714,
+     1.9
+    ],
+    [
+     0.857,
+     2.28
+    ],
+    [
+     1.0,
+     2.67
+    ]
+   ]
+  },
+  {
+   "i": 25,
+   "s": 127.59,
+   "e": 131.23,
+   "who": "Jasper",
+   "text": "[quietly] Ask me a better question. Why'd you come here?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.36
+    ],
+    [
+     0.2,
+     0.73
+    ],
+    [
+     0.3,
+     1.09
+    ],
+    [
+     0.4,
+     1.46
+    ],
+    [
+     0.5,
+     1.82
+    ],
+    [
+     0.6,
+     2.18
+    ],
+    [
+     0.7,
+     2.55
+    ],
+    [
+     0.8,
+     2.91
+    ],
+    [
+     0.9,
+     3.28
+    ],
+    [
+     1.0,
+     3.64
+    ]
+   ]
+  },
+  {
+   "i": 26,
+   "s": 131.58,
+   "e": 134.83,
+   "who": "NARR",
+   "text": "You tell him you came for a real one, not a check.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.27
+    ],
+    [
+     0.167,
+     0.54
+    ],
+    [
+     0.25,
+     0.81
+    ],
+    [
+     0.333,
+     1.08
+    ],
+    [
+     0.417,
+     1.35
+    ],
+    [
+     0.5,
+     1.62
+    ],
+    [
+     0.583,
+     1.9
+    ],
+    [
+     0.667,
+     2.17
+    ],
+    [
+     0.75,
+     2.44
+    ],
+    [
+     0.833,
+     2.71
+    ],
+    [
+     0.917,
+     2.98
+    ],
+    [
+     1.0,
+     3.25
+    ]
+   ]
+  },
+  {
+   "i": 27,
+   "s": 135.18,
+   "e": 138.04,
+   "who": "NARR",
+   "text": "For a second, the corner of his mouth moves.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.111,
+     0.32
+    ],
+    [
+     0.222,
+     0.64
+    ],
+    [
+     0.333,
+     0.95
+    ],
+    [
+     0.444,
+     1.27
+    ],
+    [
+     0.556,
+     1.59
+    ],
+    [
+     0.667,
+     1.91
+    ],
+    [
+     0.778,
+     2.22
+    ],
+    [
+     0.889,
+     2.54
+    ],
+    [
+     1.0,
+     2.86
+    ]
+   ]
+  },
+  {
+   "i": 28,
+   "s": 138.39,
+   "e": 140.86,
+   "who": "Jasper",
+   "text": "Huh. That's not what they usually say.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.35
+    ],
+    [
+     0.286,
+     0.71
+    ],
+    [
+     0.429,
+     1.06
+    ],
+    [
+     0.571,
+     1.41
+    ],
+    [
+     0.714,
+     1.76
+    ],
+    [
+     0.857,
+     2.12
+    ],
+    [
+     1.0,
+     2.47
+    ]
+   ]
+  },
+  {
+   "i": 29,
+   "s": 141.21,
+   "e": 147.32,
+   "who": "NARR",
+   "text": "Down below, a gong. The music cuts out. In the quiet, all you can hear is the torches hissing.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.053,
+     0.32
+    ],
+    [
+     0.105,
+     0.64
+    ],
+    [
+     0.158,
+     0.96
+    ],
+    [
+     0.211,
+     1.29
+    ],
+    [
+     0.263,
+     1.61
+    ],
+    [
+     0.316,
+     1.93
+    ],
+    [
+     0.368,
+     2.25
+    ],
+    [
+     0.421,
+     2.57
+    ],
+    [
+     0.474,
+     2.89
+    ],
+    [
+     0.526,
+     3.22
+    ],
+    [
+     0.579,
+     3.54
+    ],
+    [
+     0.632,
+     3.86
+    ],
+    [
+     0.684,
+     4.18
+    ],
+    [
+     0.737,
+     4.5
+    ],
+    [
+     0.789,
+     4.82
+    ],
+    [
+     0.842,
+     5.15
+    ],
+    [
+     0.895,
+     5.47
+    ],
+    [
+     0.947,
+     5.79
+    ],
+    [
+     1.0,
+     6.11
+    ]
+   ]
+  },
+  {
+   "i": 30,
+   "s": 147.67,
+   "e": 152.15,
+   "who": "Mei",
+   "text": "Midnight, everyone. Ladies, step up. And our front-runner goes first.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.45
+    ],
+    [
+     0.2,
+     0.9
+    ],
+    [
+     0.3,
+     1.35
+    ],
+    [
+     0.4,
+     1.79
+    ],
+    [
+     0.5,
+     2.24
+    ],
+    [
+     0.6,
+     2.69
+    ],
+    [
+     0.7,
+     3.14
+    ],
+    [
+     0.8,
+     3.59
+    ],
+    [
+     0.9,
+     4.04
+    ],
+    [
+     1.0,
+     4.49
+    ]
+   ]
+  },
+  {
+   "i": 31,
+   "s": 152.5,
+   "e": 162.77,
+   "who": "NARR",
+   "text": "Back by the fire, every face turns toward you. Wes stands by the bar, his grin a little too ready. Jasper stays at the edge of the light with his arms folded.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.031,
+     0.32
+    ],
+    [
+     0.062,
+     0.64
+    ],
+    [
+     0.094,
+     0.96
+    ],
+    [
+     0.125,
+     1.28
+    ],
+    [
+     0.156,
+     1.6
+    ],
+    [
+     0.188,
+     1.93
+    ],
+    [
+     0.219,
+     2.25
+    ],
+    [
+     0.25,
+     2.57
+    ],
+    [
+     0.281,
+     2.89
+    ],
+    [
+     0.312,
+     3.21
+    ],
+    [
+     0.344,
+     3.53
+    ],
+    [
+     0.375,
+     3.85
+    ],
+    [
+     0.406,
+     4.17
+    ],
+    [
+     0.438,
+     4.49
+    ],
+    [
+     0.469,
+     4.81
+    ],
+    [
+     0.5,
+     5.13
+    ],
+    [
+     0.531,
+     5.46
+    ],
+    [
+     0.562,
+     5.78
+    ],
+    [
+     0.594,
+     6.1
+    ],
+    [
+     0.625,
+     6.42
+    ],
+    [
+     0.656,
+     6.74
+    ],
+    [
+     0.688,
+     7.06
+    ],
+    [
+     0.719,
+     7.38
+    ],
+    [
+     0.75,
+     7.7
+    ],
+    [
+     0.781,
+     8.02
+    ],
+    [
+     0.812,
+     8.34
+    ],
+    [
+     0.844,
+     8.67
+    ],
+    [
+     0.875,
+     8.99
+    ],
+    [
+     0.906,
+     9.31
+    ],
+    [
+     0.938,
+     9.63
+    ],
+    [
+     0.969,
+     9.95
+    ],
+    [
+     1.0,
+     10.27
+    ]
+   ]
+  },
+  {
+   "i": 32,
+   "s": 163.12,
+   "e": 167.09,
+   "who": "Sloane",
+   "text": "[softly] Choose carefully. Whoever you don't take... is mine.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.111,
+     0.44
+    ],
+    [
+     0.222,
+     0.88
+    ],
+    [
+     0.333,
+     1.32
+    ],
+    [
+     0.444,
+     1.76
+    ],
+    [
+     0.556,
+     2.2
+    ],
+    [
+     0.667,
+     2.64
+    ],
+    [
+     0.778,
+     3.08
+    ],
+    [
+     0.889,
+     3.52
+    ],
+    [
+     1.0,
+     3.97
+    ]
+   ]
+  },
+  {
+   "i": 33,
+   "s": 167.44,
+   "e": 171.79,
+   "who": "NARR",
+   "text": "She means it. Her fingers are already drifting toward both of them.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.36
+    ],
+    [
+     0.167,
+     0.73
+    ],
+    [
+     0.25,
+     1.09
+    ],
+    [
+     0.333,
+     1.45
+    ],
+    [
+     0.417,
+     1.81
+    ],
+    [
+     0.5,
+     2.18
+    ],
+    [
+     0.583,
+     2.54
+    ],
+    [
+     0.667,
+     2.9
+    ],
+    [
+     0.75,
+     3.27
+    ],
+    [
+     0.833,
+     3.63
+    ],
+    [
+     0.917,
+     3.99
+    ],
+    [
+     1.0,
+     4.36
+    ]
+   ]
+  },
+  {
+   "i": 34,
+   "s": 172.14,
+   "e": 177.8,
+   "who": "Wes",
+   "text": "No pressure. I'm just the guy who already knows how you take your coffee. Black, right?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.35
+    ],
+    [
+     0.125,
+     0.71
+    ],
+    [
+     0.188,
+     1.06
+    ],
+    [
+     0.25,
+     1.41
+    ],
+    [
+     0.312,
+     1.77
+    ],
+    [
+     0.375,
+     2.12
+    ],
+    [
+     0.438,
+     2.47
+    ],
+    [
+     0.5,
+     2.83
+    ],
+    [
+     0.562,
+     3.18
+    ],
+    [
+     0.625,
+     3.53
+    ],
+    [
+     0.688,
+     3.89
+    ],
+    [
+     0.75,
+     4.24
+    ],
+    [
+     0.812,
+     4.59
+    ],
+    [
+     0.875,
+     4.95
+    ],
+    [
+     0.938,
+     5.3
+    ],
+    [
+     1.0,
+     5.66
+    ]
+   ]
+  },
+  {
+   "i": 35,
+   "s": 178.15,
+   "e": 180.1,
+   "who": "Jasper",
+   "text": "Pick for a reason. Not a face.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.28
+    ],
+    [
+     0.286,
+     0.56
+    ],
+    [
+     0.429,
+     0.84
+    ],
+    [
+     0.571,
+     1.11
+    ],
+    [
+     0.714,
+     1.39
+    ],
+    [
+     0.857,
+     1.67
+    ],
+    [
+     1.0,
+     1.95
+    ]
+   ]
+  },
+  {
+   "i": 36,
+   "s": 180.45,
+   "e": 185.45,
+   "who": "Mei",
+   "text": "One choice. Two men. And the whole island watching. So. Who's it going to be?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.067,
+     0.33
+    ],
+    [
+     0.133,
+     0.67
+    ],
+    [
+     0.2,
+     1.0
+    ],
+    [
+     0.267,
+     1.33
+    ],
+    [
+     0.333,
+     1.67
+    ],
+    [
+     0.4,
+     2.0
+    ],
+    [
+     0.467,
+     2.34
+    ],
+    [
+     0.533,
+     2.67
+    ],
+    [
+     0.6,
+     3.0
+    ],
+    [
+     0.667,
+     3.34
+    ],
+    [
+     0.733,
+     3.67
+    ],
+    [
+     0.8,
+     4.0
+    ],
+    [
+     0.867,
+     4.34
+    ],
+    [
+     0.933,
+     4.67
+    ],
+    [
+     1.0,
+     5.0
+    ]
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "s": 0.0,
+   "e": 5.5,
+   "clip": "o01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o01.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 5.5,
+   "e": 12.09,
+   "clip": "o00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 12.09,
+   "e": 20.33,
+   "clip": "o03",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o03.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o03.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 20.33,
+   "e": 26.66,
+   "clip": "o02",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o02.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o02.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 26.66,
+   "e": 37.76,
+   "clip": "o04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 37.76,
+   "e": 42.53,
+   "clip": "o05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 42.53,
+   "e": 45.61,
+   "clip": "o06",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o06.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o06.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 45.61,
+   "e": 48.37,
+   "clip": "o05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 48.37,
+   "e": 59.21,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 59.21,
+   "e": 65.21,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/s00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 65.21,
+   "e": 70.7,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 70.7,
+   "e": 74.36,
+   "clip": "s01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/s01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/s01.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 74.36,
+   "e": 84.03,
+   "clip": "idle",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/idle.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/idle.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 84.03,
+   "e": 91.79,
+   "clip": "s02",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/s02.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/s02.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 91.79,
+   "e": 100.23,
+   "clip": "c00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 100.23,
+   "e": 106.95,
+   "clip": "c01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c01.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 106.95,
+   "e": 122.27,
+   "clip": "c02",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c02.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c02.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 122.27,
+   "e": 127.59,
+   "clip": "c03",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c03.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c03.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 127.59,
+   "e": 135.18,
+   "clip": "c04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 135.18,
+   "e": 138.39,
+   "clip": "c00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 138.39,
+   "e": 141.21,
+   "clip": "c05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 141.21,
+   "e": 147.67,
+   "clip": "o00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 147.67,
+   "e": 152.5,
+   "clip": "o04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 152.5,
+   "e": 163.12,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/s00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 163.12,
+   "e": 172.14,
+   "clip": "o05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 172.14,
+   "e": 178.15,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 178.15,
+   "e": 180.45,
+   "clip": "c00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/c00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/c00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 180.45,
+   "e": 186.3,
+   "clip": "o01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/island/still/md/o01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/island/still/lo/o01.jpg",
+    "hd": null
+   }
+  }
+ ],
+ "prompt": "The midnight bell has just faded. Mei is waiting for a name, and Sloane is waiting to take whoever you leave behind. Who do you walk to?",
+ "choices": [
+  "I cross the bonfire and take Wes's hand: \"You.\"",
+  "I walk up to Jasper at the edge of the firelight: \"I pick you.\""
+ ],
+ "ending": false,
+ "_mock_timing": true
+}

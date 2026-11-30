@@ -1,0 +1,2583 @@
+{
+ "series": "rafael",
+ "n": 1,
+ "kind": "produced",
+ "title": "The Part That Wasn't an Act",
+ "audio": "https://storage.googleapis.com/narra-pv-media/ep1/rafael.en.mp3",
+ "dur": 176.3,
+ "cues": [
+  {
+   "i": 0,
+   "s": 0.6,
+   "e": 5.93,
+   "who": "NARR",
+   "text": "Friday, early evening. Your phone buzzes against the kitchen counter. Evan. Again.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.44
+    ],
+    [
+     0.167,
+     0.89
+    ],
+    [
+     0.25,
+     1.33
+    ],
+    [
+     0.333,
+     1.78
+    ],
+    [
+     0.417,
+     2.22
+    ],
+    [
+     0.5,
+     2.67
+    ],
+    [
+     0.583,
+     3.11
+    ],
+    [
+     0.667,
+     3.55
+    ],
+    [
+     0.75,
+     4.0
+    ],
+    [
+     0.833,
+     4.44
+    ],
+    [
+     0.917,
+     4.89
+    ],
+    [
+     1.0,
+     5.33
+    ]
+   ]
+  },
+  {
+   "i": 1,
+   "s": 6.28,
+   "e": 7.88,
+   "who": "Rafael",
+   "text": "Evan again?",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 2,
+   "s": 8.23,
+   "e": 12.0,
+   "who": "NARR",
+   "text": "Fourth call today, you tell him. You broke up a month ago.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.083,
+     0.31
+    ],
+    [
+     0.167,
+     0.63
+    ],
+    [
+     0.25,
+     0.94
+    ],
+    [
+     0.333,
+     1.26
+    ],
+    [
+     0.417,
+     1.57
+    ],
+    [
+     0.5,
+     1.89
+    ],
+    [
+     0.583,
+     2.2
+    ],
+    [
+     0.667,
+     2.51
+    ],
+    [
+     0.75,
+     2.83
+    ],
+    [
+     0.833,
+     3.14
+    ],
+    [
+     0.917,
+     3.46
+    ],
+    [
+     1.0,
+     3.77
+    ]
+   ]
+  },
+  {
+   "i": 3,
+   "s": 12.35,
+   "e": 15.67,
+   "who": "Rafael",
+   "text": "Want your roommate to pick up? I'm very convincing.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.111,
+     0.37
+    ],
+    [
+     0.222,
+     0.74
+    ],
+    [
+     0.333,
+     1.1
+    ],
+    [
+     0.444,
+     1.47
+    ],
+    [
+     0.556,
+     1.84
+    ],
+    [
+     0.667,
+     2.21
+    ],
+    [
+     0.778,
+     2.58
+    ],
+    [
+     0.889,
+     2.95
+    ],
+    [
+     1.0,
+     3.31
+    ]
+   ]
+  },
+  {
+   "i": 4,
+   "s": 16.02,
+   "e": 23.49,
+   "who": "NARR",
+   "text": "\"Tempting,\" you say. \"No.\" You grab your keys from the bowl by the door. Drinks with Maya at Cole's. Don't wait up.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.045,
+     0.34
+    ],
+    [
+     0.091,
+     0.68
+    ],
+    [
+     0.136,
+     1.02
+    ],
+    [
+     0.182,
+     1.36
+    ],
+    [
+     0.227,
+     1.7
+    ],
+    [
+     0.273,
+     2.04
+    ],
+    [
+     0.318,
+     2.38
+    ],
+    [
+     0.364,
+     2.72
+    ],
+    [
+     0.409,
+     3.06
+    ],
+    [
+     0.455,
+     3.4
+    ],
+    [
+     0.5,
+     3.74
+    ],
+    [
+     0.545,
+     4.08
+    ],
+    [
+     0.591,
+     4.42
+    ],
+    [
+     0.636,
+     4.76
+    ],
+    [
+     0.682,
+     5.1
+    ],
+    [
+     0.727,
+     5.44
+    ],
+    [
+     0.773,
+     5.78
+    ],
+    [
+     0.818,
+     6.12
+    ],
+    [
+     0.864,
+     6.46
+    ],
+    [
+     0.909,
+     6.8
+    ],
+    [
+     0.955,
+     7.14
+    ],
+    [
+     1.0,
+     7.48
+    ]
+   ]
+  },
+  {
+   "i": 5,
+   "s": 23.84,
+   "e": 27.22,
+   "who": "Rafael",
+   "text": "I'll be at Cole's later anyway. Text me if he shows.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.091,
+     0.31
+    ],
+    [
+     0.182,
+     0.61
+    ],
+    [
+     0.273,
+     0.92
+    ],
+    [
+     0.364,
+     1.23
+    ],
+    [
+     0.455,
+     1.54
+    ],
+    [
+     0.545,
+     1.84
+    ],
+    [
+     0.636,
+     2.15
+    ],
+    [
+     0.727,
+     2.46
+    ],
+    [
+     0.818,
+     2.77
+    ],
+    [
+     0.909,
+     3.07
+    ],
+    [
+     1.0,
+     3.38
+    ]
+   ]
+  },
+  {
+   "i": 6,
+   "s": 27.57,
+   "e": 33.48,
+   "who": "NARR",
+   "text": "You don't text. A few drinks in, Maya steps away to the bar, and Evan slides into her seat.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.053,
+     0.31
+    ],
+    [
+     0.105,
+     0.62
+    ],
+    [
+     0.158,
+     0.93
+    ],
+    [
+     0.211,
+     1.25
+    ],
+    [
+     0.263,
+     1.56
+    ],
+    [
+     0.316,
+     1.87
+    ],
+    [
+     0.368,
+     2.18
+    ],
+    [
+     0.421,
+     2.49
+    ],
+    [
+     0.474,
+     2.8
+    ],
+    [
+     0.526,
+     3.11
+    ],
+    [
+     0.579,
+     3.42
+    ],
+    [
+     0.632,
+     3.74
+    ],
+    [
+     0.684,
+     4.05
+    ],
+    [
+     0.737,
+     4.36
+    ],
+    [
+     0.789,
+     4.67
+    ],
+    [
+     0.842,
+     4.98
+    ],
+    [
+     0.895,
+     5.29
+    ],
+    [
+     0.947,
+     5.6
+    ],
+    [
+     1.0,
+     5.92
+    ]
+   ]
+  },
+  {
+   "i": 7,
+   "s": 33.84,
+   "e": 37.22,
+   "who": "Evan",
+   "text": "Come on. You can barely sit up. I'll drive you home.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.091,
+     0.31
+    ],
+    [
+     0.182,
+     0.61
+    ],
+    [
+     0.273,
+     0.92
+    ],
+    [
+     0.364,
+     1.23
+    ],
+    [
+     0.455,
+     1.54
+    ],
+    [
+     0.545,
+     1.84
+    ],
+    [
+     0.636,
+     2.15
+    ],
+    [
+     0.727,
+     2.46
+    ],
+    [
+     0.818,
+     2.77
+    ],
+    [
+     0.909,
+     3.07
+    ],
+    [
+     1.0,
+     3.38
+    ]
+   ]
+  },
+  {
+   "i": 8,
+   "s": 37.56,
+   "e": 42.77,
+   "who": "NARR",
+   "text": "You tell him no. You're good. You're so good. His hand closes around your wrist.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.067,
+     0.35
+    ],
+    [
+     0.133,
+     0.69
+    ],
+    [
+     0.2,
+     1.04
+    ],
+    [
+     0.267,
+     1.39
+    ],
+    [
+     0.333,
+     1.73
+    ],
+    [
+     0.4,
+     2.08
+    ],
+    [
+     0.467,
+     2.43
+    ],
+    [
+     0.533,
+     2.77
+    ],
+    [
+     0.6,
+     3.12
+    ],
+    [
+     0.667,
+     3.47
+    ],
+    [
+     0.733,
+     3.81
+    ],
+    [
+     0.8,
+     4.16
+    ],
+    [
+     0.867,
+     4.51
+    ],
+    [
+     0.933,
+     4.85
+    ],
+    [
+     1.0,
+     5.2
+    ]
+   ]
+  },
+  {
+   "i": 9,
+   "s": 43.11,
+   "e": 44.71,
+   "who": "Evan",
+   "text": "Let's go.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 10,
+   "s": 45.06,
+   "e": 50.39,
+   "who": "NARR",
+   "text": "You stand too fast. The floor tilts. Then there's a warm, steady arm at your back.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.062,
+     0.33
+    ],
+    [
+     0.125,
+     0.67
+    ],
+    [
+     0.188,
+     1.0
+    ],
+    [
+     0.25,
+     1.33
+    ],
+    [
+     0.312,
+     1.67
+    ],
+    [
+     0.375,
+     2.0
+    ],
+    [
+     0.438,
+     2.33
+    ],
+    [
+     0.5,
+     2.67
+    ],
+    [
+     0.562,
+     3.0
+    ],
+    [
+     0.625,
+     3.33
+    ],
+    [
+     0.688,
+     3.66
+    ],
+    [
+     0.75,
+     4.0
+    ],
+    [
+     0.812,
+     4.33
+    ],
+    [
+     0.875,
+     4.66
+    ],
+    [
+     0.938,
+     5.0
+    ],
+    [
+     1.0,
+     5.33
+    ]
+   ]
+  },
+  {
+   "i": 11,
+   "s": 50.74,
+   "e": 52.34,
+   "who": "Rafael",
+   "text": "Whoa. I got you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.75,
+     1.2
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 12,
+   "s": 52.7,
+   "e": 59.78,
+   "who": "NARR",
+   "text": "His jacket smells like engine oil and cold night air. You say his name. Then, louder: \"This is my boyfriend.\"",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.05,
+     0.35
+    ],
+    [
+     0.1,
+     0.71
+    ],
+    [
+     0.15,
+     1.06
+    ],
+    [
+     0.2,
+     1.42
+    ],
+    [
+     0.25,
+     1.77
+    ],
+    [
+     0.3,
+     2.13
+    ],
+    [
+     0.35,
+     2.48
+    ],
+    [
+     0.4,
+     2.83
+    ],
+    [
+     0.45,
+     3.19
+    ],
+    [
+     0.5,
+     3.54
+    ],
+    [
+     0.55,
+     3.9
+    ],
+    [
+     0.6,
+     4.25
+    ],
+    [
+     0.65,
+     4.61
+    ],
+    [
+     0.7,
+     4.96
+    ],
+    [
+     0.75,
+     5.31
+    ],
+    [
+     0.8,
+     5.67
+    ],
+    [
+     0.85,
+     6.02
+    ],
+    [
+     0.9,
+     6.38
+    ],
+    [
+     0.95,
+     6.73
+    ],
+    [
+     1.0,
+     7.08
+    ]
+   ]
+  },
+  {
+   "i": 13,
+   "s": 60.13,
+   "e": 62.54,
+   "who": "Evan",
+   "text": "Since when? You two are just friends.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.34
+    ],
+    [
+     0.286,
+     0.69
+    ],
+    [
+     0.429,
+     1.03
+    ],
+    [
+     0.571,
+     1.37
+    ],
+    [
+     0.714,
+     1.72
+    ],
+    [
+     0.857,
+     2.06
+    ],
+    [
+     1.0,
+     2.41
+    ]
+   ]
+  },
+  {
+   "i": 14,
+   "s": 62.89,
+   "e": 69.52,
+   "who": "NARR",
+   "text": "You turn to Rafael. \"Kiss me. Make him believe it.\" He looks at you for one long second. Then he does.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.048,
+     0.32
+    ],
+    [
+     0.095,
+     0.63
+    ],
+    [
+     0.143,
+     0.95
+    ],
+    [
+     0.19,
+     1.26
+    ],
+    [
+     0.238,
+     1.58
+    ],
+    [
+     0.286,
+     1.89
+    ],
+    [
+     0.333,
+     2.21
+    ],
+    [
+     0.381,
+     2.53
+    ],
+    [
+     0.429,
+     2.84
+    ],
+    [
+     0.476,
+     3.16
+    ],
+    [
+     0.524,
+     3.47
+    ],
+    [
+     0.571,
+     3.79
+    ],
+    [
+     0.619,
+     4.1
+    ],
+    [
+     0.667,
+     4.42
+    ],
+    [
+     0.714,
+     4.74
+    ],
+    [
+     0.762,
+     5.05
+    ],
+    [
+     0.81,
+     5.37
+    ],
+    [
+     0.857,
+     5.68
+    ],
+    [
+     0.905,
+     6.0
+    ],
+    [
+     0.952,
+     6.31
+    ],
+    [
+     1.0,
+     6.63
+    ]
+   ]
+  },
+  {
+   "i": 15,
+   "s": 69.87,
+   "e": 73.12,
+   "who": "NARR",
+   "text": "When it ends, the chair across the table is empty.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.33
+    ],
+    [
+     0.2,
+     0.65
+    ],
+    [
+     0.3,
+     0.97
+    ],
+    [
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     1.62
+    ],
+    [
+     0.6,
+     1.95
+    ],
+    [
+     0.7,
+     2.27
+    ],
+    [
+     0.8,
+     2.6
+    ],
+    [
+     0.9,
+     2.92
+    ],
+    [
+     1.0,
+     3.25
+    ]
+   ]
+  },
+  {
+   "i": 16,
+   "s": 73.47,
+   "e": 75.06,
+   "who": "Rafael",
+   "text": "[quietly] He's gone.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.333,
+     0.53
+    ],
+    [
+     0.667,
+     1.07
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 17,
+   "s": 75.42,
+   "e": 77.89,
+   "who": "Rafael",
+   "text": "Okay. Water. Then I'm taking you home.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.35
+    ],
+    [
+     0.286,
+     0.71
+    ],
+    [
+     0.429,
+     1.06
+    ],
+    [
+     0.571,
+     1.41
+    ],
+    [
+     0.714,
+     1.76
+    ],
+    [
+     0.857,
+     2.12
+    ],
+    [
+     1.0,
+     2.47
+    ]
+   ]
+  },
+  {
+   "i": 18,
+   "s": 78.24,
+   "e": 91.43,
+   "who": "NARR",
+   "text": "Saturday morning. Pale light through blinds that aren't yours. Sheets that smell like his laundry soap. You're in Rafael's room, still in last night's clothes. He's up already, sitting in the desk chair.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.03,
+     0.4
+    ],
+    [
+     0.061,
+     0.8
+    ],
+    [
+     0.091,
+     1.2
+    ],
+    [
+     0.121,
+     1.6
+    ],
+    [
+     0.152,
+     2.0
+    ],
+    [
+     0.182,
+     2.4
+    ],
+    [
+     0.212,
+     2.8
+    ],
+    [
+     0.242,
+     3.2
+    ],
+    [
+     0.273,
+     3.6
+    ],
+    [
+     0.303,
+     4.0
+    ],
+    [
+     0.333,
+     4.4
+    ],
+    [
+     0.364,
+     4.8
+    ],
+    [
+     0.394,
+     5.2
+    ],
+    [
+     0.424,
+     5.6
+    ],
+    [
+     0.455,
+     6.0
+    ],
+    [
+     0.485,
+     6.4
+    ],
+    [
+     0.515,
+     6.8
+    ],
+    [
+     0.545,
+     7.2
+    ],
+    [
+     0.576,
+     7.6
+    ],
+    [
+     0.606,
+     8.0
+    ],
+    [
+     0.636,
+     8.4
+    ],
+    [
+     0.667,
+     8.8
+    ],
+    [
+     0.697,
+     9.2
+    ],
+    [
+     0.727,
+     9.6
+    ],
+    [
+     0.758,
+     10.0
+    ],
+    [
+     0.788,
+     10.4
+    ],
+    [
+     0.818,
+     10.8
+    ],
+    [
+     0.848,
+     11.2
+    ],
+    [
+     0.879,
+     11.6
+    ],
+    [
+     0.909,
+     12.0
+    ],
+    [
+     0.939,
+     12.4
+    ],
+    [
+     0.97,
+     12.8
+    ],
+    [
+     1.0,
+     13.2
+    ]
+   ]
+  },
+  {
+   "i": 19,
+   "s": 91.78,
+   "e": 93.38,
+   "who": "Rafael",
+   "text": "Awake? Water's here.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.333,
+     0.53
+    ],
+    [
+     0.667,
+     1.07
+    ],
+    [
+     1.0,
+     1.6
+    ]
+   ]
+  },
+  {
+   "i": 20,
+   "s": 93.73,
+   "e": 100.23,
+   "who": "NARR",
+   "text": "A glass slides across the nightstand, close enough to reach. Down the hall, the coffee machine hums.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.059,
+     0.38
+    ],
+    [
+     0.118,
+     0.76
+    ],
+    [
+     0.176,
+     1.15
+    ],
+    [
+     0.235,
+     1.53
+    ],
+    [
+     0.294,
+     1.91
+    ],
+    [
+     0.353,
+     2.29
+    ],
+    [
+     0.412,
+     2.68
+    ],
+    [
+     0.471,
+     3.06
+    ],
+    [
+     0.529,
+     3.44
+    ],
+    [
+     0.588,
+     3.82
+    ],
+    [
+     0.647,
+     4.21
+    ],
+    [
+     0.706,
+     4.59
+    ],
+    [
+     0.765,
+     4.97
+    ],
+    [
+     0.824,
+     5.35
+    ],
+    [
+     0.882,
+     5.74
+    ],
+    [
+     0.941,
+     6.12
+    ],
+    [
+     1.0,
+     6.5
+    ]
+   ]
+  },
+  {
+   "i": 21,
+   "s": 100.58,
+   "e": 107.08,
+   "who": "Rafael",
+   "text": "Leave the coffee if your head hurts. Temporary boyfriend duty last night. I thought I did all right.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.056,
+     0.36
+    ],
+    [
+     0.111,
+     0.72
+    ],
+    [
+     0.167,
+     1.08
+    ],
+    [
+     0.222,
+     1.44
+    ],
+    [
+     0.278,
+     1.81
+    ],
+    [
+     0.333,
+     2.17
+    ],
+    [
+     0.389,
+     2.53
+    ],
+    [
+     0.444,
+     2.89
+    ],
+    [
+     0.5,
+     3.25
+    ],
+    [
+     0.556,
+     3.61
+    ],
+    [
+     0.611,
+     3.97
+    ],
+    [
+     0.667,
+     4.33
+    ],
+    [
+     0.722,
+     4.69
+    ],
+    [
+     0.778,
+     5.06
+    ],
+    [
+     0.833,
+     5.42
+    ],
+    [
+     0.889,
+     5.78
+    ],
+    [
+     0.944,
+     6.14
+    ],
+    [
+     1.0,
+     6.5
+    ]
+   ]
+  },
+  {
+   "i": 22,
+   "s": 107.43,
+   "e": 112.96,
+   "who": "NARR",
+   "text": "You laugh, and it hurts. He grins. Then the grin fades, and the room goes very quiet.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.059,
+     0.33
+    ],
+    [
+     0.118,
+     0.65
+    ],
+    [
+     0.176,
+     0.98
+    ],
+    [
+     0.235,
+     1.3
+    ],
+    [
+     0.294,
+     1.62
+    ],
+    [
+     0.353,
+     1.95
+    ],
+    [
+     0.412,
+     2.28
+    ],
+    [
+     0.471,
+     2.6
+    ],
+    [
+     0.529,
+     2.93
+    ],
+    [
+     0.588,
+     3.25
+    ],
+    [
+     0.647,
+     3.58
+    ],
+    [
+     0.706,
+     3.9
+    ],
+    [
+     0.765,
+     4.23
+    ],
+    [
+     0.824,
+     4.55
+    ],
+    [
+     0.882,
+     4.88
+    ],
+    [
+     0.941,
+     5.2
+    ],
+    [
+     1.0,
+     5.53
+    ]
+   ]
+  },
+  {
+   "i": 23,
+   "s": 113.31,
+   "e": 115.65,
+   "who": "Rafael",
+   "text": "One thing needs clearing up, though.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.167,
+     0.39
+    ],
+    [
+     0.333,
+     0.78
+    ],
+    [
+     0.5,
+     1.17
+    ],
+    [
+     0.667,
+     1.56
+    ],
+    [
+     0.833,
+     1.95
+    ],
+    [
+     1.0,
+     2.34
+    ]
+   ]
+  },
+  {
+   "i": 24,
+   "s": 116.0,
+   "e": 118.47,
+   "who": "Rafael",
+   "text": "Keeping Evan off your back was an act.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.31
+    ],
+    [
+     0.25,
+     0.62
+    ],
+    [
+     0.375,
+     0.93
+    ],
+    [
+     0.5,
+     1.24
+    ],
+    [
+     0.625,
+     1.54
+    ],
+    [
+     0.75,
+     1.85
+    ],
+    [
+     0.875,
+     2.16
+    ],
+    [
+     1.0,
+     2.47
+    ]
+   ]
+  },
+  {
+   "i": 25,
+   "s": 118.81,
+   "e": 121.16,
+   "who": "Rafael",
+   "text": "[softly] Wanting to kiss you wasn't.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.167,
+     0.39
+    ],
+    [
+     0.333,
+     0.78
+    ],
+    [
+     0.5,
+     1.17
+    ],
+    [
+     0.667,
+     1.56
+    ],
+    [
+     0.833,
+     1.95
+    ],
+    [
+     1.0,
+     2.34
+    ]
+   ]
+  },
+  {
+   "i": 26,
+   "s": 121.5,
+   "e": 129.76,
+   "who": "NARR",
+   "text": "In the kitchen, the coffee machine beeps. He doesn't turn toward it. He doesn't reach for a joke. He just keeps looking at you.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.042,
+     0.34
+    ],
+    [
+     0.083,
+     0.69
+    ],
+    [
+     0.125,
+     1.03
+    ],
+    [
+     0.167,
+     1.38
+    ],
+    [
+     0.208,
+     1.72
+    ],
+    [
+     0.25,
+     2.06
+    ],
+    [
+     0.292,
+     2.41
+    ],
+    [
+     0.333,
+     2.75
+    ],
+    [
+     0.375,
+     3.1
+    ],
+    [
+     0.417,
+     3.44
+    ],
+    [
+     0.458,
+     3.78
+    ],
+    [
+     0.5,
+     4.13
+    ],
+    [
+     0.542,
+     4.47
+    ],
+    [
+     0.583,
+     4.82
+    ],
+    [
+     0.625,
+     5.16
+    ],
+    [
+     0.667,
+     5.5
+    ],
+    [
+     0.708,
+     5.85
+    ],
+    [
+     0.75,
+     6.19
+    ],
+    [
+     0.792,
+     6.54
+    ],
+    [
+     0.833,
+     6.88
+    ],
+    [
+     0.875,
+     7.22
+    ],
+    [
+     0.917,
+     7.57
+    ],
+    [
+     0.958,
+     7.91
+    ],
+    [
+     1.0,
+     8.26
+    ]
+   ]
+  },
+  {
+   "i": 27,
+   "s": 130.11,
+   "e": 131.99,
+   "who": "Rafael",
+   "text": "I like you. Have for a while.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.143,
+     0.27
+    ],
+    [
+     0.286,
+     0.54
+    ],
+    [
+     0.429,
+     0.81
+    ],
+    [
+     0.571,
+     1.08
+    ],
+    [
+     0.714,
+     1.35
+    ],
+    [
+     0.857,
+     1.62
+    ],
+    [
+     1.0,
+     1.89
+    ]
+   ]
+  },
+  {
+   "i": 28,
+   "s": 132.34,
+   "e": 141.06,
+   "who": "Rafael",
+   "text": "And last night doesn't mean you agreed to anything. You'd been drinking. You asked for that kiss to get rid of him. Not because of me.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.038,
+     0.34
+    ],
+    [
+     0.077,
+     0.67
+    ],
+    [
+     0.115,
+     1.01
+    ],
+    [
+     0.154,
+     1.34
+    ],
+    [
+     0.192,
+     1.68
+    ],
+    [
+     0.231,
+     2.01
+    ],
+    [
+     0.269,
+     2.35
+    ],
+    [
+     0.308,
+     2.68
+    ],
+    [
+     0.346,
+     3.02
+    ],
+    [
+     0.385,
+     3.35
+    ],
+    [
+     0.423,
+     3.69
+    ],
+    [
+     0.462,
+     4.02
+    ],
+    [
+     0.5,
+     4.36
+    ],
+    [
+     0.538,
+     4.69
+    ],
+    [
+     0.577,
+     5.03
+    ],
+    [
+     0.615,
+     5.36
+    ],
+    [
+     0.654,
+     5.7
+    ],
+    [
+     0.692,
+     6.03
+    ],
+    [
+     0.731,
+     6.37
+    ],
+    [
+     0.769,
+     6.7
+    ],
+    [
+     0.808,
+     7.04
+    ],
+    [
+     0.846,
+     7.37
+    ],
+    [
+     0.885,
+     7.71
+    ],
+    [
+     0.923,
+     8.04
+    ],
+    [
+     0.962,
+     8.38
+    ],
+    [
+     1.0,
+     8.71
+    ]
+   ]
+  },
+  {
+   "i": 29,
+   "s": 141.41,
+   "e": 145.37,
+   "who": "NARR",
+   "text": "He rubs his palm down his jeans. One breath, slightly uneven.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.091,
+     0.36
+    ],
+    [
+     0.182,
+     0.72
+    ],
+    [
+     0.273,
+     1.08
+    ],
+    [
+     0.364,
+     1.44
+    ],
+    [
+     0.455,
+     1.8
+    ],
+    [
+     0.545,
+     2.16
+    ],
+    [
+     0.636,
+     2.52
+    ],
+    [
+     0.727,
+     2.88
+    ],
+    [
+     0.818,
+     3.24
+    ],
+    [
+     0.909,
+     3.6
+    ],
+    [
+     1.0,
+     3.97
+    ]
+   ]
+  },
+  {
+   "i": 30,
+   "s": 145.72,
+   "e": 152.74,
+   "who": "Rafael",
+   "text": "So. Will you go on a date with me? A real one. Not just dinner because we happen to be heading the same way.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.042,
+     0.29
+    ],
+    [
+     0.083,
+     0.59
+    ],
+    [
+     0.125,
+     0.88
+    ],
+    [
+     0.167,
+     1.17
+    ],
+    [
+     0.208,
+     1.46
+    ],
+    [
+     0.25,
+     1.76
+    ],
+    [
+     0.292,
+     2.05
+    ],
+    [
+     0.333,
+     2.34
+    ],
+    [
+     0.375,
+     2.63
+    ],
+    [
+     0.417,
+     2.93
+    ],
+    [
+     0.458,
+     3.22
+    ],
+    [
+     0.5,
+     3.51
+    ],
+    [
+     0.542,
+     3.8
+    ],
+    [
+     0.583,
+     4.09
+    ],
+    [
+     0.625,
+     4.39
+    ],
+    [
+     0.667,
+     4.68
+    ],
+    [
+     0.708,
+     4.97
+    ],
+    [
+     0.75,
+     5.27
+    ],
+    [
+     0.792,
+     5.56
+    ],
+    [
+     0.833,
+     5.85
+    ],
+    [
+     0.875,
+     6.14
+    ],
+    [
+     0.917,
+     6.43
+    ],
+    [
+     0.958,
+     6.73
+    ],
+    [
+     1.0,
+     7.02
+    ]
+   ]
+  },
+  {
+   "i": 31,
+   "s": 153.09,
+   "e": 161.09,
+   "who": "NARR",
+   "text": "Your keys are in the bowl by his. Your handwriting sits next to his on the grocery list on the fridge. Three years of this.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.04,
+     0.32
+    ],
+    [
+     0.08,
+     0.64
+    ],
+    [
+     0.12,
+     0.96
+    ],
+    [
+     0.16,
+     1.28
+    ],
+    [
+     0.2,
+     1.6
+    ],
+    [
+     0.24,
+     1.92
+    ],
+    [
+     0.28,
+     2.24
+    ],
+    [
+     0.32,
+     2.56
+    ],
+    [
+     0.36,
+     2.88
+    ],
+    [
+     0.4,
+     3.2
+    ],
+    [
+     0.44,
+     3.52
+    ],
+    [
+     0.48,
+     3.84
+    ],
+    [
+     0.52,
+     4.16
+    ],
+    [
+     0.56,
+     4.48
+    ],
+    [
+     0.6,
+     4.8
+    ],
+    [
+     0.64,
+     5.12
+    ],
+    [
+     0.68,
+     5.44
+    ],
+    [
+     0.72,
+     5.76
+    ],
+    [
+     0.76,
+     6.08
+    ],
+    [
+     0.8,
+     6.4
+    ],
+    [
+     0.84,
+     6.72
+    ],
+    [
+     0.88,
+     7.04
+    ],
+    [
+     0.92,
+     7.36
+    ],
+    [
+     0.96,
+     7.68
+    ],
+    [
+     1.0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "i": 32,
+   "s": 161.44,
+   "e": 170.93,
+   "who": "Rafael",
+   "text": "You don't have to answer right now. And you don't have to give an answer you don't want just to make me feel better. The water's yours either way.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.034,
+     0.33
+    ],
+    [
+     0.069,
+     0.65
+    ],
+    [
+     0.103,
+     0.98
+    ],
+    [
+     0.138,
+     1.31
+    ],
+    [
+     0.172,
+     1.64
+    ],
+    [
+     0.207,
+     1.96
+    ],
+    [
+     0.241,
+     2.29
+    ],
+    [
+     0.276,
+     2.62
+    ],
+    [
+     0.31,
+     2.95
+    ],
+    [
+     0.345,
+     3.27
+    ],
+    [
+     0.379,
+     3.6
+    ],
+    [
+     0.414,
+     3.93
+    ],
+    [
+     0.448,
+     4.25
+    ],
+    [
+     0.483,
+     4.58
+    ],
+    [
+     0.517,
+     4.91
+    ],
+    [
+     0.552,
+     5.24
+    ],
+    [
+     0.586,
+     5.56
+    ],
+    [
+     0.621,
+     5.89
+    ],
+    [
+     0.655,
+     6.22
+    ],
+    [
+     0.69,
+     6.54
+    ],
+    [
+     0.724,
+     6.87
+    ],
+    [
+     0.759,
+     7.2
+    ],
+    [
+     0.793,
+     7.53
+    ],
+    [
+     0.828,
+     7.85
+    ],
+    [
+     0.862,
+     8.18
+    ],
+    [
+     0.897,
+     8.51
+    ],
+    [
+     0.931,
+     8.84
+    ],
+    [
+     0.966,
+     9.16
+    ],
+    [
+     1.0,
+     9.49
+    ]
+   ]
+  },
+  {
+   "i": 33,
+   "s": 171.28,
+   "e": 175.5,
+   "who": "NARR",
+   "text": "He waits. He's sober. So are you. This time, nobody's pretending.",
+   "tm": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.091,
+     0.38
+    ],
+    [
+     0.182,
+     0.77
+    ],
+    [
+     0.273,
+     1.15
+    ],
+    [
+     0.364,
+     1.54
+    ],
+    [
+     0.455,
+     1.92
+    ],
+    [
+     0.545,
+     2.3
+    ],
+    [
+     0.636,
+     2.69
+    ],
+    [
+     0.727,
+     3.07
+    ],
+    [
+     0.818,
+     3.46
+    ],
+    [
+     0.909,
+     3.84
+    ],
+    [
+     1.0,
+     4.23
+    ]
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "s": 0.0,
+   "e": 8.23,
+   "clip": "o00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 8.23,
+   "e": 12.35,
+   "clip": "o01",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o01.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o01.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 12.35,
+   "e": 16.02,
+   "clip": "o02",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o02.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o02.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 16.02,
+   "e": 23.84,
+   "clip": "o03",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o03.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o03.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 23.84,
+   "e": 27.57,
+   "clip": "o05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 27.57,
+   "e": 33.84,
+   "clip": "o04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 33.84,
+   "e": 37.56,
+   "clip": "o06",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o06.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o06.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 37.56,
+   "e": 45.06,
+   "clip": "o07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/o07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/o07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 45.06,
+   "e": 52.7,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/s00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 52.7,
+   "e": 62.89,
+   "clip": "idle",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/idle.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/idle.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 62.89,
+   "e": 69.87,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/s00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 69.87,
+   "e": 73.47,
+   "clip": "idle",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/idle.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/idle.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 73.47,
+   "e": 75.42,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/s00.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 75.42,
+   "e": 78.24,
+   "clip": "idle",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/idle.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/idle.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 78.24,
+   "e": 100.58,
+   "clip": "c03",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c03.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c03.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 100.58,
+   "e": 113.31,
+   "clip": "c04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 113.31,
+   "e": 118.81,
+   "clip": "c05",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c05.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c05.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 118.81,
+   "e": 121.5,
+   "clip": "c07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 121.5,
+   "e": 132.34,
+   "clip": "c06",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c06.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c06.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 132.34,
+   "e": 141.41,
+   "clip": "c09",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c09.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c09.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 141.41,
+   "e": 145.72,
+   "clip": "c04",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c04.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c04.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 145.72,
+   "e": 153.09,
+   "clip": "c07",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c07.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c07.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 153.09,
+   "e": 161.44,
+   "clip": "c09",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c09.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c09.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 161.44,
+   "e": 171.28,
+   "clip": "c08",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/c08.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/c08.jpg",
+    "hd": null
+   }
+  },
+  {
+   "s": 171.28,
+   "e": 176.3,
+   "clip": "s00",
+   "img": {
+    "md": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/md/s00.webp",
+    "lo": "https://storage.googleapis.com/narra-pv-media/v/rafael/still/lo/s00.jpg",
+    "hd": null
+   }
+  }
+ ],
+ "prompt": "Rafael has asked you on a real date and is waiting, giving you room. What do you say to him first?",
+ "choices": [
+  "\"Okay. Tell me what a real first date with you would actually look like.\"",
+  "\"Before I answer, how do we keep living here while I think it over?\""
+ ],
+ "ending": false,
+ "_mock_timing": true
+}

@@ -1,0 +1,101 @@
+{
+  "lang": "zh",
+  "series": [
+    {
+      "id": "magnus",
+      "title": "与狼为伍",
+      "lead": "Magnus · 十分钟后就要订婚的狼人 Alpha，却认定你是他的命定伴侣",
+      "hook": "十分钟后他就要订婚了，却在车库扣住了你的手腕。之后每一幕，都由你说的话实时生成。",
+      "tags": [
+        "狼人",
+        "命定之番",
+        "订婚前夜",
+        "第一视角"
+      ],
+      "genres": [
+        "Werewolf",
+        "Billionaire",
+        "Fated mates"
+      ],
+      "accent": "#c9a227",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/magnus.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/magnus.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/magnus.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/magnus.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "十分钟后他订婚",
+        "dur": 183.8,
+        "ready": true
+      },
+      "max_eps": 12
+    },
+    {
+      "id": "rafael",
+      "title": "这次，不是演的",
+      "lead": "Rafael Ortega · 同居三年的室友，昨晚假扮你男友，还吻了你",
+      "hook": "朋友六年，室友三年。昨晚他替你挡前任，假扮了一次男朋友，还有一个吻。今天早上他承认：临时的是身份，不是心意。你怎么回答，由你决定。",
+      "tags": [
+        "室友",
+        "假扮情侣",
+        "告白",
+        "第三视角"
+      ],
+      "genres": [
+        "Romance",
+        "Friends to lovers",
+        "Fake dating"
+      ],
+      "accent": "#c8743c",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/rafael.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/rafael.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/rafael.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/rafael.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "临时的只是身份",
+        "dur": 185.9,
+        "ready": true
+      },
+      "max_eps": 12
+    },
+    {
+      "id": "island",
+      "title": "三真四假",
+      "lead": "Wes / Jasper · 追你的两位男嘉宾，七个人里有四个是假富豪",
+      "hook": "海岛恋综，七个男嘉宾：三个是真千万富翁，四个是装富豪来骗奖金的。你选一个配对，一边心动一边验真假。最后谁是真的，看你怎么查。",
+      "tags": [
+        "恋综",
+        "真假富豪",
+        "选男主",
+        "第三视角"
+      ],
+      "genres": [
+        "Reality show",
+        "Billionaire",
+        "Mystery"
+      ],
+      "accent": "#d9a85c",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/island.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/island.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/island.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/island.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "午夜之前选一个",
+        "dur": 172.9,
+        "ready": true
+      },
+      "max_eps": 12
+    }
+  ]
+}

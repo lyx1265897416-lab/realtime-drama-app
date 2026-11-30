@@ -1,0 +1,278 @@
+{
+  "profile_atmosphere.webp": {
+    "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1179-20209",
+    "source_node": "1179:20211",
+    "layer_path": "Profile / 个人主页 · 最近播放 > Profile Background / 个人主页背景 > default_image > default_image (IMAGE)",
+    "logical_size": [
+      393,
+      374.08
+    ],
+    "export_scale": 2,
+    "pixel_size": [
+      785,
+      743
+    ],
+    "format": "Lossless WebP (VP8L)",
+    "extraction": "Original IMAGE-only PNG exported through Figma in external Chrome, then encoded with cwebp -lossless -exact -q 100 -m 6 -metadata all. No resizing, recropping or baked effects; decoded 8-bit RGBA pixels are identical to the PNG.",
+    "excluded_layers": [
+      "mask",
+      "blur",
+      "mask_default"
+    ],
+    "original_image_dimensions": [
+      941,
+      1672
+    ],
+    "original_image_hash": "b0a0d922318763209efcabefd920e886e9c63b8b",
+    "figma_fill_transform": {
+      "m00": -5.616061571345199e-08,
+      "m01": -0.9518527388572693,
+      "m02": 0.95185387134552,
+      "m10": 0.5627990365028381,
+      "m11": -2.341626981205991e-08,
+      "m12": -1.1844302205687995e-09
+    },
+    "source_png_sha256": "d483872c271cafa8443bc8756ff99fb99b4cf5ae9dec1b51d9e8bbfbade95b3c",
+    "sha256": "0cf4365be364b07a8435b197c848de8bf2954a781410605da0783ad5941f6267",
+    "decoded_rgba_sha256": "eb90bc7ae121a78d79c71ac9d1c4e8b721ee301dc2134ea587d9ef4e820b78dd"
+  },
+  "profile_aurora.png": {
+    "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1072-1130",
+    "source_node": "876:19472",
+    "logical_size": [
+      393,
+      374.078125
+    ],
+    "export_scale": 3,
+    "pixel_size": [
+      1179,
+      1123
+    ],
+    "extraction": "Unmodified 3x Figma PNG of the IMAGE-only child inside 1072:1130. The sibling black gradient 1072:1129 is excluded; Me renders it as a separate overlay. Fullscreen preview uses only this image.",
+    "sha256": "211a4665303d58ea0eebddfd3ff1614dd61c591e51ae9e653e2077cac4ae83df",
+    "separate_gradient": {
+      "source_node": "1072:1129",
+      "stops": [
+        0.8993383646011353,
+        1
+      ],
+      "colors": [
+        "#00000000",
+        "#FF000000"
+      ],
+      "implementation": "MeProfileBackdrop; never part of MeCoverArtwork or fullscreen preview"
+    }
+  },
+  "empty-listening.png": {
+    "sourceFile": "qLX8bjgSigNvgF7rQBjs8J",
+    "nodeId": "1179:20481",
+    "format": "PNG",
+    "scale": 3,
+    "logicalSize": [
+      126,
+      87
+    ],
+    "pixelSize": [
+      378,
+      261
+    ],
+    "opacityBakedIn": 0.5,
+    "sha256": "936299827be1ae5977427f7aa6651468804d49be2d890089436c3056d9910236",
+    "extraction": "Unmodified PNG from official Figma export in Downloads/Draft UI (18).zip; no additional opacity applied."
+  },
+  "vip_hat.png": {
+    "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1706-4020",
+    "source_node": "1706:4020",
+    "logical_size": [
+      39.25,
+      39.25
+    ],
+    "export_scale": 2,
+    "pixel_size": [
+      79,
+      79
+    ],
+    "extraction": "Unmodified transparent PNG copied from Figma in Chrome; original illustration, glyphs and effects retained without redraw or extra opacity.",
+    "sha256": "7c91e2d0878ab69917fcdb2d847017e18ef3b078eb5de1411a783080fa1eab49",
+    "placement": {
+      "parent_node": "1706:3924",
+      "parent_size": [
+        35,
+        26
+      ],
+      "left": 15.84716796875,
+      "top": -16.65234375,
+      "clip": false
+    }
+  },
+  "vip_badge.png": {
+    "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1706-3863",
+    "source_node": "1706:3863",
+    "logical_size": [
+      28,
+      16
+    ],
+    "export_scale": 2,
+    "pixel_size": [
+      56,
+      32
+    ],
+    "extraction": "Unmodified transparent PNG copied from Figma in Chrome; original illustration, glyphs and effects retained without redraw or extra opacity.",
+    "sha256": "1287a49d9174e304ad05775d807164edd74fd018018333e1fad5f40555392605",
+    "placement": {
+      "parent_node": "1706:3861",
+      "name_gap": 4,
+      "radius": 51,
+      "appearance": "Original black serif VIP glyphs and Brand Purple #B9A6F9 plus radial gradient are baked into the PNG."
+    }
+  },
+  "wallet_card_style": {
+    "source": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1706-3912",
+    "source_node": "1706:3912",
+    "container_node": "1706:3913",
+    "logical_size": [
+      369,
+      144
+    ],
+    "fill": "#FFFFFF at 10%",
+    "inside_stroke": "#FFFFFF at 5%, 1px",
+    "radius": 24,
+    "padding_horizontal": 28,
+    "padding_vertical": 24,
+    "hidden_effects": "Purple fill and background blur are hidden and intentionally not applied.",
+    "color_evidence": {
+      "method": "Original browser-exported Draft UI PDF, page index 2; vector paths and radial shading soft masks read with pypdf.",
+      "pdf_sha256": "cd599a82f030d08e13371e135daa14a299fa049011133e43aecfaf6d5d0289a7",
+      "value_text": "#F8F5F7",
+      "coins_and_free_min_labels": "#FFFFFF at 50%",
+      "vip_active_free_and_price_base": "#B9A6F9",
+      "radial_highlight": "#E4FF91",
+      "radial_opacity": "center 1 to outer ellipse 0, linear in normalized radius",
+      "coords": [
+        0.5,
+        0.5,
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "question": "#B9A6F9",
+      "separator": "#959394",
+      "get_coins_and_chevron": "#F8F5F7"
+    },
+    "radial_text_rects": {
+      "VIP": {
+        "logical_size": [
+          35,
+          26
+        ],
+        "pdf_pattern_matrix": [
+          0.0,
+          -25.999998,
+          35.0,
+          0.0,
+          313.5,
+          586.0
+        ]
+      },
+      "Active": {
+        "logical_size": [
+          36,
+          15
+        ],
+        "pdf_pattern_matrix": [
+          0.0,
+          -15.0,
+          36.0,
+          0.0,
+          313.0,
+          552.0
+        ]
+      },
+      "Ep 1-3 Free": {
+        "logical_size": [
+          64,
+          15
+        ],
+        "pdf_pattern_matrix": [
+          0.0,
+          -14.999999,
+          64.0,
+          0.0,
+          40.0,
+          505.0
+        ]
+      },
+      "10 coins/ep": {
+        "logical_size": [
+          66,
+          15
+        ],
+        "pdf_pattern_matrix": [
+          0.0,
+          -14.999999,
+          66.0,
+          0.0,
+          115.0,
+          505.0
+        ]
+      }
+    },
+    "implementation": "Each accent text retains its purple base; srcATop overlays the lime radial gradient scaled to the full text rectangle, matching the original PDF ellipse. Rules and Get coins use separate 44pt minimum touch targets; half their line-height expansion is subtracted from the existing footer gap and bottom padding to retain the default 144pt visual geometry."
+  },
+  "me_refinements_20261130": {
+    "sign_in": {
+      "source_frame": "1160:10240",
+      "source_text": "1160:10241",
+      "logical_size": [
+        64,
+        31
+      ],
+      "padding": [
+        12,
+        8
+      ],
+      "radius": 51,
+      "fill": "#D9CDF8",
+      "inside_stroke": "#FFFFFF at 20%, 1px",
+      "text": "Onest Bold 12px #5D537D",
+      "behavior": "Root fullscreen welcome login, existing authentication callback; no onboarding restart or wallet-state changes."
+    },
+    "shelf_top_action_shade": {
+      "source_node": "1160:10168",
+      "css_angle_degrees": 214,
+      "colors": [
+        "#000000 at 80%",
+        "#151515 at 0%"
+      ],
+      "stops": [
+        0.0019,
+        0.4004
+      ],
+      "visibility": "editing or Your move only; original lower-right shade retained"
+    },
+    "user_requested_adjustments": {
+      "cover_blur_sigma": 12,
+      "play_glyph_size": 32,
+      "play_touch_size": 52,
+      "done": "Fixed bottom overlay during Me shelf editing; closes local editing without changing library routes."
+    },
+    "welcome_assets": {
+      "welcome_art.png": {
+        "source_frame": "1696:2258",
+        "extraction": "Unmodified original asset shared from the existing onboarding task.",
+        "sha256": "4f48ee71257b5298af489e680768811c2aea76c5dcd589b6102434592521ebdd"
+      },
+      "apple.svg": {
+        "source_frame": "1696:2258",
+        "extraction": "Unmodified original asset shared from the existing onboarding task.",
+        "sha256": "23305aff1a9a17c9442b5b2ad19cb30f1032bdb8ff036ea63d811b15111e8b40"
+      },
+      "google.svg": {
+        "source_frame": "1696:2258",
+        "extraction": "Unmodified original asset shared from the existing onboarding task.",
+        "sha256": "bc7702a45a13ed82b381795f042ceae2a09451e8fc058a82201b1c7a350c89b3"
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "island",
+  "title": "三真四假",
+  "lead": "Wes / Jasper · 追你的两位男嘉宾，七个人里有四个是假富豪",
+  "hook": "海岛恋综，七个男嘉宾：三个是真千万富翁，四个是装富豪来骗奖金的。你选一个配对，一边心动一边验真假。最后谁是真的，看你怎么查。",
+  "tags": [
+    "恋综",
+    "真假富豪",
+    "选男主",
+    "第三视角"
+  ],
+  "genres": [
+    "Reality show",
+    "Billionaire",
+    "Mystery"
+  ],
+  "accent": "#d9a85c",
+  "style": "real",
+  "cover": {
+    "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/island.jpg",
+    "md": "https://storage.googleapis.com/narra-pv-media/covers/island.jpg",
+    "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/island.jpg"
+  },
+  "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/island.jpg",
+  "stats": null,
+  "ep1": {
+    "title": "午夜之前选一个",
+    "dur": 172.9,
+    "ready": true
+  },
+  "max_eps": 12,
+  "synopsis": "午夜的篝火边，主持人 Mei 举起一张空白卡片：七个男人，三真四假。暖男 Wes 递给你一杯没插小伞的酒，你说过的每件小事他都记得。冷淡的 Jasper 站在楼梯上，说想听实话就跟他上天台。午夜之前，你必须选一个人做搭档：和他同住一间套房，并肩抢旗，在淘汰仪式上当众投票。有人在演，有人在藏，还有人从第一晚起就在骗你。心动和真相，你只能先信一个。",
+  "cast": [
+    {
+      "key": "Wes",
+      "name": "韦斯",
+      "role": "男嘉宾，男主 A，自称在圣地亚哥开冲浪酒吧",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/island.Wes.jpg",
+      "voice": "Evan Zhao",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Jasper",
+      "name": "贾斯珀",
+      "role": "男嘉宾，男主 B，话少冷淡，被问到钱就转开话题",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/island.Jasper.jpg",
+      "voice": "Wilson",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Mei",
+      "name": "梅",
+      "role": "节目主持人，知道所有人的底细",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/island.Mei.jpg",
+      "voice": "Helen Sun",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Sloane",
+      "name": "斯隆",
+      "role": "女嘉宾，你的对手",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/island.Sloane.jpg",
+      "voice": "Karo Yang",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "NARR",
+      "name": "旁白",
+      "role": "旁白",
+      "narr": true,
+      "avatar": null,
+      "voice": "Susan",
+      "quote": null,
+      "quote_audio": null
+    }
+  ]
+}

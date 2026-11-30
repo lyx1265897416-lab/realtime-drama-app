@@ -1,0 +1,7 @@
+`profile_atmosphere.webp` is a pixel-identical lossless WebP encoding of the original 2x PNG exported from IMAGE node 1179:20211 inside Draft UI 1179:20209 (785x743 pixels). The Figma image crop and fill transform are retained; mask, blur and mask_default layers are excluded from the source export. Me renders its existing blur and foreground masks separately, and fullscreen preview uses only the clean image. Export provenance, transform and checksums are recorded in `export-manifest.json`.
+
+`profile_aurora.png` is the unmodified 3× IMAGE-only export of node 876:19472 inside Draft UI 1072:1130. The sibling black fade (1072:1129) is rendered separately by `MeProfileBackdrop`, continues as black below the image boundary, and is excluded from the fullscreen preview. This preserves the original grey/purple/lime artwork. Source dimensions and checksums are recorded in `export-manifest.json`.
+
+Latest empty shelf illustration: Draft UI 1179:20481, unmodified 3x transparent PNG (378×261), displayed at126×87pt. The Figma 50% layer opacity is baked into the export; do not apply opacity again.
+
+VIP artwork uses the unmodified 2× transparent Figma PNGs: `vip_hat.png` (1706:4020, 39.25×39.25pt) sits at (15.84716796875, -16.65234375) inside the unclipped 35×26pt VIP value frame (1706:3924); `vip_badge.png` (1706:3863, 28×16pt) follows the profile name with a 4pt gap. The badge includes its original serif glyphs, rounded capsule, and purple/radial fill; do not tint or redraw either asset. Exact provenance and checksums are recorded in `export-manifest.json`.

@@ -1,0 +1,29 @@
+{
+  "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+  "reference_node": "889:21349",
+  "row_height_after_native_safe_area": 48,
+  "assets": [
+    {
+      "asset": "page_nav_back.svg",
+      "node_id": "889:21353",
+      "logical_size": [
+        12,
+        12
+      ],
+      "source_url": "http://localhost:3845/assets/8619aac91fa542c19f2f5da635a29352c99c8c50.svg",
+      "method": "Figma official MCP asset; original SVG bytes preserved",
+      "sha256": "b0957cff6d3eb8c2320561bbaa6215c9bea7a67b8a87a2360a2ad949e293e1e5"
+    },
+    {
+      "asset": "page_nav_done.svg",
+      "node_id": "889:21359",
+      "logical_size": [
+        12,
+        12
+      ],
+      "source_url": "http://localhost:3845/assets/7f8648ad8d45c728ca6a36ac03b5b69d15967b46.svg",
+      "method": "Figma official MCP asset; original SVG bytes preserved",
+      "sha256": "c9abe12ea94380490cc69e3c1332b673ec6bd523abf071b2920b2f50653b1541"
+    }
+  ]
+}

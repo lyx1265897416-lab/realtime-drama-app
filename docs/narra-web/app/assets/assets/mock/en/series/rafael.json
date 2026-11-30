@@ -1,0 +1,85 @@
+{
+  "id": "rafael",
+  "title": "Not Pretending This Time",
+  "lead": "Rafael Ortega · Your roommate of three years, who kissed you last night \"just for show\"",
+  "hook": "Friends for six years, roommates for three. Last night he played your boyfriend to get your ex off your back, and there was a kiss. This morning he admits the role was temporary, the feeling isn't. How you answer is up to you.",
+  "tags": [
+    "Roommates",
+    "Fake dating",
+    "Confession",
+    "Third person"
+  ],
+  "genres": [
+    "Romance",
+    "Friends to lovers",
+    "Fake dating"
+  ],
+  "accent": "#c8743c",
+  "style": "real",
+  "cover": {
+    "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/rafael.jpg",
+    "md": "https://storage.googleapis.com/narra-pv-media/covers/rafael.jpg",
+    "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/rafael.jpg"
+  },
+  "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/rafael.jpg",
+  "stats": null,
+  "ep1": {
+    "title": "The Part That Wasn't an Act",
+    "dur": 176.3,
+    "ready": true
+  },
+  "max_eps": 12,
+  "synopsis": "Six years of friendship, three years under the same roof. Rafael always makes caring look like an afterthought: an extra breakfast, a fixed lamp, a late-night ride home. Last night he played your boyfriend to get your ex off your back, and the act ended with a kiss. This morning he doesn't laugh it off. \"The boyfriend part was temporary. The feelings aren't.\" He's sober, and so are you. He has liked you for a while, and he wants to take you on a real date. But you still share an apartment, a grocery list on the fridge, and a bowl of keys by the door. Do you say yes, ask for time, or keep him as your friend? This time, nobody's pretending.",
+  "cast": [
+    {
+      "key": "Rafael",
+      "name": "Rafael Ortega",
+      "role": "Owner of a custom motorcycle shop in the old industrial district; your friend of six years and roommate of three, who confessed to you this morning",
+      "lead": true,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Rafael.jpg",
+      "voice": "Chris",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Maya",
+      "name": "Maya Collins",
+      "role": "Your and Rafael's mutual friend from college",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Maya.jpg",
+      "voice": "Laura",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Cole",
+      "name": "Cole Bennett",
+      "role": "Rafael's riding buddy and owner of the small bar where last night happened",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Cole.jpg",
+      "voice": "Roger",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "Ryan",
+      "name": "Ryan Blake",
+      "role": "Apprentice mechanic at Rafael's shop",
+      "lead": false,
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/cast/rafael.Ryan.jpg",
+      "voice": "Harry",
+      "quote": null,
+      "quote_audio": null
+    },
+    {
+      "key": "NARR",
+      "name": "Narrator",
+      "role": "Narrator",
+      "narr": true,
+      "avatar": null,
+      "voice": "Sarah",
+      "quote": null,
+      "quote_audio": null
+    }
+  ]
+}

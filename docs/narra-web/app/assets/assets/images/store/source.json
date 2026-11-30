@@ -1,0 +1,122 @@
+{
+  "figma_file": "qLX8bjgSigNvgF7rQBjs8J",
+  "screen": "1706:4662",
+  "exported_on": "2026-11-30",
+  "method": "Browser UI: select layer, Copy as PNG, save returned clipboard image/png",
+  "assets": [
+    {
+      "file": "coin_100.png",
+      "node": "1706:4676",
+      "design_size": [
+        48,
+        48
+      ],
+      "pixel_size": [
+        96,
+        96
+      ],
+      "scale": 2,
+      "sha256": "4e7b37c3442b2bf326df49beda757837b95a26445e0ca751de7060d57644df2e"
+    },
+    {
+      "file": "coin_300.png",
+      "node": "1706:4684",
+      "design_size": [
+        48,
+        48
+      ],
+      "pixel_size": [
+        96,
+        96
+      ],
+      "scale": 2,
+      "sha256": "606b8d923c5935226b5f69a8aee5b1d3d46d462dff0ae7cb90bf06695a41cb85"
+    },
+    {
+      "file": "coin_600.png",
+      "node": "1706:4694",
+      "design_size": [
+        48,
+        48
+      ],
+      "pixel_size": [
+        96,
+        96
+      ],
+      "scale": 2,
+      "sha256": "df0aa93bd95d899741a3e060cc70037121e6e7c855318ea0868feb8e549bf5b5"
+    },
+    {
+      "file": "coin_1500.png",
+      "node": "1706:4725",
+      "design_size": [
+        48,
+        48
+      ],
+      "pixel_size": [
+        96,
+        96
+      ],
+      "scale": 2,
+      "sha256": "e3ac61fdc5f24c9f8b0038bced35c20d26e47b236a80ed33fa9d6cf46c51dfe2"
+    },
+    {
+      "file": "store_header.png",
+      "node": "1708:4848",
+      "design_size": [
+        393,
+        396
+      ],
+      "pixel_size": [
+        786,
+        792
+      ],
+      "scale": 2,
+      "sha256": "7609287afe2038dd3dc713bc5efd1d704d6db910dd598f2cd938a630aa0ca8e2",
+      "frame_size": [
+        394,
+        396
+      ],
+      "inspection_note": "Browser re-export 2026-11-30: frame 394×396; visible export remains 393×396 at 2×."
+    },
+    {
+      "file": "close.png",
+      "node": "1706:4835",
+      "design_size": [
+        12,
+        12
+      ],
+      "pixel_size": [
+        24,
+        24
+      ],
+      "scale": 2,
+      "sha256": "a0496f961858f8af92b907b1f30cc725f6e22eb5b841dc8384cb089fa0611d75",
+      "visible_alpha_bounds_px": [
+        2,
+        2,
+        22,
+        22
+      ],
+      "visible_design_size": [
+        10,
+        10
+      ],
+      "inspection_note": "Browser re-export 2026-11-30: 12×12 glyph frame, 10×10 visible cross. Keep 40×40 button and 12×12 image rendering."
+    },
+    {
+      "file": "billing_shield.png",
+      "node": "1706:4779",
+      "design_size": [
+        14,
+        14
+      ],
+      "pixel_size": [
+        28,
+        28
+      ],
+      "scale": 2,
+      "sha256": "16d1e2642761d19ca8b5da4b74f70eb748b7217d4810a5a8f9d7566d6de7fa89"
+    }
+  ]
+}

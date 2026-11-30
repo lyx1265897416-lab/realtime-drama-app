@@ -1,0 +1,282 @@
+{
+  "sources": {
+    "home": {
+      "node": "29:395",
+      "sha256": "63c33654da1b0b8504af9e316868a00c9516a21579954e7e36cd7927dc4dd675"
+    },
+    "bottom": {
+      "node": "824:14821",
+      "sha256": "cca46227410b4f09241be8d4104b335099adbefc30528970a026121d185013b6"
+    },
+    "profile": {
+      "node": "824:12086",
+      "sha256": "2bd71500c4c6554c29f0987614085274bea771155e746d69095a6f039a41ccbc"
+    },
+    "rewards_bottom": {
+      "node": "1051:275",
+      "sha256": "279f20f0a31ed631dc72f303fa12d031475eeae8a2e2e6d905087d6d66a80bf3"
+    },
+    "wordmark": {
+      "node": "1051:1046",
+      "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+      "sha256": "0d9e713b409580a41fc841a32f461270c7ae0795f9f67852b508e72db0f3afb2"
+    },
+    "choice_action": {
+      "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+      "node": "1149:9004",
+      "sha256": "f9d1dba29cfc56d0f512e905adf40fb6b9faaf533eaab3665f5639ebb16ffce2"
+    }
+  },
+  "assets": {
+    "nav_home_selected": {
+      "source_view_box": [
+        71,
+        75.5,
+        26,
+        26
+      ],
+      "sha256": "2ae50de5c83bec92da35c806119d18a69814a7d4e7c49ce6fc45e3c31ee5f1a3",
+      "state_opacity_override": null
+    },
+    "nav_home": {
+      "source_view_box": [
+        71.5,
+        803.188,
+        26,
+        26
+      ],
+      "sha256": "000db79d3f89857425126611c5fff962948abf8f5e0478b582fc06e93153b631",
+      "state_opacity_override": null
+    },
+    "nav_rewards": {
+      "source_view_box": [
+        183.5,
+        75.5,
+        26,
+        26
+      ],
+      "sha256": "03544c2d9f88d140d1cfb6ea75a37b94cba3fc8bf19dba0072187a5a47a7964a",
+      "state_opacity_override": null
+    },
+    "nav_rewards_selected": {
+      "source_node": "1051:275",
+      "source_view_box": [
+        183.5,
+        16,
+        26,
+        26
+      ],
+      "sha256": "6ec5f760ed7648565794fd65c11127c9693e3fc8e9a586593f8cbfeeddcab683",
+      "state_opacity_override": null
+    },
+    "nav_me": {
+      "source_view_box": [
+        296,
+        75.5,
+        26,
+        26
+      ],
+      "sha256": "e2c32c01c96f448b6c10553de4ab2a8d42572e5ef83ee7e7a4c27d5fada16142",
+      "state_opacity_override": null
+    },
+    "nav_me_selected": {
+      "source_view_box": [
+        296.5,
+        803.188,
+        26,
+        26
+      ],
+      "sha256": "063b9306711a1713689ac9808c05b9e6c30f8e229a37f58bdca1c16b03f8adc0",
+      "state_opacity_override": null
+    },
+    "mini_choice_question": {
+      "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+      "node_id": "1179:20139",
+      "parent_node_id": "1149:8447",
+      "source_url": "http://localhost:3845/assets/df153b01222501c7a978fae0fe226448c0011f7a.svg",
+      "logical_size": [
+        24,
+        24
+      ],
+      "sha256": "c7d366eea5967731ba78d2120593c1ab3187a83b6d262f1c1191f66cc5bb3f5b",
+      "state_opacity_override": null,
+      "method": "Figma official MCP asset; original SVG bytes preserved. Circular question action in the mini-player waiting-choice row."
+    },
+    "play_mini": {
+      "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+      "node_id": "1179:20078",
+      "parent_node_id": "824:14857",
+      "source_url": "http://localhost:3845/assets/05ddfced745ac8dabfa0ea1a24e4e826e5bf6205.svg",
+      "logical_size": [
+        24,
+        24
+      ],
+      "sha256": "a937975db76af4cbe8926b5d372d59d0d82e216d5e11b1f9001efdaabca81360",
+      "state_opacity_override": null,
+      "method": "Figma official MCP asset; original SVG bytes preserved. icon_star is the native play triangle."
+    },
+    "play_hero": {
+      "source_view_box": [
+        349,
+        354.662,
+        32,
+        32
+      ],
+      "sha256": "2843d6963024bf2638ab66137171ab748928a071f7d5153f2c1e0ec71d6fc49c",
+      "state_opacity_override": null
+    },
+    "play_cover": {
+      "source_view_box": [
+        94,
+        850.662,
+        24,
+        24
+      ],
+      "sha256": "2be32ef2aae944b9f8304e2e2c9e3150201bccfb9242ddeac403df329640c5f8",
+      "state_opacity_override": null
+    },
+    "play_continue": {
+      "source_view_box": [
+        108,
+        588.162,
+        12,
+        12
+      ],
+      "sha256": "1dd11f274658f582fb0ad540e7b540ab63f193cfce7603ec07c8bda475c2139b",
+      "state_opacity_override": null
+    },
+    "choice": {
+      "source_view_box": [
+        378,
+        588.162,
+        12,
+        12
+      ],
+      "sha256": "17533e9d8c8e6dc3c2deb1bb7f409d74d6657a628e5f906e4cc85a40f02d5d62",
+      "state_opacity_override": null
+    },
+    "more": {
+      "source_view_box": [
+        234.338,
+        610.162,
+        20,
+        20
+      ],
+      "sha256": "a5852f1c23a9ef914cc331d82367e0eca713278ef64938faf238594cbb236c35",
+      "state_opacity_override": null
+    },
+    "chevron": {
+      "source_view_box": [
+        373,
+        513.662,
+        12,
+        12
+      ],
+      "sha256": "e62e88b3a19c39e51b6946d7186901cf5118b8548b8889837cbd1caac3bf8c1c",
+      "state_opacity_override": null
+    },
+    "search": {
+      "source_view_box": [
+        352.916,
+        63.5,
+        24,
+        24
+      ],
+      "sha256": "9d6a20c22d68a5cfefb65e395985aae2ab822809bf3ea22cbf109273e8111137",
+      "state_opacity_override": null
+    },
+    "heart": {
+      "source_view_box": [
+        276.916,
+        67.5,
+        16,
+        16
+      ],
+      "sha256": "766534c46ff00c60f7b5d412825c067b53aa31655b38ed8ac680320858beb0a4",
+      "state_opacity_override": null
+    },
+    "plus": {
+      "source_view_box": [
+        315.916,
+        71.5,
+        8,
+        8
+      ],
+      "sha256": "f8d52675883376f3680e88a46fefcf914092342d67fe761e14ceda0ae6c67bf7",
+      "state_opacity_override": null
+    },
+    "person": {
+      "source_view_box": [
+        96,
+        1873.16,
+        12,
+        12
+      ],
+      "sha256": "f32ad8678451a3b1dd0507d39290d15f6655ef650d8c8dd88a856e92c2af8641",
+      "state_opacity_override": null
+    },
+    "genre_wave_effects": {
+      "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+      "node_id": "785:6160",
+      "parent_node_id": "32:879",
+      "method": "Figma browser Copy as PNG; original native raster bytes preserved",
+      "export_scale": 2,
+      "pixels": [195, 65],
+      "logical_size": [97.5, 32.5],
+      "node_size": [93, 24.3544921875],
+      "logical_origin_relative_to_node": [-4, -4],
+      "parent_right_clip_included": 3.5,
+      "sha256": "6a15003b82cf9d170a3e0753320ea3076d693435340fe2de2bfc265cdb05b4fa"
+    },
+    "genre_wave": {
+      "source_view_box": [
+        99,
+        1322.48,
+        93,
+        24.36
+      ],
+      "sha256": "bcdecc7eaeb6e1b47165c8d9493a1d7808534a2b4c98130d3521f5eaecbaf202",
+      "state_opacity_override": null
+    },
+    "narra_wordmark": {
+      "source": "wordmark",
+      "design_size": [
+        72.73,
+        15
+      ],
+      "export_size": [
+        73,
+        15
+      ],
+      "method": "Figma Export SVG; unchanged original paths"
+    },
+    "balance_coin": {
+      "source_url": "https://www.figma.com/design/qLX8bjgSigNvgF7rQBjs8J/Draft-UI?node-id=1174-19260",
+      "format": "PNG",
+      "scale": 8,
+      "logical_size": [
+        16,
+        16
+      ],
+      "pixel_size": [
+        128,
+        128
+      ],
+      "sha256": "3f1f7f7cfc4701bb1d9e34141885c63c392a6be0d8d96850e822c727a56bce06",
+      "note": "Original browser export. No redraw or recoloring.",
+      "source_frame": "1174:19260",
+      "method": "Exact original image-fill transform from browser Figma SVG export"
+    },
+    "choice_action": {
+      "source": "choice_action",
+      "source_node": "1149:9004",
+      "logical_size": [
+        20,
+        20
+      ],
+      "format": "SVG",
+      "sha256": "f9d1dba29cfc56d0f512e905adf40fb6b9faaf533eaab3665f5639ebb16ffce2",
+      "method": "Original browser Figma Export SVG; unchanged paths, mask and #B9A6F9 fill. Mini-player right action only; small status choice icon remains original."
+    }
+  }
+}

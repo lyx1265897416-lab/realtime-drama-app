@@ -1,0 +1,71 @@
+{
+  "file_key": "qLX8bjgSigNvgF7rQBjs8J",
+  "references": [
+    "1174:19260",
+    "1174:19859"
+  ],
+  "exports": [
+    {
+      "asset": "rewards_hero.png",
+      "node": "1051:3",
+      "scale": 3,
+      "pixels": [
+        1179,
+        675
+      ],
+      "sha256": "f57241619ec6d0efa0ed7689f4a25d84bf95d102edfcf7f5b3cdf0f9cbab6acb",
+      "method": "Figma UI PNG export; original appearance preserved"
+    },
+    {
+      "asset": "reward_gem.png",
+      "scale": 8,
+      "pixels": [
+        192,
+        192
+      ],
+      "sha256": "a8a56515b0f2450e403620be63880349f3a7e34a02823e2523acb9b0be4efe11",
+      "method": "Browser Figma SVG export: original embedded PNG sampled with exact image-fill affine transform, no redraw",
+      "source_frame": "1174:19260",
+      "logical_size": [
+        24,
+        24
+      ]
+    },
+    {
+      "asset": "reward_task_gem.png",
+      "source_frame": "1174:19260",
+      "method": "Browser Figma SVG export: original embedded PNG sampled with exact image-fill affine transform, no redraw",
+      "sha256": "9012c15bf780e5e3be4e1706a7361b7662247be45d95012d144b5f084a072f2f",
+      "scale": 8,
+      "logical_size": [
+        12,
+        12
+      ],
+      "pixels": [
+        96,
+        96
+      ]
+    },
+    {
+      "asset": "reward_balance_gem.png",
+      "source_frame": "1174:19260",
+      "method": "Browser Figma SVG export: original embedded PNG sampled with exact image-fill affine transform, no redraw",
+      "sha256": "3f1f7f7cfc4701bb1d9e34141885c63c392a6be0d8d96850e822c727a56bce06",
+      "scale": 8,
+      "logical_size": [
+        16,
+        16
+      ],
+      "pixels": [
+        128,
+        128
+      ]
+    },
+    {
+      "asset": "reward_check.svg",
+      "source_frame": "1014:3220",
+      "method": "Original Figma UI SVG export; preserved image transform or vector path",
+      "sha256": "059cb1b068dee12f00c399302fc36d8cdda6f6339a5122b6d70173594fdf492a"
+    }
+  ]
+}

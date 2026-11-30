@@ -1,0 +1,30 @@
+{
+  "close.svg": {
+    "source": "Phosphor/phosphor-x-bold.imageset/icon.svg",
+    "sha256": "5ac25b86887601a39005fdb2997bcd7e8b0c94db9ce7f133bcc8f94b634283de"
+  },
+  "photos.svg": {
+    "source": "Phosphor/phosphor-panorama-regular.imageset/icon.svg",
+    "sha256": "78ff338e56432be6a862f566a8294b7c80ecee0509fca8f0e4210088812385cb"
+  },
+  "reset.svg": {
+    "source": "Phosphor/phosphor-arrow-counter-clockwise-regular.imageset/icon.svg",
+    "sha256": "5221dbc5e55cb56cc52b779f0814d60629107e7a8f495b79cb022d8c3c667a17"
+  },
+  "listening.svg": {
+    "source": "Phosphor/phosphor-waveform-regular.imageset/icon.svg",
+    "sha256": "7d6ef92d568cb9277e18ec1872c013981bc5e6137023a5684d80c26c2d726449"
+  },
+  "image.svg": {
+    "source": "Phosphor/phosphor-image-regular.imageset/icon.svg",
+    "sha256": "30a453588829dd1fc11e07e17d681629dea470434a654aad179db2fcfda839ba"
+  },
+  "back.svg": {
+    "source": "Phosphor/phosphor-caret-left-regular.imageset/icon.svg",
+    "sha256": "3915eb7637679218b6be9a56ce22b8b2c2ae81d1363c9424bfd01df78c142098"
+  },
+  "check.svg": {
+    "source": "Phosphor/phosphor-check-bold.imageset/icon.svg",
+    "sha256": "c591900edb9fc51fa5c1beab36ab1242a44fd412ab0d4c1ad1a0535a4750a7b3"
+  }
+}

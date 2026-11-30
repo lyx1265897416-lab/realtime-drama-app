@@ -1,0 +1,109 @@
+{
+  "figmaFile": "qLX8bjgSigNvgF7rQBjs8J",
+  "inspectedVia": "Figma in Chrome",
+  "exportedOn": "2026-11-30",
+  "assets": [
+    {
+      "file": "age_backdrop.png",
+      "frame": "1706:4290",
+      "sha256": "e3c3f3b074e7ae3ccde20d13a98fcec5946270b73ce3b97bdc6536514b7c98f2",
+      "pixelSize": [
+        393,
+        648
+      ]
+    },
+    {
+      "file": "age_checked.svg",
+      "frame": "1696:2322",
+      "sha256": "38cb4254c66975529a72b4f11a9907089f556e08a240ac0ef4f44f5bea782e5b"
+    },
+    {
+      "file": "age_unchecked.svg",
+      "frame": "1696:2314",
+      "sha256": "bdefd7f58ae8e34d78ca17cd34668d5d331f2a62b2dd962f31dd7cc7f532bb1f"
+    },
+    {
+      "file": "apple.svg",
+      "frame": "1696:2258",
+      "sha256": "23305aff1a9a17c9442b5b2ad19cb30f1032bdb8ff036ea63d811b15111e8b40"
+    },
+    {
+      "file": "back.svg",
+      "frame": "1696:2255",
+      "sha256": "0e9df7328222b991907abd1c6664c6aa5fa84de4845c4d3255a4ccf5f8ce9ba7"
+    },
+    {
+      "file": "consent_backdrop.png",
+      "frame": "1209:23531",
+      "sha256": "683c324f7def44b42b4934b444d28c0554ce62ebc2113d751bee1f112e5f71ac",
+      "pixelSize": [
+        786,
+        1708
+      ]
+    },
+    {
+      "file": "consent_keep.png",
+      "frame": "1209:23531",
+      "sha256": "235e741c5bddcfcdc6e095d6309c8051b53ba167b7100e8ab7d0dc6ded1960b7",
+      "pixelSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "consent_more.png",
+      "frame": "1209:23531",
+      "sha256": "bd78a98e02888fefdc9fa435099a3bdbdc4635f7ccc2975a2d3d29206fa07264",
+      "pixelSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "consent_share.png",
+      "frame": "1209:23531",
+      "sha256": "086891b8da9ff61ad77444686d4e24b199455bfb5810380834b764cb40c0f16e",
+      "pixelSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "consent_use.png",
+      "frame": "1209:23531",
+      "sha256": "e58cc87497c31e328955d14d7e3a27e342fbd5f76fb81f0fd885f66c3490b1b1",
+      "pixelSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "consent_voice.png",
+      "frame": "1209:23531",
+      "sha256": "4d619ce5ea3e04f072c85802f4dd4f3f46d00b35c87f13795fa1e0c140c2ed14",
+      "pixelSize": [
+        64,
+        64
+      ]
+    },
+    {
+      "file": "google.svg",
+      "frame": "1696:2258",
+      "sha256": "bc7702a45a13ed82b381795f042ceae2a09451e8fc058a82201b1c7a350c89b3"
+    },
+    {
+      "file": "recommendation_play.svg",
+      "frame": "1706:4199",
+      "sha256": "529c098df7526824e8414fbe527da4cb7e865ddd8b8c57ca9b62195f21b1648e"
+    },
+    {
+      "file": "welcome_art.png",
+      "frame": "1696:2258",
+      "sha256": "4f48ee71257b5298af489e680768811c2aea76c5dcd589b6102434592521ebdd",
+      "pixelSize": [
+        786,
+        1396
+      ]
+    }
+  ]
+}

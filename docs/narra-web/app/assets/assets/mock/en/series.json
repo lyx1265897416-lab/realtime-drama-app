@@ -1,0 +1,101 @@
+{
+  "lang": "en",
+  "series": [
+    {
+      "id": "magnus",
+      "title": "Running with Wolves",
+      "lead": "Magnus · An Alpha about to marry someone else, who just claimed you as his mate",
+      "hook": "He gets engaged in ten minutes, yet he's holding your wrist in the garage. Every scene after this is generated live from what you say.",
+      "tags": [
+        "Werewolf",
+        "Fated mate",
+        "Engagement night",
+        "First person"
+      ],
+      "genres": [
+        "Werewolf",
+        "Billionaire",
+        "Fated mates"
+      ],
+      "accent": "#c9a227",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/magnus.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/magnus.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/magnus.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/magnus.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "Ten Minutes to His Engagement",
+        "dur": 196.9,
+        "ready": true
+      },
+      "max_eps": 12
+    },
+    {
+      "id": "rafael",
+      "title": "Not Pretending This Time",
+      "lead": "Rafael Ortega · Your roommate of three years, who kissed you last night \"just for show\"",
+      "hook": "Friends for six years, roommates for three. Last night he played your boyfriend to get your ex off your back, and there was a kiss. This morning he admits the role was temporary, the feeling isn't. How you answer is up to you.",
+      "tags": [
+        "Roommates",
+        "Fake dating",
+        "Confession",
+        "Third person"
+      ],
+      "genres": [
+        "Romance",
+        "Friends to lovers",
+        "Fake dating"
+      ],
+      "accent": "#c8743c",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/rafael.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/rafael.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/rafael.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/rafael.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "The Part That Wasn't an Act",
+        "dur": 176.3,
+        "ready": true
+      },
+      "max_eps": 12
+    },
+    {
+      "id": "island",
+      "title": "Four Liars, One Island",
+      "lead": "Wes / Jasper · Two bachelors after you on a show where four of seven are faking it",
+      "hook": "An island dating show with seven bachelors: three are real millionaires, four are faking it for the prize money. Pair up, fall for someone, and find out who's lying. What you uncover is up to you.",
+      "tags": [
+        "Dating show",
+        "Real or fake",
+        "Pick your guy",
+        "Third person"
+      ],
+      "genres": [
+        "Reality show",
+        "Billionaire",
+        "Mystery"
+      ],
+      "accent": "#d9a85c",
+      "style": "real",
+      "cover": {
+        "sm": "https://storage.googleapis.com/narra-pv-media/covers/t/island.jpg",
+        "md": "https://storage.googleapis.com/narra-pv-media/covers/island.jpg",
+        "lg": "https://storage.googleapis.com/narra-pv-media/covers/x/island.jpg"
+      },
+      "avatar": "https://storage.googleapis.com/narra-pv-media/avatars/island.jpg",
+      "stats": null,
+      "ep1": {
+        "title": "Pick One Before Midnight",
+        "dur": 186.3,
+        "ready": true
+      },
+      "max_eps": 12
+    }
+  ]
+}
