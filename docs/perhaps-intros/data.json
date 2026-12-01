@@ -297,14 +297,14 @@
     "zh": "跟在我后面。别松手。"
    },
    {
-    "s": 28.445,
-    "e": 30.985,
+    "s": 31.02,
+    "e": 33.55,
     "who": "RAFE",
     "en": "When I say go, you run. Don't look back for me.",
     "zh": "我说走，你就跑。别回头找我。"
    }
   ],
-  "cost": 600.75,
+  "cost": 745.75,
   "poster": true
  },
  {
