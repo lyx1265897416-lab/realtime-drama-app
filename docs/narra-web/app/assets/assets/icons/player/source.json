@@ -6,7 +6,6 @@
   "nodes": {
    "caret_down": "14:39",
    "star": "14:68",
-   "list_bullets": "14:70",
    "dots_vertical": "14:62",
    "headphones": "14:85",
    "timer": "14:82",
@@ -24,7 +23,8 @@
    "microphone_duotone": "995:5803",
    "hand_tap_duotone": "995:5829",
    "arrows_counter_clockwise": "1146:3822",
-   "arrow_u_up_left": "1146:3829"
+   "arrow_u_up_left": "1146:3829",
+   "episodes": "2289:5468"
   }
  },
  "phosphor": {
@@ -35,9 +35,7 @@
    "arrow_line_down.svg": "assets/bold/arrow-line-down-bold.svg",
    "sort_descending.svg": "assets/bold/sort-descending-bold.svg",
    "lock_simple_open.svg": "assets/bold/lock-simple-open-bold.svg",
-  "flag_bold.svg": "67f6ecd9c589678d7321e064ae7e83604ceb3b48f14ec89f6cb8e11dafee7688",
    "flag_bold.svg": "assets/bold/flag-bold.svg",
-  "copy_bold.svg": "bfe1a2b036b4517e18f3d4afa81bae1ca1b331459837b8cfd1da0f30b2e1b6ef",
    "copy_bold.svg": "assets/bold/copy-bold.svg",
    "share_network.svg": "assets/fill/share-network-fill.svg",
    "flag.svg": "assets/fill/flag-fill.svg",
@@ -85,20 +83,20 @@
   }
  },
  "sha256": {
+  "arrow_line_down.svg": "7953f705749f2969dc2c2d5ad07eb6d1fc54fc4d65a63cda47eddeb09f49fafc",
   "arrow_u_up_left.svg": "5f78e645bdf244b1f4966630c55fdf5b51df872502f07ae959ea3541df4a0e77",
   "arrows_counter_clockwise.svg": "4ade8cfff7824ff98e8792cd0aae746a40aa46760a9a1e5ef965aacc5281c549",
-  "arrow_line_down.svg": "7953f705749f2969dc2c2d5ad07eb6d1fc54fc4d65a63cda47eddeb09f49fafc",
   "caret_down.svg": "77990962569147df3cdd56eadad8072bc57bc6fe19fbd8fb75e5e3397a985192",
   "check.svg": "07b8c815cea76b9e5044ab33222147b0295feac7b1c115270ddabaec96bddcdd",
   "close.svg": "0707580966e76c39f2bb2d4d0d510a5cd76402f8e3fcf1affe31ae9258db9f93",
   "copy.svg": "3809f65ff387c6a329b1411f5615cf57d0f2f99b18858e3734c0155529193082",
   "dots_vertical.svg": "5f6faa53621cb572763d1040e13836283d7f231d706210b054b837f526b28e37",
+  "episodes.svg": "3d14b659b112772f15da31a4161393c2ace3898ad92a75fb25af7a19f1bc1d6d",
   "flag.svg": "01c6100ff683086a9d058c40e1601e3c0dc351d18597a5a0075d3ec88a7bc671",
   "hand_tap.svg": "c6f4170e4ec2f670806859f35920a9d51d4d2770e89c94b3ab0cd6a0c8bdbf44",
   "hand_tap_duotone.svg": "dbb00ad07fd9a870db8dfdd69bdf68b1456aea6a5058ad1c8d538b8726f8bbd0",
   "headphones.svg": "5379625ddcec364092924836a9856fd6f5fc36c52d1d820c55c89f7a511df247",
   "headphones_duotone.svg": "21c91cf8a4783f30a4043a176179466cf59744f3f876b77b6a78cb524aa1cb0b",
-  "list_bullets.svg": "87b268d7a7f696f9db58bd3950e4236a86ceaeb61ed5a724e9a7e9e94763af81",
   "lock_simple.svg": "77abc7dfc7f80648224dc8eda48f9e70f73b8d2fed241b753bd9524259cb3fad",
   "lock_simple_fill.svg": "8c2f284ce94cf3d21b03298db5b2dd27850151948b2d907164f50faaf87d7bc7",
   "lock_simple_open.svg": "85113df67ebadc6d50b0aa9b9e75ec453d7d45010107d0f182137e923f4d1421",

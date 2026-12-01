@@ -104,6 +104,357 @@
         786,
         1396
       ]
+    },
+    {
+      "file": "splash_wall.png",
+      "frame": "2246:2423",
+      "pixelSize": [
+        393,
+        854
+      ],
+      "sha256": "5c0a010d161a0bc97500fb1050ebada4495b5957f1ec8fd7290da2888038f9ca",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/splash_wall.png",
+          "pixelSize": [
+            1179,
+            2562
+          ],
+          "sha256": "a6ef0656309781fa2d889a3231ee416d0109a17bfa90de8381082c2c345d0cec"
+        }
+      ]
+    },
+    {
+      "file": "splash_logo.png",
+      "frame": "2246:2427",
+      "pixelSize": [
+        174,
+        52
+      ],
+      "sha256": "b418cc63fca04cca52b44cfb0849343131e9f672138fb0c984a1416b0b6a4764",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/splash_logo.png",
+          "pixelSize": [
+            520,
+            156
+          ],
+          "sha256": "6dc0adccd29320073510aff1b2005f45bd7df2cde3cebed42e0dbc9d5dc6c9fe"
+        }
+      ]
+    },
+    {
+      "file": "login_backdrop.png",
+      "frame": "2246:2325",
+      "pixelSize": [
+        393,
+        615
+      ],
+      "sha256": "2fd2d76f27f6adcc2411da4df59cd6e1135e5fcfe869f6b91b722769e0b34467",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_backdrop.png",
+          "pixelSize": [
+            1179,
+            1845
+          ],
+          "sha256": "06a03f2009a3ad894d2d246453cc6736cc4a7987211d9cff134353f20e1df798"
+        }
+      ]
+    },
+    {
+      "file": "login_rabbit.png",
+      "frame": "2284:4862",
+      "pixelSize": [
+        342,
+        300
+      ],
+      "exportOrigin": [
+        33,
+        139
+      ],
+      "sha256": "eacfa7179e4a4c715430517bee5a3c90828867d7eb04726e4252fa69d3e5013c",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_rabbit.png",
+          "pixelSize": [
+            1026,
+            900
+          ],
+          "sha256": "e2983a8e3cf41fc70d1c45d04f455403641d7880c72dafe2af79e87955ec0eae"
+        }
+      ]
+    },
+    {
+      "file": "login_card.png",
+      "frame": "2246:2475",
+      "pixelSize": [
+        67,
+        54
+      ],
+      "exportOrigin": [
+        211,
+        369
+      ],
+      "sha256": "91490d94510204e5026b6f257fcd6aaaef5c9d33426d1daa931e2202bfbf9e3f",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_card.png",
+          "pixelSize": [
+            201,
+            162
+          ],
+          "sha256": "657aedac82488a65d81860c639157ed095508826d9b68bfb58bf0c1e6aa24b8f"
+        }
+      ]
+    },
+    {
+      "file": "login_cards.png",
+      "frame": "2246:2459",
+      "pixelSize": [
+        127,
+        127
+      ],
+      "exportOrigin": [
+        87,
+        63
+      ],
+      "sha256": "61d41b32d8386bc5961d21b7297292e4f897492b430bb55a817024052d428a1e",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_cards.png",
+          "pixelSize": [
+            379,
+            379
+          ],
+          "sha256": "b3d557eb188ee5ff432a266e32c36eeb6de2c7d41b8af6656f2e4cd60c39c2c9"
+        }
+      ]
+    },
+    {
+      "file": "login_mirror.png",
+      "frame": "2246:2455",
+      "pixelSize": [
+        125,
+        134
+      ],
+      "exportOrigin": [
+        259,
+        368
+      ],
+      "sha256": "532798203dfdee73612d94598981a47fd2b2ed263fe880100ad0195c23524e36",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_mirror.png",
+          "pixelSize": [
+            374,
+            401
+          ],
+          "sha256": "105a7843c8bb4554bc03d2b2eb653d39f12354f0d851607763d256571a25aca7"
+        }
+      ]
+    },
+    {
+      "file": "login_gift.png",
+      "frame": "2246:2462",
+      "pixelSize": [
+        159,
+        159
+      ],
+      "exportOrigin": [
+        86.68,
+        460.68
+      ],
+      "sha256": "c8910c36b7915336919efa768ac3ef5cc2e77c97fd8e345e91bf7186852e7c81",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_gift.png",
+          "pixelSize": [
+            476,
+            476
+          ],
+          "sha256": "582e919ceceb4f360518cc7e937220687f52da741c59f7729cdb8f58bdd079a0"
+        }
+      ]
+    },
+    {
+      "file": "login_watch.png",
+      "frame": "2246:2454",
+      "pixelSize": [
+        106,
+        106
+      ],
+      "exportOrigin": [
+        208,
+        241
+      ],
+      "sha256": "17dff2b99d8be461227d76edc871a92b0098b05e4ca11d078af81e4f33e8fd51",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_watch.png",
+          "pixelSize": [
+            316,
+            316
+          ],
+          "sha256": "c33b77c1c4c229bc2811e328aac6ec21748debd2a030bb22bdef5eb0a201727a"
+        }
+      ]
+    },
+    {
+      "file": "login_teapot.png",
+      "frame": "2246:2452",
+      "pixelSize": [
+        128,
+        95
+      ],
+      "exportOrigin": [
+        12,
+        0
+      ],
+      "sha256": "f38ad545a434bc6e5af66efb56f42b3a72b661e12b67b9991a9c36be57b51ddb",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_teapot.png",
+          "pixelSize": [
+            384,
+            284
+          ],
+          "sha256": "6ade019eda50731300bef34a156db07609577e525f61e668759aea9fc4be60a6"
+        }
+      ]
+    },
+    {
+      "file": "login_fries.png",
+      "frame": "2246:2451",
+      "pixelSize": [
+        141,
+        148
+      ],
+      "exportOrigin": [
+        252,
+        12
+      ],
+      "sha256": "c776f367aa567353add02d31026aa73fc6f828a9244180ef75ffe5c4ca9545c1",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_fries.png",
+          "pixelSize": [
+            423,
+            444
+          ],
+          "sha256": "681865d879793646919dcb9c3d78d2e702c867fad7b7a941642ee9cf3f94e090"
+        }
+      ]
+    },
+    {
+      "file": "login_book.png",
+      "frame": "2246:2449",
+      "pixelSize": [
+        156,
+        194
+      ],
+      "exportOrigin": [
+        0,
+        253
+      ],
+      "sha256": "47c04c50dabc5b6394105a635c559093cf5a9a3388349c1ba60b0ceb89920c3a",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_book.png",
+          "pixelSize": [
+            466,
+            580
+          ],
+          "sha256": "4a854ea6dfe443fe139ca3210bedfe4ca7093ed93442485d26fef3b650016395"
+        }
+      ]
+    },
+    {
+      "file": "login_wall.png",
+      "frame": "2246:2419",
+      "pixelSize": [
+        393,
+        651
+      ],
+      "exportOrigin": [
+        0,
+        0
+      ],
+      "nodeBounds": [
+        0,
+        -203,
+        393,
+        854
+      ],
+      "appearance": {
+        "opacity": 1,
+        "fill": "#07050C"
+      },
+      "sha256": "414c158ee0a06047acae97fe128eb93e8f4272a98cbb4b2beb606f72a88368eb",
+      "resolutionVariants": [
+        {
+          "scale": 3,
+          "file": "3.0x/login_wall.png",
+          "pixelSize": [
+            1179,
+            1953
+          ],
+          "sha256": "2e66cb504ffa006bf2f39853d1830b2e54c9fac11098b4f41b9d463e87d4f352"
+        }
+      ]
     }
-  ]
+  ],
+  "splashTransition": {
+    "from": "2246:2422",
+    "to": "2246:2323",
+    "wallTravelY": -203,
+    "timing": "850ms walls enter independently from their respective sides, then 1200ms wordmark resolve, 200ms clear hold, optional breathing wait, 1600ms staggered downward fall; controls Materialize at 65%",
+    "exportNote": "Individual native Figma PNG exports. Ancestor-frame clipping and static rotations are baked in. Rabbit, its tethered watch and two small cards share one source illustration. Purple underlay, wall and fade are separate layers.",
+    "wallAppearance": "Splash starts with its authored 60% appearance. Between intro progress .2 and .6, alpha gain brings the moving wall to 100%, before controls start at .65. The opaque outgoing wall stays underneath the incoming login export during the .65–.95 appearance blend, preventing combined-opacity dips and object bleed-through. Login retains its authored fill and image adjustments.",
+    "brandTiming": {
+      "appearanceMs": 1200,
+      "clearHoldMs": 200,
+      "breathingCycleMs": 2400,
+      "exitMs": 180,
+      "waitsFor": "local artwork and optional upstream readiness; preview can simulate slow readiness",
+      "waitingEffect": "Figma Union has three lime-to-transparent elliptical radial fills over brand purple. Fixed upper, lower-left and lower-right centers match the inspected source distribution; only radii expand and contract with phases 0, .33, .66 over each 2400ms loop. The original PNG alpha preserves the letterforms. Readiness freezes the current phase and immediately starts the existing exit."
+    },
+    "rendering": "Original Figma 3x PNG resolution variants selected by AssetImage for high-density displays. Artwork image sampling uses FilterQuality.high. HD preview explicitly uses a 3x image configuration.",
+    "rabbitRevision": "2284:4862 replaces 2246:2470. Authored bounds x33/y139/342x300. The supplied raster still includes its two small cards and the tethered watch.",
+    "wallEntranceMs": 850,
+    "bottomTransition": "Black login gradient starts with wall travel and reaches full opacity by intro progress .45. The moving splash wall also feathers its lower edge over up to 140pt, growing with travel, so its raster cutoff never becomes exposed.",
+    "nativeLaunch": "Black native launch frame continues into the offscreen Flutter wall entrance."
+  },
+  "consentLayout": {
+    "frame": "1209:23531",
+    "source": "Browser-inspected Figma geometry, 2026-11-30",
+    "titleTop": 120,
+    "titleGap": 20,
+    "titleToPanel": 48,
+    "side": 16,
+    "panelVerticalPadding": 8,
+    "pointPadding": [
+      24,
+      16
+    ],
+    "illustrationSize": 32,
+    "illustrationTextGap": 16,
+    "panelToLegalText": 24,
+    "legalTextGap": 16,
+    "buttonHeight": 60,
+    "buttonBottom": 24,
+    "note": "No Not now action or duplicate intro paragraph. Legal links retain 44pt touch areas while their visible cap-height labels follow the source spacing. Consent CTA label explicitly centers."
+  }
 }
