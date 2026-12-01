@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>血账 封面候选</title>
+<style>body{margin:0;background:#0d0d10;color:#eee;font:15px/1.5 -apple-system,"PingFang SC",sans-serif;padding:16px}h1{font-size:18px;margin:0 0 4px}p{color:#aaa;margin:0 0 16px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.c{background:#18181d;border-radius:12px;overflow:hidden}
+.card{aspect-ratio:3/4;background-size:cover;background-position:center 22%;position:relative}.card b{position:absolute;left:8px;top:8px;background:#c9a86a;color:#111;font-size:12px;padding:2px 6px;border-radius:4px}
+.t{padding:8px 10px}.t div{font-weight:600}.t small{color:#999}a{color:#9cf}</style></head><body>
+<h1>查了黑帮的暗账，少主把我堵在酒窖 · 封面候选</h1><p>按首页卡片比例（3:4，上部 22% 对齐）预览；点图看原帧。当前线上是“现版”。</p><div class="g" id="g"></div>
+<script>
+const L=[['current','现版','22.6 秒 · 拿酒杯低头看你'],['c1','1','0.3 秒 · 走下石阶，手扶石墙（全身，亮）'],['c2','2','3.6 秒 · 前景摊开的账本，他站在拱门里（交代剧情）'],['c3','3','12.0 秒 · 酒墙前伸手，回头看你'],['c4','4','13.2 秒 · 酒墙前正面，压着笑'],['c5','5','18.2 秒 · 端着红酒，直视镜头'],['c6','6','32.4 秒 · 近景直视，嘴角一点笑']];
+g.innerHTML=L.map(([f,n,d])=>`<a class="c" href="${f}.jpg?v=1" target="_blank" style="text-decoration:none;color:inherit"><div class="card" style="background-image:url(${f}.jpg?v=1)"><b>${n}</b></div><div class="t"><div>${n==='现版'?'现版':'候选 '+n}</div><small>${d}</small></div></a>`).join('');
+</script></body></html>
