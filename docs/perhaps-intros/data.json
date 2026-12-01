@@ -410,48 +410,48 @@
     "zh": "拔开笔帽：“行。你会后悔雇了我。”"
    },
    {
-    "en": "Press the contract to his chest: \"Restart the elevator, Julian.\"",
-    "zh": "把合同按回他胸口：“让电梯动起来，Julian。”"
+    "en": "Press the folder to his chest: \"Restart the elevator, Julian.\"",
+    "zh": "把文件夹按回他胸口：“让电梯动起来，Julian。”"
    }
   ],
   "caps": [
    {
-    "s": 12.88,
-    "e": 15.01,
+    "s": 17.8,
+    "e": 20.19,
     "who": "JULIAN",
     "en": "You've taken the stairs for six weeks.",
     "zh": "你已经走了六个星期的楼梯了。"
    },
    {
-    "s": 20.84,
-    "e": 22.94,
+    "s": 33.36,
+    "e": 35.78,
     "who": "JULIAN",
     "en": "Don't bother. I had maintenance stop it.",
     "zh": "别按了。是我让维修停的。"
    },
    {
-    "s": 22.94,
-    "e": 23.91,
+    "s": 35.78,
+    "e": 37.65,
     "who": "ME",
     "en": "You did what?",
     "zh": "你干了什么？"
    },
    {
-    "s": 26.48,
-    "e": 30.91,
+    "s": 39.82,
+    "e": 43.73,
     "who": "JULIAN",
     "en": "Ten minutes. Head of strategy, or clear out your desk.",
     "zh": "十分钟。当战略总监，或者收拾桌子走人。"
    },
    {
-    "s": 33.32,
-    "e": 35.61,
+    "s": 45.48,
+    "e": 47.91,
     "who": "JULIAN",
     "en": "I'd rather you hate me from the office next door.",
     "zh": "我宁可你在隔壁办公室恨我。"
    }
   ],
-  "cost": 264.0,
+  "cost": 388.0,
   "poster": true
  }
 ]
