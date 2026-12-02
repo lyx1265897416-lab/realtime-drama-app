@@ -1,0 +1,2890 @@
+[
+ {
+  "pid": "P00",
+  "lines": [
+   0,
+   1
+  ],
+  "desc": "广播：最后一位岛民到了；舷梯放下，有人朝你伸手",
+  "cues": {
+   "en": [
+    {
+     "who": "Celia",
+     "text": "Our final islander has arrived.",
+     "s": 1.52,
+     "e": 3.65
+    },
+    {
+     "who": "NARR",
+     "text": "The gangway drops. On the dock, someone's hand is already out for you.",
+     "s": 4.11,
+     "e": 9.57
+    }
+   ],
+   "zh": [
+    {
+     "who": "Celia",
+     "text": "最后一位岛民——到了。",
+     "s": 1.52,
+     "e": 3.32
+    },
+    {
+     "who": "NARR",
+     "text": "舷梯放下。码头上，有人已经朝你伸出了手。",
+     "s": 3.78,
+     "e": 9.32
+    }
+   ]
+  },
+  "old": {
+   "id": "e01",
+   "src": "ep1/out/1-2.mp4",
+   "t": 1.4,
+   "y": 150
+  },
+  "why": "开场换成新冷开场后，原图还是布鲁克林卷帘（e01），和“最后一位岛民到了、码头上有人朝你伸手”对不上；换成她刚上码头、穿午夜围巾挂脖上衣的笑脸近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 3.333,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-4LC__W4",
+    "src": "ep2/out/2-4LC__W4.mp4",
+    "t": 2.0,
+    "y": 0,
+    "face_pos": 0.24
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-1LC__W4",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 13.833,
+   "y": 74,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P01",
+  "lines": [
+   2
+  ],
+  "desc": "Celia：岛上的规矩",
+  "cues": {
+   "en": [
+    {
+     "who": "Celia",
+     "text": "Island rule: flirt with everyone. Say yes to one dinner.",
+     "s": 10.02,
+     "e": 14.52
+    }
+   ],
+   "zh": [
+    {
+     "who": "Celia",
+     "text": "岛上的规矩：心可以乱跳，晚餐只能赴一个约。",
+     "s": 9.76,
+     "e": 14.61
+    }
+   ]
+  },
+  "old": {
+   "id": "e02",
+   "src": "ep1/out/1-2.mp4",
+   "t": 4.4,
+   "y": 60
+  },
+  "why": "原图是布鲁克林街头回头（e02），这句是主持人 Celia 在说岛上规矩；换成演播台上正在说话的 Celia（旁边 Julian 在笑）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 10.333,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1b",
+    "src": "ep2/out/2-1b.mp4",
+    "t": 2.0,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1c",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 12.0,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P02a",
+  "lines": [
+   3
+  ],
+  "desc": "一天前，布鲁克林，卡住的卷帘",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "One day earlier, you were in Brooklyn, fighting a stuck shutter.",
+     "s": 16.101,
+     "e": 20.761
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "一天前，你还在布鲁克林，跟一扇卡住的卷帘较劲。",
+     "s": 16.191,
+     "e": 22.111
+    }
+   ]
+  },
+  "old": {
+   "id": "e03",
+   "src": "ep1/out/1-2.mp4",
+   "t": 5.0,
+   "y": 40
+  },
+  "why": "新开场“一天前，布鲁克林，卷帘卡住”这句原来配的是艾拉近景（e03）；改用咖啡店门口拉卷帘的全景（原 e01 的镜头）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 0.5,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 4.333,
+    "y": 0,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 1.5,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P02b",
+  "lines": [
+   4
+  ],
+  "desc": "Vera：你记得每一个人点什么",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "You remember everyone's order.",
+     "s": 21.181,
+     "e": 23.131
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "你记得每一个人点什么。",
+     "s": 22.601,
+     "e": 24.831
+    }
+   ]
+  },
+  "old": {
+   "id": "e03",
+   "src": "ep1/out/1-2.mp4",
+   "t": 5.0,
+   "y": 40
+  },
+  "why": "这句是 Vera 开口，原图是艾拉；换成 Vera 近景，眼睛睁开、正在说话",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 10.167,
+    "y": 31,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 9.0,
+    "y": 0,
+    "face_pos": 0.3
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-a",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 13.833,
+   "y": 212,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P03",
+  "lines": [
+   5
+  ],
+  "desc": "路沿上，穿长款粗花呢西装的女人",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "On the curb behind you: a woman in a long tweed suit.",
+     "s": 23.541,
+     "e": 27.631
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "路沿上，站着一个穿长款粗花呢西装的女人。",
+     "s": 25.241,
+     "e": 31.161
+    }
+   ]
+  },
+  "old": {
+   "id": "e04",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 12.0,
+   "y": 30
+  },
+  "why": "原图 Vera 正好闭眼（e04 眨眼帧）；换成同一镜头里眼睛睁开、嘴角带笑、粗花呢西装和领带都清楚的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 4.167,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 4.333,
+    "y": 0,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 11.5,
+   "y": 2,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P04",
+  "lines": [
+   6
+  ],
+  "desc": "Vera：我的单，你也记得吧？",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "Mine too?",
+     "s": 28.061,
+     "e": 29.131
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "我的单，你也记得吧？",
+     "s": 31.641,
+     "e": 33.711
+    }
+   ]
+  },
+  "old": {
+   "id": "e05",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 1.4,
+   "y": 150
+  },
+  "why": "原图是两只手递卡的特写（e05），这句是 Vera 笑着问“我的单你也记得吧”；换成 Vera 似笑非笑的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 10.167,
+    "y": 31,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 13.167,
+    "y": 207,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-a",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 11.667,
+   "y": 219,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P05a",
+  "lines": [
+   7
+  ],
+  "desc": "你报出她的单：燕麦可塔朵加热",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Oat cortado, extra hot. She's had the window seat all week.",
+     "s": 29.561,
+     "e": 34.171
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "燕麦可塔朵，加热。她在窗边坐了一整周。",
+     "s": 34.141,
+     "e": 39.421
+    }
+   ]
+  },
+  "old": {
+   "id": "e06",
+   "src": "ep1/out/1-2.mp4",
+   "t": 13.3,
+   "y": 40
+  },
+  "why": "原图艾拉皱眉眯眼（e06，表情没到位），这句是她笃定地报出 Vera 的单；换成同场景她看着 Vera 微笑的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_idle_1-2",
+    "src": "ep1/idle/1-2.mp4",
+    "t": 0.5,
+    "y": 242,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 5.833,
+    "y": 39,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 6.5,
+   "y": 0,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P05b",
+  "lines": [
+   8
+  ],
+  "desc": "Vera：人会因为这个高兴，镜头也会",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "People light up for that. So do cameras.",
+     "s": 34.601,
+     "e": 37.541
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "人会因为这个高兴。镜头也会。",
+     "s": 39.831,
+     "e": 42.581
+    }
+   ]
+  },
+  "old": {
+   "id": "e06",
+   "src": "ep1/out/1-2.mp4",
+   "t": 13.3,
+   "y": 40
+  },
+  "why": "后半句是 Vera 说“人会因为这个高兴，镜头也会”，原图是艾拉；拆出来给 Vera",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 9.0,
+    "y": 0,
+    "face_pos": 0.3
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 11.5,
+    "y": 2,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 10.167,
+   "y": 31,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P06",
+  "lines": [
+   9
+  ],
+  "desc": "她递来哑光黑卡，你接了，烫金 Sunset Match",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "She holds out a matte black card. You take it. Gold foil: Sunset Match.",
+     "s": 37.981,
+     "e": 43.571
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "她递来一张哑光黑卡。你接了：正面烫金 Sunset Match。",
+     "s": 43.021,
+     "e": 49.441
+    }
+   ]
+  },
+  "old": {
+   "id": "e07",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 2.6,
+   "y": 150
+  },
+  "why": "原图是两人远景（e07），脸很小；换成黑卡就在眼前、艾拉惊喜笑开的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_idle_1-2",
+    "src": "ep1/idle/1-2.mp4",
+    "t": 4.667,
+    "y": 244,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 12.333,
+    "y": 4,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 15.167,
+   "y": 232,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P07a",
+  "lines": [
+   10
+  ],
+  "desc": "Vera：这一季还差最后一位岛民",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "I'm one islander short this season. The last one.",
+     "s": 44.161,
+     "e": 47.811
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "我给《日落之约》选人。这一季还差最后一位岛民。",
+     "s": 49.851,
+     "e": 54.871
+    }
+   ]
+  },
+  "old": {
+   "id": "e08",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 8.6,
+   "y": 40
+  },
+  "why": "这句是 Vera 说“这一季还差最后一位岛民”，原图是艾拉侧脸；换成 Vera 两指夹着黑卡说话",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 10.833,
+    "y": 7,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 13.833,
+    "y": 212,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2",
+   "src": "ep1/out/1-2.mp4",
+   "t": 12.333,
+   "y": 4,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P07b",
+  "lines": [
+   11
+  ],
+  "desc": "你问她：跑到 Flatbush 大街上来挑人？",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "You ask if she's really shopping for her on Flatbush Avenue.",
+     "s": 47.951,
+     "e": 52.651
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你问她，所以她就跑到 Flatbush 大街上来挑人？",
+     "s": 55.331,
+     "e": 61.261
+    }
+   ]
+  },
+  "old": {
+   "id": "e08",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 8.6,
+   "y": 40
+  },
+  "why": "原图艾拉侧脸看不到眼神（e08）；换成同镜头她挑眉、半信半疑看着 Vera 的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 9.0,
+    "y": 216,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 10.333,
+    "y": 300,
+    "face_pos": 0.34
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-a",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 8.5,
+   "y": 187,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P08a",
+  "lines": [
+   12
+  ],
+  "desc": "Vera：我不挑，我只是注意到",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "I don't shop. I notice.",
+     "s": 53.161,
+     "e": 55.511
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "我不挑。我只是注意到。",
+     "s": 61.531,
+     "e": 63.671
+    }
+   ]
+  },
+  "old": {
+   "id": "e09",
+   "src": "ep1/out/1-2.mp4",
+   "t": 8.0,
+   "y": 40
+  },
+  "why": "这句是 Vera 说“我不挑，我只是注意到”，原图是艾拉；换成 Vera 平静笃定的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2",
+    "src": "ep1/out/1-2.mp4",
+    "t": 11.5,
+    "y": 2,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 11.667,
+    "y": 219,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-a",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 13.167,
+   "y": 207,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P08b",
+  "lines": [
+   13
+  ],
+  "desc": "你夹着卡晃了晃：四分钟前刚下班",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "You wave the card between two fingers. You clocked out four minutes ago.",
+     "s": 55.891,
+     "e": 61.251
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你夹着卡晃了晃：你四分钟前刚下班。",
+     "s": 63.971,
+     "e": 68.911
+    }
+   ]
+  },
+  "old": {
+   "id": "e09",
+   "src": "ep1/out/1-2.mp4",
+   "t": 8.0,
+   "y": 40
+  },
+  "why": "旁白说她两指夹着卡晃了晃；原片正好有这个动作，换成她夹着卡笑的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 15.0,
+    "y": 0,
+    "face_pos": 0.32
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-a",
+   "src": "ep1/out/1-2b-a.mp4",
+   "t": 15.5,
+   "y": 2,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P09",
+  "lines": [
+   14
+  ],
+  "desc": "Vera：那我就不算从谁手里抢人",
+  "cues": {
+   "en": [
+    {
+     "who": "Vera",
+     "text": "Then I'm not stealing you from anyone.",
+     "s": 61.691,
+     "e": 64.101
+    }
+   ],
+   "zh": [
+    {
+     "who": "Vera",
+     "text": "那我就不算从谁手里抢人。",
+     "s": 69.411,
+     "e": 72.221
+    }
+   ]
+  },
+  "old": {
+   "id": "e10",
+   "src": "ep1/out/1-2b-b.mp4",
+   "t": 3.3,
+   "y": 120
+  },
+  "why": "原图 Vera 背身拦车、脸看不清（e10）；换成她走开时回头一笑，正好配“那我就不算从谁手里抢人”",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-b",
+    "src": "ep1/out/1-2b-b.mp4",
+    "t": 0.5,
+    "y": 0,
+    "face_pos": 0.29
+   },
+   {
+    "clip": "ep1_1-2b-a",
+    "src": "ep1/out/1-2b-a.mp4",
+    "t": 11.667,
+    "y": 219,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-b",
+   "src": "ep1/out/1-2b-b.mp4",
+   "t": 1.167,
+   "y": 0,
+   "face_pos": 0.26
+  }
+ },
+ {
+  "pid": "P10",
+  "lines": [
+   15
+  ],
+  "desc": "她拦车走了，你在路灯下翻看卡，自己先笑了",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "She lifts a hand, a yellow cab pulls over, and she's gone. You stand under the streetlight, turn the card over again, and laugh at yourself.",
+     "s": 64.421,
+     "e": 75.701
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "她抬手拦下一辆黄色出租车，人就走了。你站在路灯下，又把卡翻过来看了一遍，自己先笑了。",
+     "s": 72.671,
+     "e": 84.871
+    }
+   ]
+  },
+  "old": {
+   "id": "e11",
+   "src": "ep1/out/1-2b-b.mp4",
+   "t": 6.5,
+   "y": 80
+  },
+  "why": "原图低头看卡，眼睑压得像闭眼（e11）；换成同镜头她抬眼、拿着卡、眼睛睁开的一帧。想要“自己先笑了”的笑容可选备选 1（笑但仍是低头看卡）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-b",
+    "src": "ep1/out/1-2b-b.mp4",
+    "t": 8.333,
+    "y": 6,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-2b-b",
+    "src": "ep1/out/1-2b-b.mp4",
+    "t": 4.0,
+    "y": 0,
+    "face_pos": 0.3
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-2b-b",
+   "src": "ep1/out/1-2b-b.mp4",
+   "t": 5.167,
+   "y": 0,
+   "face_pos": 0.31
+  }
+ },
+ {
+  "pid": "P11",
+  "lines": [
+   16
+  ],
+  "desc": "那个总在留意别人的你，终于被人留意到了",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Someone finally noticed the one who notices everyone.",
+     "s": 76.121,
+     "e": 80.381
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "那个总在留意别人的你，终于被人留意到了。",
+     "s": 85.171,
+     "e": 90.791
+    }
+   ]
+  },
+  "old": {
+   "id": "e12",
+   "src": "ep1/out/1-2b-b.mp4",
+   "t": 11.7,
+   "y": 200
+  },
+  "why": "原图是俯拍远景、人很小（e12）；“终于被人留意到了”换成她被看见时温柔一笑的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-2b-b",
+    "src": "ep1/out/1-2b-b.mp4",
+    "t": 12.0,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep1_idle_1-2",
+    "src": "ep1/idle/1-2.mp4",
+    "t": 0.5,
+    "y": 242,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_idle_1-2",
+   "src": "ep1/idle/1-2.mp4",
+   "t": 4.167,
+   "y": 244,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P12",
+  "lines": [
+   17
+  ],
+  "desc": "当天傍晚：黑卡插在梳妆镜边框上",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "That evening, the show wants one thing before you fly out: a hello for everyone watching at home. The black card is tucked into the edge of your mirror.",
+     "s": 82.521,
+     "e": 93.951
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "当天傍晚，节目只要你出发前交一样东西：给屏幕前的观众打个招呼。那张黑卡，已经插在梳妆镜的边框上。",
+     "s": 92.931,
+     "e": 105.931
+    }
+   ]
+  },
+  "old": {
+   "id": "e13",
+   "src": "ep1/out/1-3.mp4",
+   "t": 0.9,
+   "y": 150
+  },
+  "why": "保留：黑卡插在梳妆镜边上，和旁白一致，无人脸问题",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep1_1-3",
+    "src": "ep1/out/1-3.mp4",
+    "t": 0.5,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep1_1-3",
+    "src": "ep1/out/1-3.mp4",
+    "t": 2.0,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P13",
+  "lines": [
+   18,
+   19
+  ],
+  "desc": "架手机、理裙摆；按下录制，冲镜头挥手",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "You set your phone on the little tripod, nudge it twice until it's level, and smooth down your skirt. One breath.",
+     "s": 94.421,
+     "e": 102.821
+    },
+    {
+     "who": "NARR",
+     "text": "Record. The red dot blinks. You sit up straight without meaning to, and wave.",
+     "s": 103.271,
+     "e": 109.341
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你把手机架上小三脚架，挪了两次才摆正，理了理裙摆，深吸一口气。",
+     "s": 106.181,
+     "e": 115.321
+    },
+    {
+     "who": "NARR",
+     "text": "按下录制。红点一闪，你下意识坐直，冲镜头挥了挥手。",
+     "s": 115.651,
+     "e": 122.181
+    }
+   ]
+  },
+  "old": {
+   "id": "e15",
+   "src": "ep1/out/1-3b.mp4",
+   "t": 0.2,
+   "y": 100
+  },
+  "why": "原图是录制开始前的平静脸（e15）；换成按下录制后冲镜头挥手、笑开的一帧（三脚架背面镜头因苹果标志已下线，不用）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-3b",
+    "src": "ep1/out/1-3b.mp4",
+    "t": 1.333,
+    "y": 204,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_idle_1-3b",
+    "src": "ep1/idle/1-3b.mp4",
+    "t": 3.5,
+    "y": 248,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-3b",
+   "src": "ep1/out/1-3b.mp4",
+   "t": 0.667,
+   "y": 195,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P14a",
+  "lines": [
+   20
+  ],
+  "desc": "报名字、二十四岁、做咖啡，自己先笑了",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Your name. Twenty-four. You make coffee in Brooklyn — very good coffee. You crack yourself up on that one.",
+     "s": 109.691,
+     "e": 118.381
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你报上名字，二十四岁，在布鲁克林做咖啡——很好喝的那种。说到这句，你自己先笑了。",
+     "s": 122.501,
+     "e": 133.891
+    }
+   ]
+  },
+  "old": {
+   "id": "e16",
+   "src": "ep1/out/1-3b.mp4",
+   "t": 8.3,
+   "y": 100
+  },
+  "why": "原图笑到一半嘴型有点扭（e16）；换成同镜头她自己被逗笑、眼睛睁开的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-3b",
+    "src": "ep1/out/1-3b.mp4",
+    "t": 8.0,
+    "y": 256,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-3b",
+    "src": "ep1/out/1-3b.mp4",
+    "t": 2.667,
+    "y": 297,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-3b",
+   "src": "ep1/out/1-3b.mp4",
+   "t": 8.667,
+   "y": 255,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P14b",
+  "lines": [
+   21
+  ],
+  "desc": "你最喜欢什么？人——每个陌生人都是一个故事",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "What do you love most? People, you tell the lens. Every stranger at your counter is a story you haven't heard yet. And one of them might rewrite yours.",
+     "s": 118.771,
+     "e": 130.081
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你最喜欢做什么？人，你对镜头说。每个站到你柜台前的陌生人，都是一个你还没听过的故事。说不定哪一个，会把你的故事改写。",
+     "s": 134.141,
+     "e": 149.211
+    }
+   ]
+  },
+  "old": {
+   "id": "e16",
+   "src": "ep1/out/1-3b.mp4",
+   "t": 8.3,
+   "y": 100
+  },
+  "why": "“你最喜欢什么？人”这一句原来和上一句共用一张；换成同一套黑色卫衣、同一房间里她摊手笑着讲的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-4",
+    "src": "ep1/out/1-4.mp4",
+    "t": 4.0,
+    "y": 300,
+    "face_pos": 0.34
+   },
+   {
+    "clip": "ep1_1-5",
+    "src": "ep1/out/1-5.mp4",
+    "t": 0.833,
+    "y": 209,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-5",
+   "src": "ep1/out/1-5.mp4",
+   "t": 5.0,
+   "y": 187,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P15",
+  "lines": [
+   22
+  ],
+  "desc": "最后一条：托腮，直视镜头，慢慢笑开",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Last take. You lean in, chin on your hand, hold the lens's eye, and smile, slowly. \"Save me a sunset, Marisol Cay.\"",
+     "s": 130.561,
+     "e": 140.281
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "最后一条。你托着腮凑近镜头，直直看着它，慢慢笑开：“玛丽索尔岛，给我留一个日落。”",
+     "s": 149.471,
+     "e": 160.811
+    }
+   ]
+  },
+  "old": {
+   "id": "e18",
+   "src": "ep1/out/1-7.mp4",
+   "t": 2.5,
+   "y": 60
+  },
+  "why": "原图托腮但笑还没出来（e18，半截表情）；换成同镜头托腮直视镜头、笑开的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-7",
+    "src": "ep1/out/1-7.mp4",
+    "t": 2.667,
+    "y": 188,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep1_1-7",
+    "src": "ep1/out/1-7.mp4",
+    "t": 6.5,
+    "y": 180,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-7",
+   "src": "ep1/out/1-7.mp4",
+   "t": 4.0,
+   "y": 179,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P16",
+  "lines": [
+   23
+  ],
+  "desc": "清晨五点四十，拖箱子出门，路过关着卷帘的咖啡店",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Five-forty the next morning. Your suitcase thumps down the front steps. Across the street, your coffee shop is still asleep behind its shutter. Don't overthink it. Just get on the plane.",
+     "s": 140.541,
+     "e": 154.061
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "第二天清晨五点四十。行李箱一级一级磕下台阶。街对面，你的咖啡店还在卷帘后面睡着。别想太多，上飞机就行。",
+     "s": 161.211,
+     "e": 176.341
+    }
+   ]
+  },
+  "old": {
+   "id": "e19",
+   "src": "ep1/out/1-9.mp4",
+   "t": 6.5,
+   "y": 120
+  },
+  "why": "原图是后脑勺（e19）；换成她拖着箱子经过关着卷帘的 HALF PAST、侧脸微笑的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep1_1-9",
+    "src": "ep1/out/1-9.mp4",
+    "t": 2.667,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep1_1-9",
+    "src": "ep1/out/1-9.mp4",
+    "t": 4.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep1_1-9",
+   "src": "ep1/out/1-9.mp4",
+   "t": 8.0,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P17a",
+  "lines": [
+   24
+  ],
+  "desc": "演播室大屏在放你最后那条录像",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Far from Brooklyn, in a studio, your last take is already playing on a giant screen.",
+     "s": 156.451,
+     "e": 162.291
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "离布鲁克林很远的一间演播室里，你最后那条录像，已经在大屏上播着了。",
+     "s": 178.761,
+     "e": 187.341
+    }
+   ]
+  },
+  "old": {
+   "id": "e20",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 5.0,
+   "y": 150
+  },
+  "why": "原图大屏上的艾拉在低头（e20）；换成同镜头大屏里她抬眼看镜头的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 1.333,
+    "y": 300,
+    "face_pos": 0.37
+   },
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 7.0,
+    "y": 300,
+    "face_pos": 0.38
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1c",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 4.333,
+   "y": 300,
+   "face_pos": 0.38
+  }
+ },
+ {
+  "pid": "P17b",
+  "lines": [
+   25
+  ],
+  "desc": "Celia：她很清楚镜头在哪儿",
+  "cues": {
+   "en": [
+    {
+     "who": "Celia",
+     "text": "Oh, she knows exactly where the lens is.",
+     "s": 162.651,
+     "e": 165.241
+    }
+   ],
+   "zh": [
+    {
+     "who": "Celia",
+     "text": "哦，她很清楚镜头在哪儿。",
+     "s": 187.711,
+     "e": 190.631
+    }
+   ]
+  },
+  "old": {
+   "id": "e20",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 5.0,
+   "y": 150
+  },
+  "why": "后半句是 Celia 说“她很清楚镜头在哪儿”，原图是演播室全景；换成 Celia 笑着转向 Julian 的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 11.333,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1n",
+    "src": "ep2/out/2-1n.mp4",
+    "t": 13.167,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1c",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 10.333,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P18a",
+  "lines": [
+   26
+  ],
+  "desc": "Julian：这个笑容一定会惹事",
+  "cues": {
+   "en": [
+    {
+     "who": "Julian",
+     "text": "Barista from Brooklyn, sure. That smile is going to cause problems.",
+     "s": 165.671,
+     "e": 171.521
+    }
+   ],
+   "zh": [
+    {
+     "who": "Julian",
+     "text": "布鲁克林咖啡师，行吧。可这个笑容一定会惹事。",
+     "s": 191.071,
+     "e": 195.141
+    }
+   ]
+  },
+  "old": {
+   "id": "e21",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 9.9,
+   "y": 200
+  },
+  "why": "这句是 Julian 说“这个笑容一定会惹事”，原图是两人远景；换成 Julian 指着自己咧嘴笑的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 9.0,
+    "y": 48,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 8.667,
+    "y": 43,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1c",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 9.333,
+   "y": 38,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P18b",
+  "lines": [
+   27
+  ],
+  "desc": "Celia：是好的那种事",
+  "cues": {
+   "en": [
+    {
+     "who": "Celia",
+     "text": "Good problems. And she won't be causing them alone.",
+     "s": 171.991,
+     "e": 175.161
+    }
+   ],
+   "zh": [
+    {
+     "who": "Celia",
+     "text": "是好的那种事。而且惹事的不止她一个。",
+     "s": 195.571,
+     "e": 199.281
+    }
+   ]
+  },
+  "old": {
+   "id": "e21",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 9.9,
+   "y": 200
+  },
+  "why": "后半句是 Celia 接话，换成 Celia 抬手说话的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 11.667,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1c",
+    "src": "ep2/out/2-1c.mp4",
+    "t": 10.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1c",
+   "src": "ep2/out/2-1c.mp4",
+   "t": 12.333,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P19",
+  "lines": [
+   28
+  ],
+  "desc": "六个单身男女，一栋岛上别墅，摄像机从不眨眼",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Six singles. One villa on Marisol Cay. The cameras never blink — sunrise to sunrise.",
+     "s": 175.651,
+     "e": 182.361
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "六个单身男女，一栋玛丽索尔岛上的别墅。摄像机从不眨眼，从日出拍到下一个日出。",
+     "s": 199.621,
+     "e": 210.871
+    }
+   ]
+  },
+  "old": {
+   "id": "e22",
+   "src": "ep2/out/2-1b.mp4",
+   "t": 1.1,
+   "y": 150
+  },
+  "why": "保留：小岛和别墅航拍，和旁白一致",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep2_2-1b",
+    "src": "ep2/out/2-1b.mp4",
+    "t": 2.0,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1b",
+    "src": "ep2/out/2-1b.mp4",
+    "t": 6.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P20",
+  "lines": [
+   29
+  ],
+  "desc": "一千万美元，归最后还站在一起的那一对",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "They're here to fall in love. And for ten million dollars — split by the last couple standing.",
+     "s": 182.621,
+     "e": 191.181
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "他们来这里谈一场恋爱。也为一千万美元——归最后还站在一起的那一对。",
+     "s": 211.161,
+     "e": 220.111
+    }
+   ]
+  },
+  "old": {
+   "id": "e23",
+   "src": "ep2/out/2-1d.mp4",
+   "t": 5.4,
+   "y": 150
+  },
+  "why": "保留：码头木牌 LAST COUPLE STANDING 就是这句台词本身（画面里的道具字，不是字幕）；不想要字的话可换备选的日落双椅",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep2_2-1d",
+    "src": "ep2/out/2-1d.mp4",
+    "t": 1.0,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P21",
+  "lines": [
+   30
+  ],
+  "desc": "游艇开向小岛，你靠在船舷上",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Out on the water, a yacht cuts toward the island, and you're at the rail. Down in the cabin, two garment bags hang side by side.",
+     "s": 193.641,
+     "e": 203.501
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "海面上，一艘游艇正朝小岛开去，你就靠在船舷上。船舱里，两只防尘袋并排挂着。",
+     "s": 222.561,
+     "e": 233.431
+    }
+   ]
+  },
+  "old": {
+   "id": "e24",
+   "src": "ep2/out/2-1b.mp4",
+   "t": 10.0,
+   "y": 100
+  },
+  "why": "原图是背影（e24）；换成同一段船上、身后就是小岛别墅的正脸近景（橄榄色外套，和这段一致）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1b",
+    "src": "ep2/out/2-1b.mp4",
+    "t": 9.0,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1b",
+    "src": "ep2/out/2-1b.mp4",
+    "t": 11.833,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1d",
+   "src": "ep2/out/2-1d.mp4",
+   "t": 7.0,
+   "y": 87,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P22a",
+  "lines": [
+   31
+  ],
+  "desc": "船舱里两只防尘袋：黑挂脖上衣 / 上锁的那只",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "One is your black halter with the long scarf. The other has a little brass lock on the zip, and a tag. Who puts a lock on a dress?",
+     "s": 203.941,
+     "e": 213.121
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "一只装着你那件带长围巾的黑色挂脖上衣。另一只的拉链上挂着一把黄铜小锁，还有一张吊牌。谁会给一条裙子上锁啊？",
+     "s": 233.831,
+     "e": 252.471
+    }
+   ]
+  },
+  "old": {
+   "id": "e26",
+   "src": "ep2/out/2-3w.mp4",
+   "t": 4.5,
+   "y": 100
+  },
+  "why": "原图她捂着嘴、脸被手挡住（e26）；“两只防尘袋”这句换成船舱里、身后挂着防尘袋的她",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-1e",
+    "src": "ep2/out/2-1e.mp4",
+    "t": 3.333,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-1e",
+    "src": "ep2/out/2-1e.mp4",
+    "t": 2.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_idle_2-1e",
+   "src": "ep2/idle/2-1e.mp4",
+   "t": 2.667,
+   "y": 111,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P22b",
+  "lines": [
+   32
+  ],
+  "desc": "咖啡题答对，小锁弹开，白裙垂下：这也太犯规了",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "A coffee question: how many shots in a doppio? Two. Easy. The lock clicks open, and white ruffles spill out of the bag. Oh, that's not fair.",
+     "s": 213.511,
+     "e": 224.941
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "吊牌上是一道咖啡题：一杯 doppio 里有几份浓缩？两份，简单。小锁咔地弹开，白色荷叶裙摆从袋口垂了下来。哦，这也太犯规了。",
+     "s": 252.931,
+     "e": 270.591
+    }
+   ]
+  },
+  "old": {
+   "id": "e26",
+   "src": "ep2/out/2-3w.mp4",
+   "t": 4.5,
+   "y": 100
+  },
+  "why": "答对咖啡题、“这也太犯规了”换成她憋不住笑的一帧（不捂脸）；想看到白裙的话备选 1",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-3w",
+    "src": "ep2/out/2-3w.mp4",
+    "t": 2.0,
+    "y": 37,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep2_2-1e",
+    "src": "ep2/out/2-1e.mp4",
+    "t": 10.667,
+    "y": 132,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-1e",
+   "src": "ep2/out/2-1e.mp4",
+   "t": 12.833,
+   "y": 110,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P23",
+  "lines": [
+   33
+  ],
+  "desc": "游艇减速，你的手还是伸向黑围巾",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "But the boat is slowing, and your hand goes back to the black scarf. Today you step off as you. The white one can wait.",
+     "s": 225.341,
+     "e": 233.961
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "可游艇已经在减速，你的手还是伸向了那条黑围巾。今天，你想用自己的样子下船。白色那套，先留着。",
+     "s": 270.831,
+     "e": 284.051
+    }
+   ]
+  },
+  "old": {
+   "id": "e27",
+   "src": "ep2/out/2-4.mp4",
+   "t": 2.4,
+   "y": 120
+  },
+  "why": "原图低头、脸看不清（e27）；换成同镜头她把黑色挂脖上衣举在身前、抬眼的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-4",
+    "src": "ep2/out/2-4.mp4",
+    "t": 0.333,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_idle_2-4",
+    "src": "ep2/idle/2-4.mp4",
+    "t": 2.0,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-4",
+   "src": "ep2/out/2-4.mp4",
+   "t": 2.0,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P24",
+  "lines": [
+   34
+  ],
+  "desc": "推开舱门，海风扑面，岛就在眼前",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "You push the cabin door open. Wind in your face, the island right there. \"Okay, Marisol Cay. Ready or not.\"",
+     "s": 234.311,
+     "e": 242.111
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你推开舱门，海风迎面扑过来，岛就在眼前。“好了，玛丽索尔岛。不管你准没准备好。”",
+     "s": 284.481,
+     "e": 295.371
+    }
+   ]
+  },
+  "old": {
+   "id": "e28",
+   "src": "ep2/out/2-4LC__W4.mp4",
+   "t": 4.5,
+   "y": 100
+  },
+  "why": "原图是背影（e28）；“推开舱门，海风扑面”换成她推门走出、迎着光笑的正面",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-4LC__W4",
+    "src": "ep2/out/2-4LC__W4.mp4",
+    "t": 5.833,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep2_2-4LC__W4",
+    "src": "ep2/out/2-4LC__W4.mp4",
+    "t": 3.833,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-4LC__W4",
+   "src": "ep2/out/2-4LC__W4.mp4",
+   "t": 2.0,
+   "y": 0,
+   "face_pos": 0.24
+  }
+ },
+ {
+  "pid": "P25",
+  "lines": [
+   35
+  ],
+  "desc": "码头上：卷发男生手搭凉棚笑，金发女孩举手机拍",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Two people wait on the dock. A guy with curly chestnut hair, shading his eyes, grinning. A blonde with a flower behind her ear, phone up, filming your boat.",
+     "s": 242.431,
+     "e": 253.561
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "码头上有两个人在等。一个栗色卷发的男人，手搭凉棚，笑得很开。一个耳后别着花的金发女人，举着手机拍你的船。",
+     "s": 295.711,
+     "e": 310.851
+    }
+   ]
+  },
+  "old": {
+   "id": "e29",
+   "src": "ep2/out/2-5__W4.mp4",
+   "t": 4.3,
+   "y": 100
+  },
+  "why": "原图 Finn 眯眼（e29）；换成同镜头他抬手、咧嘴笑，Sienna 拿着手机拍的一帧（手机小、看不到标志；备选 2 手机背面很大，不推荐）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep2_2-5__W4",
+    "src": "ep2/out/2-5__W4.mp4",
+    "t": 4.5,
+    "y": 0,
+    "face_pos": 0.22
+   },
+   {
+    "clip": "ep2_2-5__W4",
+    "src": "ep2/out/2-5__W4.mp4",
+    "t": 5.5,
+    "y": 0,
+    "face_pos": 0.23
+   }
+  ],
+  "new": {
+   "clip": "ep2_2-5__W4",
+   "src": "ep2/out/2-5__W4.mp4",
+   "t": 5.0,
+   "y": 0,
+   "face_pos": 0.29
+  }
+ },
+ {
+  "pid": "P26",
+  "lines": [
+   36
+  ],
+  "desc": "舷梯放下，他已经伸出一只手扶你下船",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "The gangway drops. He's already there, one hand out to steady you down.",
+     "s": 253.991,
+     "e": 259.751
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "舷梯放下来，他已经站在那儿，伸出一只手扶你下船。",
+     "s": 310.991,
+     "e": 317.111
+    }
+   ]
+  },
+  "old": {
+   "id": "e30",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 3.3,
+   "y": 120
+  },
+  "why": "保留：舷梯边 Finn 伸手扶她，和旁白一致",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 2.833,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P27",
+  "lines": [
+   37
+  ],
+  "desc": "Sienna：我猜猜，最后一件快递？",
+  "cues": {
+   "en": [
+    {
+     "who": "Sienna",
+     "text": "Let me guess. The final delivery?",
+     "s": 260.111,
+     "e": 262.441
+    }
+   ],
+   "zh": [
+    {
+     "who": "Sienna",
+     "text": "我猜猜。最后一件快递？",
+     "s": 317.431,
+     "e": 319.471
+    }
+   ]
+  },
+  "old": {
+   "id": "e31",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 4.4,
+   "y": 60
+  },
+  "why": "原图前景有一只糊掉的手挡着（e31）；换成同镜头 Sienna 挑眉打量、眼睛清楚的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 4.0,
+    "y": 48,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 6.333,
+    "y": 36,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-1LC__W4",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 6.833,
+   "y": 90,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P28",
+  "lines": [
+   38
+  ],
+  "desc": "你说：除非船长只是想把你赶下船",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Unless the captain just wanted you off his boat, you tell her.",
+     "s": 262.851,
+     "e": 267.851
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你说，除非船长只是想把你赶下船。",
+     "s": 319.881,
+     "e": 323.801
+    }
+   ]
+  },
+  "old": {
+   "id": "e32",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 8.5,
+   "y": 60
+  },
+  "why": "原图是艾拉后脑勺（e32）；换成她转头回 Sienna 话的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 7.833,
+    "y": 111,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 13.5,
+    "y": 0,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-1LC__W4",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 9.167,
+   "y": 100,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P29",
+  "lines": [
+   39
+  ],
+  "desc": "Finn：没错，就是这座岛。我叫——",
+  "cues": {
+   "en": [
+    {
+     "who": "Finn",
+     "text": "Nope, right island. And I'm —",
+     "s": 268.311,
+     "e": 271.781
+    }
+   ],
+   "zh": [
+    {
+     "who": "Finn",
+     "text": "没错，就是这座岛。我叫——",
+     "s": 324.171,
+     "e": 327.141
+    }
+   ]
+  },
+  "old": {
+   "id": "e33",
+   "src": "ep3/out/3-9.mp4",
+   "t": 6.5,
+   "y": 60
+  },
+  "why": "原图 Finn 笑得眯成缝（e33），而且是沙滩那场；换成码头这场他笑着开口的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 6.167,
+    "y": 76,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-1LC__W4",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 10.0,
+   "y": 120,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P30",
+  "lines": [
+   40
+  ],
+  "desc": "Sienna：Sienna。",
+  "cues": {
+   "en": [
+    {
+     "who": "Sienna",
+     "text": "Sienna.",
+     "s": 271.921,
+     "e": 272.571
+    }
+   ],
+   "zh": [
+    {
+     "who": "Sienna",
+     "text": "Sienna。",
+     "s": 327.281,
+     "e": 328.551
+    }
+   ]
+  },
+  "old": {
+   "id": "e31",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 4.4,
+   "y": 60
+  },
+  "why": "原来和上一句共用前景挡手的图（e31）；换成 Sienna 报名字时的笑脸",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 4.0,
+    "y": 48,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-1LC__W4",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 12.833,
+   "y": 44,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P31",
+  "lines": [
+   41
+  ],
+  "desc": "他被抢了名字也不介意，跟你握手",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "He's cut off mid-name and doesn't seem to mind at all. He shakes your hand anyway. You give her yours.",
+     "s": 272.931,
+     "e": 280.911
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "他名字说到一半就被抢了，一点也不介意，还是伸手跟你握了握。你也报上了自己的名字。",
+     "s": 328.861,
+     "e": 339.071
+    }
+   ]
+  },
+  "old": {
+   "id": "e34",
+   "src": "ep3/out/3-1LC__W4.mp4",
+   "t": 11.7,
+   "y": 150
+  },
+  "why": "保留：码头三人握手，和旁白一致",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-1LC__W4",
+    "src": "ep3/out/3-1LC__W4.mp4",
+    "t": 11.167,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P32",
+  "lines": [
+   42
+  ],
+  "desc": "Maya：嗨！正常人都从哪儿进去？",
+  "cues": {
+   "en": [
+    {
+     "who": "Maya",
+     "text": "Hi! Quick question — where do people normally walk in?",
+     "s": 281.371,
+     "e": 285.211
+    }
+   ],
+   "zh": [
+    {
+     "who": "Maya",
+     "text": "嗨！问一下——正常人都从哪儿进去？",
+     "s": 339.601,
+     "e": 342.671
+    }
+   ]
+  },
+  "old": {
+   "id": "e35",
+   "src": "ep3/out/3-9.mp4",
+   "t": 1.8,
+   "y": 150
+  },
+  "why": "原图是沙滩远景、人只有指甲盖大（e35）；Maya 开口问路换成她说话的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 8.167,
+    "y": 0,
+    "face_pos": 0.32
+   },
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 10.833,
+    "y": 61,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-9",
+   "src": "ep3/out/3-9.mp4",
+   "t": 10.167,
+   "y": 44,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P33",
+  "lines": [
+   43
+  ],
+  "desc": "深色卷发，牛仔裤湿到膝盖，凉鞋拎在手上",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Curly dark hair, jeans soaked to the knees, sandals dangling from one hand.",
+     "s": 285.531,
+     "e": 291.561
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "一头深色卷发，牛仔裤湿到膝盖，凉鞋拎在手上。",
+     "s": 343.071,
+     "e": 349.421
+    }
+   ]
+  },
+  "old": {
+   "id": "e36",
+   "src": "ep3/out/3-9.mp4",
+   "t": 8.1,
+   "y": 80
+  },
+  "why": "保留：Maya 拎着凉鞋的中景，五官清楚",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-9e",
+    "src": "ep3/out/3-9e.mp4",
+    "t": 2.167,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 20.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P34",
+  "lines": [
+   44
+  ],
+  "desc": "Finn：你怎么湿到膝盖了？",
+  "cues": {
+   "en": [
+    {
+     "who": "Finn",
+     "text": "Uh... why are you wet up to the knees?",
+     "s": 292.011,
+     "e": 294.801
+    }
+   ],
+   "zh": [
+    {
+     "who": "Finn",
+     "text": "呃……你怎么湿到膝盖了？",
+     "s": 349.921,
+     "e": 353.171
+    }
+   ]
+  },
+  "old": {
+   "id": "e37",
+   "src": "ep3/out/3-9.mp4",
+   "t": 6.5,
+   "y": 60
+  },
+  "why": "原图 Finn 笑到闭眼（e37）；换成同镜头眼睛睁开、带笑的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 5.667,
+    "y": 86,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-9",
+   "src": "ep3/out/3-9.mp4",
+   "t": 6.167,
+   "y": 76,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P35",
+  "lines": [
+   45
+  ],
+  "desc": "Maya：沙滩在叫我，我没忍住",
+  "cues": {
+   "en": [
+    {
+     "who": "Maya",
+     "text": "Long story. The sand was calling, and I'm weak.",
+     "s": 295.131,
+     "e": 300.591
+    }
+   ],
+   "zh": [
+    {
+     "who": "Maya",
+     "text": "说来话长。沙滩在叫我，我没忍住。",
+     "s": 353.481,
+     "e": 356.171
+    }
+   ]
+  },
+  "old": {
+   "id": "e38",
+   "src": "ep3/out/3-9.mp4",
+   "t": 20.8,
+   "y": 250
+  },
+  "why": "原图只有沾沙的脚（e38），这句是 Maya 在说话；换成她笑着说“沙滩在叫我”的近景（脚的特写留作备选）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 16.5,
+    "y": 0,
+    "face_pos": 0.3
+   },
+   {
+    "clip": "ep3_3-9",
+    "src": "ep3/out/3-9.mp4",
+    "t": 20.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-9",
+   "src": "ep3/out/3-9.mp4",
+   "t": 11.667,
+   "y": 95,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P36",
+  "lines": [
+   46
+  ],
+  "desc": "你指给她看木槿花边的水管",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "You point her to the hose by the hibiscus. Rinse off before those white rugs meet her.",
+     "s": 301.011,
+     "e": 307.391
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "你指给她看木槿花边上那根水管：趁那些白地毯还没见到她，先冲一下。",
+     "s": 356.601,
+     "e": 365.541
+    }
+   ]
+  },
+  "old": {
+   "id": "e39",
+   "src": "ep3/out/3-9bLC__W4.mp4",
+   "t": 0.9,
+   "y": 80
+  },
+  "why": "原图她低头看花坛（e39）；旁白说她指给 Maya 看水管，换成她用拇指往后一指的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9bLC__W4",
+    "src": "ep3/out/3-9bLC__W4.mp4",
+    "t": 2.167,
+    "y": 0,
+    "face_pos": 0.29
+   },
+   {
+    "clip": "ep3_3-9bLC__W4",
+    "src": "ep3/out/3-9bLC__W4.mp4",
+    "t": 1.333,
+    "y": 0,
+    "face_pos": 0.29
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-9bLC__W4",
+   "src": "ep3/out/3-9bLC__W4.mp4",
+   "t": 3.0,
+   "y": 0,
+   "face_pos": 0.29
+  }
+ },
+ {
+  "pid": "P37",
+  "lines": [
+   47
+  ],
+  "desc": "Maya：地图不要了，我跟你走",
+  "cues": {
+   "en": [
+    {
+     "who": "Maya",
+     "text": "Forget the map. I'm following you.",
+     "s": 307.791,
+     "e": 311.671
+    }
+   ],
+   "zh": [
+    {
+     "who": "Maya",
+     "text": "地图不要了，我跟你走。",
+     "s": 365.971,
+     "e": 367.861
+    }
+   ]
+  },
+  "old": {
+   "id": "e40",
+   "src": "ep3/out/3-9bLC__W4.mp4",
+   "t": 6.8,
+   "y": 60
+  },
+  "why": "原图嘴张得很大、表情夸张（e40）；换成同镜头她乐了、眼睛亮的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-9bLC__W4",
+    "src": "ep3/out/3-9bLC__W4.mp4",
+    "t": 7.667,
+    "y": 91,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep3_3-9bLC__W4",
+    "src": "ep3/out/3-9bLC__W4.mp4",
+    "t": 7.0,
+    "y": 25,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-9bLC__W4",
+   "src": "ep3/out/3-9bLC__W4.mp4",
+   "t": 6.5,
+   "y": 43,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P38",
+  "lines": [
+   48
+  ],
+  "desc": "水上飞机落下，藏青细条纹衬衫的男人走下来",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Then a low hum rolls over the water. A seaplane touches down past the dock, and a man steps off: navy pinstripe shirt, sleeves rolled, a watch catching the sun.",
+     "s": 312.181,
+     "e": 325.011
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "这时，一阵低沉的嗡鸣从海面上压过来。一架水上飞机落在码头外，走下来一个男人：藏青细条纹衬衫，袖子挽着，腕表在太阳下一闪。",
+     "s": 368.241,
+     "e": 386.171
+    }
+   ]
+  },
+  "old": {
+   "id": "e41",
+   "src": "ep3/out/3-10.mp4",
+   "t": 4.7,
+   "y": 120
+  },
+  "why": "原图和后面两张（Ben、Damian）几乎是同一帧，连着三张不动；这句开头是“低沉的嗡鸣、水上飞机落在码头外”，换成 Sienna 和 Maya 看着水上飞机落水的镜头，后两句再出 Ben 和 Damian。想先看到人可选备选 1（他正挽袖子、腕表清楚）",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 5.333,
+    "y": 0,
+    "face_pos": 0.25
+   },
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 4.333,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-10",
+   "src": "ep3/out/3-10.mp4",
+   "t": 3.0,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P39",
+  "lines": [
+   49
+  ],
+  "desc": "Ben：先生，要不要我让他们——",
+  "cues": {
+   "en": [
+    {
+     "who": "Ben",
+     "text": "Sir, should I have them —",
+     "s": 325.581,
+     "e": 327.441
+    }
+   ],
+   "zh": [
+    {
+     "who": "Ben",
+     "text": "先生，要不要我让他们——",
+     "s": 386.781,
+     "e": 388.791
+    }
+   ]
+  },
+  "old": {
+   "id": "e42",
+   "src": "ep3/out/3-10.mp4",
+   "t": 5.5,
+   "y": 120
+  },
+  "why": "保留：Ben 拿着平板在 Damian 身后，看得清；原片里没有 Ben 的近景",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 5.0,
+    "y": 150,
+    "face_pos": null
+   },
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 4.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ]
+ },
+ {
+  "pid": "P40",
+  "lines": [
+   50
+  ],
+  "desc": "Damian：先放着，Ben",
+  "cues": {
+   "en": [
+    {
+     "who": "Damian",
+     "text": "Leave it, Ben.",
+     "s": 327.581,
+     "e": 328.731
+    }
+   ],
+   "zh": [
+    {
+     "who": "Damian",
+     "text": "先放着，Ben。",
+     "s": 388.931,
+     "e": 390.051
+    }
+   ]
+  },
+  "old": {
+   "id": "e43",
+   "src": "ep3/out/3-10.mp4",
+   "t": 6.5,
+   "y": 60
+  },
+  "why": "保留：Damian 挽着袖子、腕表在光里，五官清楚；备选 2 是正脸但已经是傍晚别墅那场，场景对不上",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 6.333,
+    "y": 0,
+    "face_pos": 0.22
+   },
+   {
+    "clip": "ep4_4-1__W4",
+    "src": "ep4/out/4-1__W4.mp4",
+    "t": 10.0,
+    "y": 0,
+    "face_pos": 0.27
+   }
+  ]
+ },
+ {
+  "pid": "P41",
+  "lines": [
+   51
+  ],
+  "desc": "后面还跟着一个，抱吉他琴盒的",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "Behind them comes another one. Messy light-brown hair, hugging a guitar case like a life vest.",
+     "s": 329.041,
+     "e": 336.441
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "后面还跟着一个，浅棕色头发有点乱，抱着一只吉他琴盒，抱得跟救生衣似的。",
+     "s": 390.561,
+     "e": 400.611
+    }
+   ]
+  },
+  "old": {
+   "id": "e44",
+   "src": "ep4/out/4-1__W4.mp4",
+   "t": 1.2,
+   "y": 100
+  },
+  "why": "原图 Elliot 正在转身、动作糊（e44）；换成同镜头他抱着琴盒、脸清楚的一帧",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep4_4-1__W4",
+    "src": "ep4/out/4-1__W4.mp4",
+    "t": 1.667,
+    "y": 0,
+    "face_pos": 0.3
+   },
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 5.667,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep4_4-1__W4",
+   "src": "ep4/out/4-1__W4.mp4",
+   "t": 2.0,
+   "y": 0,
+   "face_pos": 0.28
+  }
+ },
+ {
+  "pid": "P42",
+  "lines": [
+   52,
+   53
+  ],
+  "desc": "Sienna：他带了员工 / Maya：我带了沙子",
+  "cues": {
+   "en": [
+    {
+     "who": "Sienna",
+     "text": "He brought staff. To a dating show.",
+     "s": 336.801,
+     "e": 340.121
+    },
+    {
+     "who": "Maya",
+     "text": "I brought sand.",
+     "s": 340.471,
+     "e": 342.271
+    }
+   ],
+   "zh": [
+    {
+     "who": "Sienna",
+     "text": "他带了员工。来参加恋爱节目。",
+     "s": 401.011,
+     "e": 405.601
+    },
+    {
+     "who": "Maya",
+     "text": "我带了沙子。",
+     "s": 406.041,
+     "e": 407.871
+    }
+   ]
+  },
+  "old": {
+   "id": "e45",
+   "src": "ep3/out/3-9e.mp4",
+   "t": 1.3,
+   "y": 150
+  },
+  "why": "原图是泳池远景（e45），Sienna 和 Maya 都很小；换成两人同框看着飞机来人、Sienna 正吐槽的近景",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_3-10",
+    "src": "ep3/out/3-10.mp4",
+    "t": 9.333,
+    "y": 146,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep3_3-9e",
+    "src": "ep3/out/3-9e.mp4",
+    "t": 13.0,
+    "y": 51,
+    "face_pos": 0.33
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-10",
+   "src": "ep3/out/3-10.mp4",
+   "t": 7.667,
+   "y": 141,
+   "face_pos": 0.33
+  }
+ },
+ {
+  "pid": "P43a",
+  "lines": [
+   54
+  ],
+  "desc": "两个人沿石板路走上来，Maya 撞撞你的肩",
+  "cues": {
+   "en": [
+    {
+     "who": "NARR",
+     "text": "The two of them start up the stone path toward you. Maya bumps your shoulder and waits.",
+     "s": 342.671,
+     "e": 349.531
+    }
+   ],
+   "zh": [
+    {
+     "who": "NARR",
+     "text": "两个人沿着石板路朝你们走上来。Maya 用肩膀撞了撞你，等你开口。",
+     "s": 408.171,
+     "e": 416.901
+    }
+   ]
+  },
+  "old": {
+   "id": "e46",
+   "src": "ep3/out/3-10eg.mp4",
+   "t": 4.1,
+   "y": 60
+  },
+  "why": "原图是 Maya 近景（e46）；“两个人沿石板路走上来”换成两人沿石板路走上来的俯拍",
+  "keep": false,
+  "alts": [
+   {
+    "clip": "ep3_idle_3-10",
+    "src": "ep3/idle/3-10.mp4",
+    "t": 4.833,
+    "y": 150,
+    "face_pos": null
+   }
+  ],
+  "new": {
+   "clip": "ep3_3-10",
+   "src": "ep3/out/3-10.mp4",
+   "t": 11.5,
+   "y": 150,
+   "face_pos": null
+  }
+ },
+ {
+  "pid": "P43b",
+  "lines": [
+   55
+  ],
+  "desc": "Maya：快说，自带飞机的图什么？还是抱吉他的？",
+  "cues": {
+   "en": [
+    {
+     "who": "Maya",
+     "text": "Okay, verdict. What's Mr. Private Plane doing on a dating show? Or are we talking about Guitar Guy and his life vest?",
+     "s": 350.061,
+     "e": 358.031
+    }
+   ],
+   "zh": [
+    {
+     "who": "Maya",
+     "text": "快说，自带飞机的来恋爱节目图什么？还是先说说那个把吉他当救生衣抱的？",
+     "s": 417.411,
+     "e": 425.091
+    }
+   ]
+  },
+  "old": {
+   "id": "e46",
+   "src": "ep3/out/3-10eg.mp4",
+   "t": 4.1,
+   "y": 60
+  },
+  "why": "保留：Maya 冲你咧嘴笑、等你开口（e46）",
+  "keep": true,
+  "alts": [
+   {
+    "clip": "ep3_3-10e",
+    "src": "ep3/out/3-10e.mp4",
+    "t": 3.667,
+    "y": 299,
+    "face_pos": 0.33
+   },
+   {
+    "clip": "ep3_3-10eg",
+    "src": "ep3/out/3-10eg.mp4",
+    "t": 6.0,
+    "y": 300,
+    "face_pos": 0.54
+   }
+  ]
+ }
+]
