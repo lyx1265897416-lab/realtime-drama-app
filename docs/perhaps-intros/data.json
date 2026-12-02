@@ -416,42 +416,42 @@
   ],
   "caps": [
    {
-    "s": 9.06,
-    "e": 10.85,
+    "s": 5.92,
+    "e": 7.73,
     "who": "JULIAN",
     "en": "You've taken the stairs for six weeks.",
     "zh": "你已经走了六个星期的楼梯了。"
    },
    {
-    "s": 18.3,
-    "e": 20.43,
+    "s": 14.64,
+    "e": 17.0,
     "who": "JULIAN",
     "en": "Don't bother. I had security lock it.",
     "zh": "别推了。我让保安锁的。"
    },
    {
-    "s": 20.43,
-    "e": 21.29,
+    "s": 17.0,
+    "e": 17.95,
     "who": "ME",
     "en": "You did what?",
     "zh": "你干了什么？"
    },
    {
-    "s": 26.5,
-    "e": 29.91,
+    "s": 21.5,
+    "e": 24.51,
     "who": "JULIAN",
     "en": "Ten minutes. Head of strategy, or clear out your desk.",
     "zh": "十分钟。当战略总监，或者收拾桌子走人。"
    },
    {
-    "s": 33.95,
-    "e": 35.99,
+    "s": 27.58,
+    "e": 29.49,
     "who": "JULIAN",
     "en": "I'd rather you hate me from the office next door.",
     "zh": "我宁可你在隔壁办公室恨我。"
    }
   ],
-  "cost": 689,
+  "cost": 298,
   "poster": true
  }
 ]
