@@ -457,8 +457,8 @@
  {
   "id": "f-hostile-takeover-sunset",
   "title": {
-   "en": "Hostile Takeover · Sunset-style cut",
-   "zh": "恶意收购 · 对比版（日落岛写法）"
+   "en": "Hostile Takeover · Sunset-style cut v2",
+   "zh": "恶意收购 · 对比版 v2（日落岛写法）"
   },
   "hook": {
    "en": "You've taken the stairs for six weeks to avoid the CEO who bought your company. Today he's waiting on the stairs.",
@@ -486,42 +486,42 @@
   ],
   "caps": [
    {
-    "s": 6.0,
-    "e": 8.15,
+    "s": 5.82,
+    "e": 7.85,
     "who": "JULIAN",
     "en": "You've taken the stairs for six weeks.",
     "zh": "你已经走了六个星期的楼梯了。"
    },
    {
-    "s": 14.25,
-    "e": 16.7,
+    "s": 13.17,
+    "e": 15.74,
     "who": "JULIAN",
     "en": "Don't bother. I had security lock it.",
     "zh": "别推了。我让保安锁的。"
    },
    {
-    "s": 16.7,
-    "e": 17.61,
+    "s": 15.74,
+    "e": 16.6,
     "who": "ME",
     "en": "You did what?",
     "zh": "你干了什么？"
    },
    {
-    "s": 18.2,
-    "e": 21.77,
+    "s": 17.19,
+    "e": 20.95,
     "who": "JULIAN",
     "en": "Ten minutes. Head of strategy, or clear out your desk.",
     "zh": "十分钟。当战略总监，或者收拾桌子走人。"
    },
    {
-    "s": 23.89,
-    "e": 26.37,
+    "s": 24.03,
+    "e": 26.45,
     "who": "JULIAN",
     "en": "I'd rather you hate me from the office next door.",
     "zh": "我宁可你在隔壁办公室恨我。"
    }
   ],
-  "cost": 160.0,
+  "cost": 383.0,
   "poster": true
  }
 ]
