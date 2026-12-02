@@ -391,8 +391,8 @@
    "zh": "恶意收购"
   },
   "hook": {
-   "en": "You ran from the CEO who bought your company - straight into the elevator he controls.",
-   "zh": "你躲开那个收购了你公司的 CEO，一头钻进了他掌控的电梯。"
+   "en": "You've taken the stairs for six weeks to avoid the CEO who bought your company. Today he's waiting on the stairs.",
+   "zh": "为了躲开收购你公司的 CEO，你走了六个星期的楼梯。今天，他就在楼梯上等你。"
   },
   "tags": [
    "rivals / office romance",
@@ -410,48 +410,48 @@
     "zh": "拔开笔帽：“行。你会后悔雇了我。”"
    },
    {
-    "en": "Press the folder to his chest: \"Restart the elevator, Julian.\"",
-    "zh": "把文件夹按回他胸口：“让电梯动起来，Julian。”"
+    "en": "Press the folder to his chest: \"Unlock the door, Julian.\"",
+    "zh": "把文件夹按回他胸口：“把门打开，Julian。”"
    }
   ],
   "caps": [
    {
-    "s": 12.16,
-    "e": 14.47,
+    "s": 5.05,
+    "e": 6.73,
     "who": "JULIAN",
     "en": "You've taken the stairs for six weeks.",
     "zh": "你已经走了六个星期的楼梯了。"
    },
    {
-    "s": 17.46,
-    "e": 19.6,
+    "s": 10.95,
+    "e": 13.12,
     "who": "JULIAN",
-    "en": "Don't bother. I had maintenance stop it.",
-    "zh": "别按了。是我让维修停的。"
+    "en": "Don't bother. I had security lock it.",
+    "zh": "别推了。我让保安锁的。"
    },
    {
-    "s": 19.62,
-    "e": 20.63,
+    "s": 13.12,
+    "e": 14.03,
     "who": "ME",
     "en": "You did what?",
     "zh": "你干了什么？"
    },
    {
-    "s": 22.58,
-    "e": 26.39,
+    "s": 19.15,
+    "e": 22.61,
     "who": "JULIAN",
     "en": "Ten minutes. Head of strategy, or clear out your desk.",
     "zh": "十分钟。当战略总监，或者收拾桌子走人。"
    },
    {
-    "s": 27.16,
-    "e": 29.6,
+    "s": 26.8,
+    "e": 28.99,
     "who": "JULIAN",
     "en": "I'd rather you hate me from the office next door.",
     "zh": "我宁可你在隔壁办公室恨我。"
    }
   ],
-  "cost": 255.0,
+  "cost": 276.0,
   "poster": true
  }
 ]
