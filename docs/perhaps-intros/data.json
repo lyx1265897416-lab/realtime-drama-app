@@ -437,21 +437,21 @@
     "zh": "你干了什么？"
    },
    {
-    "s": 21.5,
-    "e": 24.51,
+    "s": 20.6,
+    "e": 23.5,
     "who": "JULIAN",
     "en": "Ten minutes. Head of strategy, or clear out your desk.",
     "zh": "十分钟。当战略总监，或者收拾桌子走人。"
    },
    {
-    "s": 27.58,
-    "e": 29.49,
+    "s": 26.21,
+    "e": 28.25,
     "who": "JULIAN",
     "en": "I'd rather you hate me from the office next door.",
     "zh": "我宁可你在隔壁办公室恨我。"
    }
   ],
-  "cost": 298,
+  "cost": 482,
   "poster": true
  }
 ]
