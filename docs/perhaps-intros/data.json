@@ -31,56 +31,56 @@
   ],
   "caps": [
    {
-    "s": 1.94,
-    "e": 3.49,
+    "s": 1.28,
+    "e": 2.83,
     "who": "ELIAS",
     "en": "Archive closes at ten.",
     "zh": "档案室十点就关了。"
    },
    {
-    "s": 8.82,
-    "e": 10.74,
+    "s": 11.08,
+    "e": 13.21,
     "who": "ELIAS",
     "en": "You're on my camera at twelve-fifty.",
     "zh": "十二点五十，你出现在我的监控里。"
    },
    {
-    "s": 10.74,
-    "e": 12.71,
+    "s": 13.88,
+    "e": 15.63,
     "who": "ME",
     "en": "I was just returning a book.",
     "zh": "我只是来还一本书。"
    },
    {
-    "s": 17.56,
-    "e": 19.27,
+    "s": 18.98,
+    "e": 20.75,
     "who": "ELIAS",
     "en": "You were returning my file.",
     "zh": "你是来还我的档案。"
    },
    {
-    "s": 19.96,
-    "e": 23.1,
+    "s": 20.84,
+    "e": 23.7,
     "who": "ELIAS",
     "en": "I could report you. Or you tell me who sent you.",
     "zh": "我可以举报你。或者，你告诉我是谁派你来的。"
    },
    {
-    "s": 23.1,
-    "e": 24.59,
+    "s": 23.7,
+    "e": 24.89,
     "who": "ME",
     "en": "You wouldn't believe me.",
     "zh": "说了你也不会信。"
    },
    {
-    "s": 25.66,
-    "e": 27.47,
+    "s": 25.7,
+    "e": 27.43,
     "who": "ELIAS",
     "en": "You have until I put this back.",
     "zh": "在我把它放回去之前，你想清楚。"
    }
   ],
-  "cost": "385",
+  "cost": "275",
   "poster": true
  },
  {
