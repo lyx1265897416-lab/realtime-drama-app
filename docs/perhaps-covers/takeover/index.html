@@ -3,14 +3,18 @@
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.c{background:#18181d;border-radius:12px;overflow:hidden}
 .card{aspect-ratio:3/4;background-size:cover;background-position:center 22%;position:relative}.card b{position:absolute;left:8px;top:8px;background:#c9a86a;color:#111;font-size:12px;padding:2px 6px;border-radius:4px}
 .card i{position:absolute;right:8px;top:8px;background:#e8e2d6;color:#111;font-size:12px;font-style:normal;padding:2px 6px;border-radius:4px}
-.t{padding:8px 10px}.t div{font-weight:600}.t small{color:#999}a{color:#9cf}</style></head><body>
-<h1>Perhaps · 恶意收购 Hostile Takeover · 封面候选</h1><p>按首页卡片比例（3:4，上部 22% 对齐）预览；点图看完整竖版原图。这部是新世界卡，线上还没有封面。c 是确认版开场原画截帧，g 是按定装图和楼梯间场景生成的海报静帧（同一定装：炭灰三件套、黑衬衫开领、无领带、无表、左耳两个小银圈、薄深色皮质文件夹）。</p>
+.t{padding:8px 10px}.t div{font-weight:600}.t small{color:#999}a{color:#9cf}
+details{margin-top:28px;border-top:1px solid #2a2a30;padding-top:6px}summary{cursor:pointer;color:#c9a86a;font-size:15px;padding:8px 0}</style></head><body>
+<h1>Perhaps · 恶意收购 Hostile Takeover · 封面候选</h1><p>按首页卡片比例（3:4，上部 22% 对齐）预览；点图看完整竖版原图。这部是新世界卡，线上还没有封面。定装和场景全部一致：炭灰三件套、黑衬衫开领、无领带、无表、左耳两个小银圈、薄深色皮质文件夹，楼梯间。</p>
+<h2>第二轮 · 中景 / 近景（12-02）</h2><div class="g" id="gh"></div>
+<details><summary>第一轮（6 张开场截帧 + 3 张海报静帧）</summary>
 <h2>开场截帧</h2><div class="g" id="gc"></div>
-<h2>海报静帧（生成）</h2><div class="g" id="gg"></div>
+<h2>海报静帧（生成）</h2><div class="g" id="gg"></div></details>
 <script>
+const H=[['h1','近景 · 从上往下隔着虚化的扶手看他，他停在下两级抬眼笑，侧窗光'],['h2','近景 · 下楼时回头，越过左肩看你，半张脸在窗光里，背景虚化'],['h3','中景 · 靠着楼梯门扣袖扣，低头抬眼，前景门框虚化'],['h4','近景 · 他逼近，一手撑在你身侧的墙上，微仰看他'],['h5','中景 · 文件夹递到你面前，你的右手从画边伸进来接'],['h6','中景偏全 · 扶手和台阶斜线引向他，手臂搭栏杆回头看上来，窗光在墙上打出光斑'],['h7','近景 · 后脑靠着灰门，低头只抬眼，侧光半张脸，前景门边虚化'],['h8','近景 · 窗边侧脸，左耳银圈，眼尾斜看过来，窗光打在侧脸']];
 const C=[['c1','4.9 秒 · 俯视楼梯，他靠在下层门上抬眼笑（全身，空间最大）'],['c2','16.8 秒 · 俯视他走上来，身后高窗，抬眼看你'],['c3','17.6 秒 · 他上到半段，窗在身后，文件夹在手边'],['c4','19.5 秒 · 走近一步，半边嘴角在笑（膝上）'],['c5','21.3 秒 · 竖着递出文件夹（前景文件夹虚）'],['c6','28.8 秒 · 停在下方几级，手插兜等你回答']];
-const G=[['g1','俯视整段楼梯，他靠门交叉脚踝、抬眼看上来（全身，留白大）'],['g2','俯视，他停在下方几级、一手扶栏一手拿文件夹，身后高窗（全身，有纵深）'],['g3','他背靠灰色楼梯门、手插兜，压低头抬眼坏笑（七分身，最像海报）']];
-const R='g2';
-const card=([f,d])=>`<a class="c" href="${f}.jpg?v=1" target="_blank" style="text-decoration:none;color:inherit"><div class="card" style="background-image:url(${f}.jpg?v=1)"><b>${f}</b>${f===R?'<i>推荐</i>':''}</div><div class="t"><div>候选 ${f}</div><small>${d}</small></div></a>`;
-gc.innerHTML=C.map(card).join('');gg.innerHTML=G.map(card).join('');
+const G=[['g1','俯视整段楼梯，他靠门交叉脚踝、抬眼看上来（全身，留白大）'],['g2','俯视，他停在下方几级、一手扶栏一手拿文件夹，身后高窗（全身，有纵深）'],['g3','他背靠灰色楼梯门、手插兜，压低头抬眼坏笑（七分身）']];
+const R='h7';
+const card=([f,d])=>`<a class="c" href="${f}.jpg?v=2" target="_blank" style="text-decoration:none;color:inherit"><div class="card" style="background-image:url(${f}.jpg?v=2)"><b>${f}</b>${f===R?'<i>推荐</i>':''}</div><div class="t"><div>候选 ${f}</div><small>${d}</small></div></a>`;
+gh.innerHTML=H.map(card).join('');gc.innerHTML=C.map(card).join('');gg.innerHTML=G.map(card).join('');
 </script></body></html>
