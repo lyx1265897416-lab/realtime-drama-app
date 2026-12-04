@@ -32,7 +32,7 @@
   "caps": [
    {
     "s": 1.22,
-    "e": 2.58,
+    "e": 2.56,
     "who": "ELIAS",
     "en": "Archive closes at ten.",
     "zh": "档案室十点就关了。"
@@ -52,35 +52,35 @@
     "zh": "我只是来还一本书。"
    },
    {
-    "s": 17.72,
-    "e": 19.22,
+    "s": 19.44,
+    "e": 21.02,
     "who": "ELIAS",
     "en": "You were returning my file.",
     "zh": "你是来还我的档案。"
    },
    {
-    "s": 19.7,
-    "e": 22.38,
+    "s": 22.0,
+    "e": 25.08,
     "who": "ELIAS",
     "en": "I could report you. Or you tell me who sent you.",
     "zh": "我可以举报你。或者，你告诉我是谁派你来的。"
    },
    {
-    "s": 22.56,
-    "e": 23.6,
+    "s": 25.3,
+    "e": 26.42,
     "who": "ME",
     "en": "You wouldn't believe me.",
     "zh": "说了你也不会信。"
    },
    {
-    "s": 25.94,
-    "e": 27.76,
+    "s": 29.04,
+    "e": 30.62,
     "who": "ELIAS",
     "en": "You have until I put this back.",
     "zh": "在我把它放回去之前，你想清楚。"
    }
   ],
-  "cost": "372",
+  "cost": "201",
   "poster": true
  },
  {
