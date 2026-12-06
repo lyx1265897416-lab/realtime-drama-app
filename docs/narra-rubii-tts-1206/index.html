@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Narra 中英配音盲听 · 逼近 Rubii</title>
+<style>
+:root{
+  --bg:#f6f4f0;--card:#ffffff;--ink:#1d1b19;--mute:#6b655e;--line:#e4dfd7;
+  --acc:#7a4b2a;--acc-ink:#ffffff;--ref:#f3ede4;--refb:#d9c7ae;
+  --good:#2f7a4a;--goodbg:#e6f3ea;--bad:#a8432f;--badbg:#fbe9e4;--chip:#efebe5;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141210;--card:#1d1a17;--ink:#eee8e0;--mute:#a59d93;--line:#332e29;
+    --acc:#e0a571;--acc-ink:#1d1a17;--ref:#2a231c;--refb:#5a4630;
+    --good:#7cc596;--goodbg:#1b2a20;--bad:#ef9a85;--badbg:#2f1c17;--chip:#29241f;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141210;--card:#1d1a17;--ink:#eee8e0;--mute:#a59d93;--line:#332e29;
+  --acc:#e0a571;--acc-ink:#1d1a17;--ref:#2a231c;--refb:#5a4630;
+  --good:#7cc596;--goodbg:#1b2a20;--bad:#ef9a85;--badbg:#2f1c17;--chip:#29241f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 96px}
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1040px;margin:0 auto;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar .prog{flex:1;min-width:120px;font-size:13px;color:var(--mute)}
+.bar .prog b{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn:focus-visible,.pick:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1{font-size:24px;line-height:1.35;margin:8px 0 6px}
+.sub{color:var(--mute);margin:0 0 14px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:14px}
+.how ol{margin:4px 0 0;padding-left:20px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 18px}
+.rh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.rid{font-weight:700;color:var(--acc)}
+.scene{font-weight:600;font-size:17px}
+.note{color:var(--mute);font-size:13px}
+.lines{margin:8px 0 12px;padding:10px 12px;background:var(--bg);border-radius:10px}
+.lines p{margin:2px 0}
+.lines .who{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.ref{background:var(--ref);border:1px solid var(--refb);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.ref .t{font-size:13px;font-weight:600;margin-bottom:6px}
+.ref .t span{font-weight:400;color:var(--mute)}
+audio{width:100%;height:36px;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.cand{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);transition:border-color .15s}
+.cand.best{border-color:var(--good);box-shadow:0 0 0 1px var(--good) inset}
+.cand.no{border-color:var(--bad)}
+.ch{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.lab{font-weight:800;font-size:18px;width:28px;height:28px;border-radius:8px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.ch .d{font-size:12px;color:var(--mute);flex:1}
+.picks{display:flex;gap:6px;margin-top:8px}
+.pick{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:3px 12px;font-size:13px}
+.pick.on.b{background:var(--goodbg);border-color:var(--good);color:var(--good)}
+.pick.on.n{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.rev{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px}
+body.revealed .rev{display:block}
+.rev .m{font-weight:700}
+.rev .v{color:var(--mute)}
+.ok{color:var(--good)}.warn{color:var(--bad)}
+.sum{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 18px}
+body.revealed .sum{display:block}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px}
+td.n{text-align:center;font-variant-numeric:tabular-nums}
+.foot{color:var(--mute);font-size:12px;margin-top:24px}
+.sec{font-size:19px;margin:28px 0 10px}
+details.r1{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:28px 0 18px}
+details.r1>summary{cursor:pointer;font-weight:700;font-size:17px}
+details.r1 .row{border:0;padding:12px 0;border-top:1px solid var(--line);border-radius:0;margin:0}
+.verdict{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;margin-left:6px}
+.verdict.best{background:var(--goodbg);color:var(--good)}.verdict.no{background:var(--badbg);color:var(--bad)}
+.noref{color:var(--mute);font-size:13px;margin:0 0 12px}
+.r1sum{font-size:14px;margin:10px 0 4px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:520px){.grid{grid-template-columns:1fr}h1{font-size:21px}}
+.concl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 18px;font-size:14.5px}
+.concl h2{font-size:17px;margin:0 0 6px}.concl ul{margin:4px 0 8px;padding-left:20px}.concl li{margin:3px 0}
+.concl table{margin:8px 0 4px}.ask{background:var(--ref);border:1px solid var(--refb);border-radius:12px;padding:10px 14px;margin-top:10px}
+.rev .x{color:var(--mute);font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bar-in">
+  <div class="prog">已选 <b id="np">0</b> / <span id="nt">6</span> 行</div>
+  <button class="btn" id="copy" type="button">复制我的选择</button>
+  <button class="btn pri" id="reveal" type="button">揭晓模型</button>
+</div></div>
+<main>
+  <h1>Narra 中英配音盲听 · 逼近 Rubii</h1>
+  <p class="sub">同 3 句中文、3 句英文（Rubii 官方音色「Mature Man」「CEO」念的作参照）。能复刻的模型都用同一段 Rubii 参考音复刻，比的是模型本身；不能复刻的用最接近的现成音色。参考音只用于内部测试，不进产品。</p>
+  <div class="concl">
+    <h2>结论</h2>
+    <ul>
+      <li><b>Rubii 的底层</b>：大概率是自己部署的开源大模型 TTS 再微调（约 65%，没有直接证据）。它团队 2024 年在 Hugging Face 上自己部署过 GPT-SoVITS；音色混合像在音色向量上插值；每分钟成本只有自部署压得住。嫌疑最大的是 <b>Fish Drama 3 / S2 一族</b>和 VoxCPM2。</li>
+      <li><b>排除</b>：它的声音在 12–14kHz 还有能量，原生采样率至少 32k；Seed TTS、OmniVoice、Qwen3-TTS、Gemini 都是 24k，不是它的底层。台词里的标签在送进模型前会被清洗，任何写法都不会被念出来。</li>
+      <li><b>Rubii 的速度</b>（实测试听接口）：首包 <b>0.45–0.8 秒</b>，之后边生成边推，生成速度约为播放速度的 2–3 倍；服务器在美国圣何塞的自有节点。</li>
+      <li><b>这页的速度不代表上线速度</b>：WaveSpeed 上所有模型都是整句合成完才返回（5–35 秒）。要做到 Rubii 那样，必须走厂商的原生流式接口或自己部署。各家能不能流式，揭晓后每条下面都写了。</li>
+      <li><b>音色像不像</b>（说话人识别模型算的，1 = 同一个人）：同一 Rubii 参考音复刻的 Drama 3、Zonos2、OmniVoice 在 0.66–0.74；Rubii 自己同一音色的两句之间是 0.55–0.57。所以音色已经能复刻得很像，差别主要在表演和听感，要靠耳朵判断。</li>
+    </ul>
+    <div class="ask"><b>要你决定的</b>：最值得测、但这页还测不全的三家都要各自的 key，我不能替你注册：
+      <ol style="margin:4px 0 0;padding-left:20px">
+        <li><b>Fish Audio</b>（S3 Pro 12 月 2 日发布，12 月 31 日前免费；Drama 3 也在这里）：路线最像 Rubii，原生流式首包约 0.1 秒，每分钟约 $0.011–0.013。这页 Drama 3 只出了中 1、中 2 两句，因为免费演示站的额度用完了。</li>
+        <li><b>阿里 DashScope 国际站</b>：Qwen-Audio-3.1-TTS（第三方盲听榜第 1，中文是主场），流式约 0.3 秒。</li>
+        <li><b>或者</b>批准在 GCP 开一台 GPU 自部署 Drama 3（H200 约 $5/小时，测完就关），实测真实首包和并发。</li>
+      </ol></div>
+  </div>
+  <div class="how">
+    <b>怎么听</b>
+    <ol>
+      <li>每行先听「Rubii 参照」，再听 A–L。每行顺序都打乱了，同一个字母在不同行不是同一个模型。音频响度已统一。</li>
+      <li>每行点一条「最好」；明显不行的点「不行」，可以多选。</li>
+      <li>都选完点右上「揭晓模型」，看每条的模型、音色、和 Rubii 的音色相似度、速度、能不能流式；最后点「复制我的选择」发给我。</li>
+    </ol>
+  </div>
+  <div class="sum" id="sum"></div>
+  <div id="rows"></div>
+  <p class="foot">候选都经 WaveSpeed 调用，Drama 3 走 Fish 官方的 Hugging Face 演示站。念错核对用本地 faster-whisper，识别本身也会出错（比如把「系」听成「寄」、识别出繁体字），这类不算念错。音色相似度只能说明像不像同一个人，不代表好不好听。</p>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = {"r2": [{"id": "中1", "scene": "温柔低音 · 宠溺带委屈", "note": "中文 · 成熟温柔男声", "segs": [{"who": "角色", "text": "乖一点，到我身边来。今天的事，我不怪你……可你下次再一个人跑出去，我真的会生气。"}], "ref": "audio/zh1_rubii.m4a", "ref_dur": 8.67, "cands": [{"label": "A", "file": "audio/zh1_46be3427.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 8.69, "sim": 0.228, "sr": 24000, "speed": "这次 WaveSpeed 整句 8.11 秒（推理 2.3 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "B", "file": "audio/zh1_6ac516ac.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 7.15, "sim": 0.813, "sr": 24000, "speed": "这次 WaveSpeed 整句 9.5 秒（推理 5.1 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "C", "file": "audio/zh1_a9c1bae3.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 13.54, "sim": -0.019, "sr": 44100, "speed": "这次 WaveSpeed 整句 29.8 秒（推理 24.1 秒）", "stream": "不流式，整句约 29 秒", "issues": []}, {"label": "D", "file": "audio/zh1_5f004ad4.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 8.28, "sim": 0.107, "sr": 44100, "speed": "这次 WaveSpeed 整句 9.52 秒（推理 4.4 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": ["识别和原文差 6%"]}, {"label": "E", "file": "audio/zh1_06a98bad.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 8.23, "sim": 0.846, "sr": 24000, "speed": "这次 WaveSpeed 整句 25.56 秒（推理 20.1 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "F", "file": "audio/zh1_12c85acb.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 7.46, "sim": 0.27, "sr": 48000, "speed": "这次 WaveSpeed 整句 7.64 秒（推理 3.2 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": []}, {"label": "G", "file": "audio/zh1_071f95e3.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 8.36, "sim": 0.17, "sr": 44100, "speed": "这次 WaveSpeed 整句 7.73 秒（推理 3.2 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": []}, {"label": "H", "file": "audio/zh1_94280f48.m4a", "key": "drama3", "family": "Fish Drama 3（开源权重，44.1k）", "voice": "同一 Rubii 参考音复刻", "dur": 8.7, "sim": 0.755, "sr": 44100, "speed": "这次整句 17.98 秒", "stream": "能流式：官方 H200 单路首包 0.09 秒（这次走 HF 免费演示站，排队分 GPU 用了 16 秒，不代表真实速度）", "issues": []}, {"label": "I", "file": "audio/zh1_7a0b55d6.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 13.21, "sim": 0.012, "sr": 44100, "speed": "这次 WaveSpeed 整句 24.11 秒（推理 17.2 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "J", "file": "audio/zh1_4debc7d7.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.89, "sim": 0.194, "sr": 44100, "speed": "这次 WaveSpeed 整句 14.37 秒（推理 2.8 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": []}, {"label": "K", "file": "audio/zh1_1515871d.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 8.46, "sim": 0.72, "sr": 24000, "speed": "这次 WaveSpeed 整句 31.02 秒（推理 24.3 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}]}, {"id": "中2", "scene": "耳语 + 叹气", "note": "中文 · 前半句耳语、中间叹气", "segs": [{"who": "角色", "text": "[whispers] 别动……就这样靠着我待一会儿，好不好？[sighs] 我好久没这么安心过了。"}], "ref": "audio/zh2_rubii.m4a", "ref_dur": 7.84, "cands": [{"label": "A", "file": "audio/zh2_caa2070f.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 6.84, "sim": 0.328, "sr": 44100, "speed": "这次 WaveSpeed 整句 8.1 秒（推理 3.0 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": []}, {"label": "B", "file": "audio/zh2_45b822fe.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 8.28, "sim": 0.503, "sr": 24000, "speed": "这次 WaveSpeed 整句 5.28 秒（推理 2.0 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "C", "file": "audio/zh2_4e0e88db.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 5.83, "sim": 0.568, "sr": 24000, "speed": "这次 WaveSpeed 整句 29.47 秒（推理 25.3 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "D", "file": "audio/zh2_a4deda30.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 6.61, "sim": 0.374, "sr": 44100, "speed": "这次 WaveSpeed 整句 13.63 秒（推理 2.8 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": []}, {"label": "E", "file": "audio/zh2_9e71946e.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 9.63, "sim": 0.082, "sr": 44100, "speed": "这次 WaveSpeed 整句 20.24 秒（推理 14.8 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "F", "file": "audio/zh2_a6c667ca.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 5.18, "sim": 0.643, "sr": 24000, "speed": "这次 WaveSpeed 整句 34.56 秒（推理 29.6 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "G", "file": "audio/zh2_c3487637.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 5.79, "sim": 0.521, "sr": 24000, "speed": "这次 WaveSpeed 整句 9.38 秒（推理 4.9 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "H", "file": "audio/zh2_4513afae.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 10.9, "sim": 0.584, "sr": 48000, "speed": "这次 WaveSpeed 整句 6.61 秒（推理 3.8 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": []}, {"label": "I", "file": "audio/zh2_5b3ee9ca.m4a", "key": "drama3", "family": "Fish Drama 3（开源权重，44.1k）", "voice": "同一 Rubii 参考音复刻", "dur": 7.25, "sim": 0.693, "sr": 44100, "speed": "这次整句 18.96 秒", "stream": "能流式：官方 H200 单路首包 0.09 秒（这次走 HF 免费演示站，排队分 GPU 用了 16 秒，不代表真实速度）", "issues": []}, {"label": "J", "file": "audio/zh2_a788fe4b.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 9.8, "sim": 0.21, "sr": 44100, "speed": "这次 WaveSpeed 整句 8.5 秒（推理 4.1 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": []}, {"label": "K", "file": "audio/zh2_1e202388.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 18.42, "sim": 0.077, "sr": 44100, "speed": "这次 WaveSpeed 整句 26.66 秒（推理 23.8 秒）", "stream": "不流式，整句约 29 秒", "issues": []}]}, {"id": "中3", "scene": "慵懒傲慢 · 啧 + 叹气", "note": "中文 · 不耐烦到软下来", "segs": [{"who": "角色", "text": "啧，怎么还没准备好？[sighs] 真是浪费我的时间……算了，过来，我帮你系。"}], "ref": "audio/zh3_rubii.m4a", "ref_dur": 6.92, "cands": [{"label": "A", "file": "audio/zh3_1c820259.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 5.25, "sim": 0.644, "sr": 24000, "speed": "这次 WaveSpeed 整句 8.19 秒（推理 4.7 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "B", "file": "audio/zh3_739ac8eb.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 6.79, "sim": 0.139, "sr": 48000, "speed": "这次 WaveSpeed 整句 7.06 秒（推理 2.7 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": []}, {"label": "C", "file": "audio/zh3_d0ea3799.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 12.35, "sim": 0.057, "sr": 44100, "speed": "这次 WaveSpeed 整句 32.37 秒（推理 28.8 秒）", "stream": "不流式，整句约 29 秒", "issues": []}, {"label": "D", "file": "audio/zh3_4cc790b4.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 7.46, "sim": 0.392, "sr": 24000, "speed": "这次 WaveSpeed 整句 6.08 秒（推理 2.2 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "E", "file": "audio/zh3_cc75072c.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 6.84, "sim": 0.256, "sr": 44100, "speed": "这次 WaveSpeed 整句 6.52 秒（推理 2.9 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": []}, {"label": "F", "file": "audio/zh3_3db958d3.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.08, "sim": 0.046, "sr": 44100, "speed": "这次 WaveSpeed 整句 13.66 秒（推理 3.0 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": []}, {"label": "G", "file": "audio/zh3_1d01b182.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 5.89, "sim": 0.266, "sr": 24000, "speed": "这次 WaveSpeed 整句 10.69 秒（推理 7.3 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "H", "file": "audio/zh3_8189059b.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 9.48, "sim": 0.314, "sr": 44100, "speed": "这次 WaveSpeed 整句 9.8 秒（推理 4.6 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": []}, {"label": "I", "file": "audio/zh3_3e1b2876.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 10.42, "sim": 0.051, "sr": 44100, "speed": "这次 WaveSpeed 整句 18.99 秒（推理 14.7 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "J", "file": "audio/zh3_cce5c5e1.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.46, "sim": 0.751, "sr": 24000, "speed": "这次 WaveSpeed 整句 19.48 秒（推理 14.5 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}]}, {"id": "英1", "scene": "温柔低音 · 宠溺带委屈", "note": "英文 · 成熟温柔男声", "segs": [{"who": "角色", "text": "Be good and come here. I'm not mad about today... but if you ever run off on your own again, I really will be angry."}], "ref": "audio/en1_rubii.m4a", "ref_dur": 7.84, "cands": [{"label": "A", "file": "audio/en1_d239c6db.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 6.92, "sim": 0.858, "sr": 24000, "speed": "这次 WaveSpeed 整句 6.26 秒（推理 3.1 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "B", "file": "audio/en1_24912640.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 16.91, "sim": 0.074, "sr": 44100, "speed": "这次 WaveSpeed 整句 28.39 秒（推理 24.3 秒）", "stream": "不流式，整句约 29 秒", "issues": []}, {"label": "C", "file": "audio/en1_2b67fb0f.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 7.01, "sim": 0.231, "sr": 48000, "speed": "这次 WaveSpeed 整句 6.81 秒（推理 3.5 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": []}, {"label": "D", "file": "audio/en1_e682d3b5.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 12.53, "sim": 0.057, "sr": 44100, "speed": "这次 WaveSpeed 整句 21.26 秒（推理 17.4 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "E", "file": "audio/en1_3d6d1b05.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.89, "sim": 0.162, "sr": 44100, "speed": "这次 WaveSpeed 整句 13.39 秒（推理 2.4 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": []}, {"label": "F", "file": "audio/en1_3d1c8327.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 8.26, "sim": 0.173, "sr": 24000, "speed": "这次 WaveSpeed 整句 4.72 秒（推理 2.0 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "G", "file": "audio/en1_2471655c.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.89, "sim": 0.365, "sr": 44100, "speed": "这次 WaveSpeed 整句 8.58 秒（推理 4.1 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": []}, {"label": "H", "file": "audio/en1_e109b56b.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 8.12, "sim": 0.189, "sr": 44100, "speed": "这次 WaveSpeed 整句 6.23 秒（推理 3.7 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": []}, {"label": "I", "file": "audio/en1_59fd2e4e.m4a", "key": "chatter", "family": "Chatterbox（开源，只会英文）", "voice": "同一 Rubii 参考音复刻", "dur": 7.12, "sim": 0.835, "sr": 24000, "speed": "这次 WaveSpeed 整句 18.77 秒（推理 14.6 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "J", "file": "audio/en1_ce015bba.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.87, "sim": 0.874, "sr": 24000, "speed": "这次 WaveSpeed 整句 16.33 秒（推理 13.2 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "K", "file": "audio/en1_07ab6a2a.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 7.5, "sim": 0.799, "sr": 24000, "speed": "这次 WaveSpeed 整句 17.52 秒（推理 10.5 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}]}, {"id": "英2", "scene": "耳语 + 叹气", "note": "英文 · 前半句耳语、中间叹气", "segs": [{"who": "角色", "text": "[whispers] Don't move... just lean on me for a little while, okay? [sighs] I haven't felt this safe in a long time."}], "ref": "audio/en2_rubii.m4a", "ref_dur": 7.78, "cands": [{"label": "A", "file": "audio/en2_dfd74bc2.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 9.09, "sim": 0.449, "sr": 44100, "speed": "这次 WaveSpeed 整句 6.58 秒（推理 3.6 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": []}, {"label": "B", "file": "audio/en2_0ff7f94d.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.47, "sim": 0.345, "sr": 44100, "speed": "这次 WaveSpeed 整句 13.47 秒（推理 3.1 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": []}, {"label": "C", "file": "audio/en2_bc75e672.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.55, "sim": 0.526, "sr": 24000, "speed": "这次 WaveSpeed 整句 8.24 秒（推理 5.8 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "D", "file": "audio/en2_31d96b42.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 6.04, "sim": 0.593, "sr": 24000, "speed": "这次 WaveSpeed 整句 9.0 秒（推理 4.9 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "E", "file": "audio/en2_3c550997.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.63, "sim": 0.405, "sr": 44100, "speed": "这次 WaveSpeed 整句 6.4 秒（推理 3.6 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": []}, {"label": "F", "file": "audio/en2_d6f91146.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 9.29, "sim": 0.438, "sr": 48000, "speed": "这次 WaveSpeed 整句 8.52 秒（推理 4.4 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": []}, {"label": "G", "file": "audio/en2_31e90747.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 7.85, "sim": 0.295, "sr": 24000, "speed": "这次 WaveSpeed 整句 4.48 秒（推理 1.8 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "H", "file": "audio/en2_247a3afa.m4a", "key": "chatter", "family": "Chatterbox（开源，只会英文）", "voice": "同一 Rubii 参考音复刻", "dur": 6.12, "sim": 0.546, "sr": 24000, "speed": "这次 WaveSpeed 整句 24.73 秒（推理 21.4 秒）", "stream": "WaveSpeed 不流式", "issues": []}, {"label": "I", "file": "audio/en2_9178e0d5.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.14, "sim": 0.637, "sr": 24000, "speed": "这次 WaveSpeed 整句 12.76 秒（推理 9.2 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": []}, {"label": "J", "file": "audio/en2_ff9e4e71.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 16.87, "sim": 0.056, "sr": 44100, "speed": "这次 WaveSpeed 整句 34.47 秒（推理 30.7 秒）", "stream": "不流式，整句约 29 秒", "issues": []}, {"label": "K", "file": "audio/en2_8cc343f0.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 11.77, "sim": 0.114, "sr": 44100, "speed": "这次 WaveSpeed 整句 19.52 秒（推理 14.9 秒）", "stream": "WaveSpeed 不流式", "issues": []}]}, {"id": "英3", "scene": "慵懒傲慢 · 啧 + 叹气", "note": "英文 · 不耐烦到软下来", "segs": [{"who": "角色", "text": "Tch. You're still not ready? [sighs] What a waste of my time... Fine. Come here, I'll tie it for you."}], "ref": "audio/en3_rubii.m4a", "ref_dur": 8.86, "cands": [{"label": "A", "file": "audio/en3_1e568706.m4a", "key": "inw", "family": "Inworld TTS-2（48k）", "voice": "现成音色 Yichen / Dennis / Blake", "dur": 7.7, "sim": 0.352, "sr": 48000, "speed": "这次 WaveSpeed 整句 6.61 秒（推理 2.8 秒）", "stream": "Inworld 直连可流式，官方服务端首包 P90 0.1 秒（要 Inworld key）", "issues": ["识别和原文差 5%"]}, {"label": "B", "file": "audio/en3_3aadbd12.m4a", "key": "zonos", "family": "Zonos2（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.7, "sim": 0.788, "sr": 24000, "speed": "这次 WaveSpeed 整句 18.69 秒（推理 12.4 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": ["识别和原文差 5%"]}, {"label": "C", "file": "audio/en3_36a18135.m4a", "key": "v4t", "family": "ElevenLabs v4 Turbo", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.39, "sim": 0.111, "sr": 44100, "speed": "这次 WaveSpeed 整句 13.3 秒（推理 2.4 秒）", "stream": "ElevenLabs 直连可流式，首包约 0.2 秒（要 key）", "issues": ["识别和原文差 5%"]}, {"label": "D", "file": "audio/en3_97e049c2.m4a", "key": "heygen", "family": "HeyGen Voice", "voice": "同一 Rubii 参考音复刻", "dur": 11.6, "sim": 0.216, "sr": 44100, "speed": "这次 WaveSpeed 整句 22.84 秒（推理 18.6 秒）", "stream": "WaveSpeed 不流式", "issues": ["识别和原文差 5%"]}, {"label": "E", "file": "audio/en3_095cc36d.m4a", "key": "qwen", "family": "Qwen3-TTS 复刻（开源）", "voice": "同一 Rubii 参考音复刻", "dur": 6.07, "sim": 0.138, "sr": 24000, "speed": "这次 WaveSpeed 整句 8.12 秒（推理 4.9 秒）", "stream": "WaveSpeed 不流式；自部署可流式", "issues": ["识别和原文差 5%"]}, {"label": "F", "file": "audio/en3_4d3bcc86.m4a", "key": "sa15", "family": "Seed Audio 1.5 复刻", "voice": "同一 Rubii 参考音复刻，语气写在提示里", "dur": 18.14, "sim": 0.162, "sr": 44100, "speed": "这次 WaveSpeed 整句 37.83 秒（推理 32.3 秒）", "stream": "不流式，整句约 29 秒", "issues": ["识别和原文差 5%"]}, {"label": "G", "file": "audio/en3_0d096cb0.m4a", "key": "omni", "family": "OmniVoice 复刻（Narra 现用）", "voice": "同一 Rubii 参考音复刻", "dur": 5.76, "sim": 0.721, "sr": 24000, "speed": "这次 WaveSpeed 整句 8.83 秒（推理 4.2 秒）", "stream": "WaveSpeed 不流式", "issues": ["识别和原文差 5%"]}, {"label": "H", "file": "audio/en3_ebc8c512.m4a", "key": "seed", "family": "Seed TTS 3.0（豆包语音合成 3.0）", "voice": "现成音色「低语温柔男 / 高冷沉稳」", "dur": 8.66, "sim": 0.112, "sr": 24000, "speed": "这次 WaveSpeed 整句 4.8 秒（推理 1.9 秒）", "stream": "火山原生双向流式（要火山 key，首包没实测）", "issues": []}, {"label": "I", "file": "audio/en3_8f2328af.m4a", "key": "chatter", "family": "Chatterbox（开源，只会英文）", "voice": "同一 Rubii 参考音复刻", "dur": 5.0, "sim": 0.759, "sr": 24000, "speed": "这次 WaveSpeed 整句 13.78 秒（推理 9.0 秒）", "stream": "WaveSpeed 不流式", "issues": ["识别和原文差 5%"]}, {"label": "J", "file": "audio/en3_79bb2c4d.m4a", "key": "v4", "family": "ElevenLabs v4（Narra 现用英文）", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 7.24, "sim": 0.114, "sr": 44100, "speed": "这次 WaveSpeed 整句 6.37 秒（推理 3.0 秒）", "stream": "ElevenLabs 直连可流式，第三方测首包约 0.2 秒（要 key）", "issues": ["识别和原文差 5%"]}, {"label": "K", "file": "audio/en3_0aa21a04.m4a", "key": "v3", "family": "ElevenLabs v3", "voice": "Narra 线上 Dorian / Ray 的声音", "dur": 8.99, "sim": 0.138, "sr": 44100, "speed": "这次 WaveSpeed 整句 8.46 秒（推理 4.1 秒）", "stream": "ElevenLabs 直连可流式（要 ElevenLabs key）", "issues": ["识别和原文差 21%"]}]}]};
+const KEY = 'narra-rubii-tts-1206';
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function issueHtml(c) {
+  if (!c.issues || !c.issues.length) return '<span class="ok">识别核对：和原文一致</span>';
+  return `<span class="warn">识别核对：${esc(c.issues.join('；'))}</span>`;
+}
+const linesHtml = r => `<div class="lines">${r.segs.map(s => `<p>${r.segs.length > 1 ? `<span class="who">${s.who}</span>` : ''}${esc(s.text)}</p>`).join('')}</div>`;
+function render() {
+  $('#nt').textContent = DATA.r2.length;
+  $('#rows').innerHTML = DATA.r2.map(r => `
+  <section class="row" id="${r.id}">
+    <div class="rh"><span class="rid">${r.id}</span><span class="scene">${esc(r.scene)}</span><span class="note">${esc(r.note)}</span></div>
+    ${linesHtml(r)}
+    ${r.ref ? `<div class="ref"><div class="t">Rubii 参照 <span>· ${r.ref_dur} 秒</span></div><audio controls preload="none" src="${r.ref}"></audio></div>` : '<p class="noref">这一行没有 Rubii 参照。</p>'}
+    <div class="grid">${r.cands.map(c => `
+      <div class="cand" data-row="${r.id}" data-k="${c.label}">
+        <div class="ch"><span class="lab">${c.label}</span><span class="d">${c.dur} 秒</span></div>
+        <audio controls preload="none" src="${c.file}"></audio>
+        <div class="picks"><button type="button" class="pick b" data-act="best">最好</button><button type="button" class="pick n" data-act="no">不行</button></div>
+        <div class="rev"><div class="m">${esc(c.family)}</div><div class="v">${esc(c.voice)}</div><div>${issueHtml(c)}</div><div class="x">音色像 Rubii：${c.sim.toFixed(2)} · ${c.sr/1000}k 采样</div><div class="x">${esc(c.speed)}</div><div class="x">${esc(c.stream)}</div></div>
+      </div>`).join('')}
+    </div>
+  </section>`).join('');
+  paint();
+}
+function paint() {
+  let n = 0;
+  DATA.r2.forEach(r => {
+    const st = S[r.id] || {};
+    if (st.best) n++;
+    r.cands.forEach(c => {
+      const el = document.querySelector(`#rows .cand[data-row="${r.id}"][data-k="${c.label}"]`);
+      const isB = st.best === c.label, isN = (st.no || []).includes(c.label);
+      el.classList.toggle('best', isB); el.classList.toggle('no', isN);
+      $('.pick.b', el).classList.toggle('on', isB); $('.pick.n', el).classList.toggle('on', isN);
+      $('.pick.b', el).setAttribute('aria-pressed', isB); $('.pick.n', el).setAttribute('aria-pressed', isN);
+    });
+  });
+  $('#np').textContent = n;
+  if (document.body.classList.contains('revealed')) summary();
+}
+function summary() {
+  const fam = {};
+  DATA.r2.forEach(r => r.cands.forEach(c => {
+    const m = fam[c.family] || (fam[c.family] = {best: [], no: [], n: 0, err: 0});
+    const st = S[r.id] || {}; m.n++;
+    if (st.best === c.label) m.best.push(r.id);
+    if ((st.no || []).includes(c.label)) m.no.push(r.id);
+    if (c.issues && c.issues.length) m.err++;
+  }));
+  const rows = Object.entries(fam).sort((a, b) => b[1].best.length - a[1].best.length || a[1].no.length - b[1].no.length);
+  $('#sum').innerHTML = `<b>我的选择汇总（按模型）</b>
+  <table><thead><tr><th>模型</th><th>参与条数</th><th>选为最好</th><th>标为不行</th><th>识别有出入</th></tr></thead><tbody>
+  ${rows.map(([k, m]) => `<tr><td>${esc(k)}</td><td class="n">${m.n}</td><td class="n">${m.best.length}${m.best.length ? ' · ' + m.best.join(' ') : ''}</td><td class="n">${m.no.length}${m.no.length ? ' · ' + m.no.join(' ') : ''}</td><td class="n">${m.err}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.pick'); if (!b) return;
+  const el = b.closest('.cand'), id = el.dataset.row, k = el.dataset.k;
+  const st = S[id] || (S[id] = {best: null, no: []}); st.no = st.no || [];
+  if (b.dataset.act === 'best') { st.best = st.best === k ? null : k; st.no = st.no.filter(x => x !== k); }
+  else { st.no = st.no.includes(k) ? st.no.filter(x => x !== k) : st.no.concat(k); if (st.best === k) st.best = null; }
+  save(); paint();
+});
+document.addEventListener('play', e => { document.querySelectorAll('audio').forEach(a => { if (a !== e.target) a.pause(); }); }, true);
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); }
+$('#reveal').addEventListener('click', () => {
+  const on = !document.body.classList.contains('revealed');
+  document.body.classList.toggle('revealed', on);
+  $('#reveal').textContent = on ? '回到盲听' : '揭晓模型';
+  if (on) { summary(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+});
+$('#copy').addEventListener('click', async () => {
+  const lines = DATA.r2.map(r => {
+    const st = S[r.id] || {}, name = k => { const c = r.cands.find(x => x.label === k); return c ? `${k}（${c.family}｜${c.voice}）` : k; };
+    return `${r.id} ${r.scene}：最好 ${st.best ? name(st.best) : '未选'}；不行 ${(st.no || []).length ? st.no.map(name).join('、') : '无'}`;
+  });
+  const t = 'Narra 中英配音盲听（逼近 Rubii）\n' + lines.join('\n');
+  try { await navigator.clipboard.writeText(t); toast('已复制'); } catch (e) { prompt('复制下面的文字', t); }
+});
+render();
+</script>
+</body>
+</html>
