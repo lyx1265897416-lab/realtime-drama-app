@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Narra 中文配音盲听</title>
+<style>
+:root{
+  --bg:#f6f4f0;--card:#ffffff;--ink:#1d1b19;--mute:#6b655e;--line:#e4dfd7;
+  --acc:#7a4b2a;--acc-ink:#ffffff;--ref:#f3ede4;--refb:#d9c7ae;
+  --good:#2f7a4a;--goodbg:#e6f3ea;--bad:#a8432f;--badbg:#fbe9e4;--chip:#efebe5;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141210;--card:#1d1a17;--ink:#eee8e0;--mute:#a59d93;--line:#332e29;
+    --acc:#e0a571;--acc-ink:#1d1a17;--ref:#2a231c;--refb:#5a4630;
+    --good:#7cc596;--goodbg:#1b2a20;--bad:#ef9a85;--badbg:#2f1c17;--chip:#29241f;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141210;--card:#1d1a17;--ink:#eee8e0;--mute:#a59d93;--line:#332e29;
+  --acc:#e0a571;--acc-ink:#1d1a17;--ref:#2a231c;--refb:#5a4630;
+  --good:#7cc596;--goodbg:#1b2a20;--bad:#ef9a85;--badbg:#2f1c17;--chip:#29241f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 96px}
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1040px;margin:0 auto;padding:10px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar .prog{flex:1;min-width:120px;font-size:13px;color:var(--mute)}
+.bar .prog b{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn:focus-visible,.pick:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1{font-size:24px;line-height:1.35;margin:8px 0 6px}
+.sub{color:var(--mute);margin:0 0 14px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 22px;font-size:14px}
+.how ol{margin:4px 0 0;padding-left:20px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 18px}
+.rh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.rid{font-weight:700;color:var(--acc)}
+.scene{font-weight:600;font-size:17px}
+.note{color:var(--mute);font-size:13px}
+.lines{margin:8px 0 12px;padding:10px 12px;background:var(--bg);border-radius:10px}
+.lines p{margin:2px 0}
+.lines .who{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.ref{background:var(--ref);border:1px solid var(--refb);border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.ref .t{font-size:13px;font-weight:600;margin-bottom:6px}
+.ref .t span{font-weight:400;color:var(--mute)}
+audio{width:100%;height:36px;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.cand{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card);transition:border-color .15s}
+.cand.best{border-color:var(--good);box-shadow:0 0 0 1px var(--good) inset}
+.cand.no{border-color:var(--bad)}
+.ch{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.lab{font-weight:800;font-size:18px;width:28px;height:28px;border-radius:8px;background:var(--chip);display:flex;align-items:center;justify-content:center}
+.ch .d{font-size:12px;color:var(--mute);flex:1}
+.picks{display:flex;gap:6px;margin-top:8px}
+.pick{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:3px 12px;font-size:13px}
+.pick.on.b{background:var(--goodbg);border-color:var(--good);color:var(--good)}
+.pick.on.n{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.rev{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px}
+body.revealed .rev{display:block}
+.rev .m{font-weight:700}
+.rev .v{color:var(--mute)}
+.ok{color:var(--good)}.warn{color:var(--bad)}
+.sum{display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 18px}
+body.revealed .sum{display:block}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px}
+td.n{text-align:center;font-variant-numeric:tabular-nums}
+.foot{color:var(--mute);font-size:12px;margin-top:24px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:520px){.grid{grid-template-columns:1fr}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="bar-in">
+  <div class="prog">已选 <b id="np">0</b> / <span id="nt">6</span> 行</div>
+  <button class="btn" id="copy" type="button">复制我的选择</button>
+  <button class="btn pri" id="reveal" type="button">揭晓模型</button>
+</div></div>
+<main>
+  <h1>Narra 中文配音盲听 · 12-06</h1>
+  <p class="sub">以 Rubii 的中文配音为参照，6 段台词 × 6 个候选模型。先盲听选，再揭晓。</p>
+  <div class="how">
+    <b>怎么听</b>
+    <ol>
+      <li>每行先听上面的「Rubii 参照」。这是 Rubii App 里真实的中文配音（R2–R6 从手机录屏切出，有一点底噪）。所有音频都统一了响度。</li>
+      <li>再听 A–F 六条。A–F 每行顺序都打乱了，同一个字母在不同行不是同一个模型。</li>
+      <li>每行点一条「最好」；明显不行的点「不行」，可以多选。</li>
+      <li>6 行都选完，点右上「揭晓模型」，会显示每条是哪个模型、什么音色，以及本地语音识别查出来的念错和漏字。最后可以点「复制我的选择」发给我。</li>
+    </ol>
+  </div>
+  <div class="sum" id="sum"></div>
+  <div id="rows"></div>
+  <p class="foot">候选：Narra 现用的 OmniVoice 复刻、Qwen3-TTS 复刻、ElevenLabs v4、Seed TTS 3.0（两个音色）、MiniMax Speech 2.8 HD，全部经 WaveSpeed 调用。Narra 三列（OmniVoice / Qwen3 / v4）用的是 Narra 线上同一个角色的参考音频和声音；Seed、MiniMax 用各自的系统音色，按角色类型挑选。念错核对用本地 faster-whisper，识别本身也会出错，同音字仅供参考。</p>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = {"rows": [{"id": "R1", "scene": "男主 · 低沉近讲", "note": "贴着耳朵说，温柔里带压迫感", "segs": [{"who": "角色", "text": "乖一点，到我身边来。今天的事，我不怪你……可你下次再一个人跑出去，我真的会生气。"}], "ref": "audio/R1_ref.mp3", "ref_dur": 9.9, "cands": [{"label": "A", "file": "audio/R1_0147b968.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「高冷沉稳」，带英文情绪标签 + 中文语气说明", "dur": 8.9, "asr": "乖一点,到我身边来。今天的事我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}, {"label": "B", "file": "audio/R1_3895bd9e.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 角色 Dorian，用线上同一条参考音频复刻", "dur": 10.1, "asr": "乖一点,到我身边来,今天的事我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}, {"label": "C", "file": "audio/R1_47e34f70.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 角色 Dorian，用同一条参考音频复刻", "dur": 8.0, "asr": "乖一点到我身边来,今天的事我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}, {"label": "D", "file": "audio/R1_31e2e1ac.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「绅士」，用 emotion 参数 + 语气词", "dur": 8.0, "asr": "乖一点,到我身边来。今天的事,我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}, {"label": "E", "file": "audio/R1_23788ff3.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「低语温柔男」，带英文情绪标签 + 中文语气说明", "dur": 10.9, "asr": "乖一点,到我身边来,今天的事我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}, {"label": "F", "file": "audio/R1_b506e802.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 角色 Dorian，线上同一个 ElevenLabs 声音", "dur": 8.0, "asr": "乖一点,到我身边来,今天的事我不怪你,可你下次再一个人跑出去,我真的会生气。", "issues": []}]}, {"id": "R2", "scene": "男主 · 痞笑调情", "note": "带笑、尾音上挑", "segs": [{"who": "角色", "text": "又在偷看我？想看就光明正大地看嘛。"}], "ref": "audio/R2_ref.mp3", "ref_dur": 4.3, "cands": [{"label": "A", "file": "audio/R2_c8ec86f2.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 角色 Rafael，线上同一个 ElevenLabs 声音", "dur": 4.8, "asr": "又在偷看我?想看就光明正大的看嘛。", "issues": []}, {"label": "B", "file": "audio/R2_15718c0a.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「不羁青年」，用 emotion 参数 + 语气词", "dur": 4.6, "asr": "又在偷看我,想看就光明正大的看嘛。", "issues": []}, {"label": "C", "file": "audio/R2_70498cac.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「少年自信」，带英文情绪标签 + 中文语气说明", "dur": 4.3, "asr": "又在偷看我,想看就光明正大的看嘛。", "issues": []}, {"label": "D", "file": "audio/R2_c523e38b.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 角色 Rafael，用同一条参考音频复刻", "dur": 3.6, "asr": "又在偷看我,想看就光明正大地看嘛。", "issues": []}, {"label": "E", "file": "audio/R2_a6315048.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 角色 Rafael，用线上同一条参考音频复刻", "dur": 3.9, "asr": "又在偷看我,想看就光明正大地看嘛。", "issues": []}, {"label": "F", "file": "audio/R2_26ae0806.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「高冷沉稳」，带英文情绪标签 + 中文语气说明", "dur": 4.9, "asr": "又在偷看我,哼,想看就光明正大的看嘛。", "issues": []}]}, {"id": "R3", "scene": "男主 · 撒娇委屈", "note": "软、黏，带点鼻音和委屈", "segs": [{"who": "角色", "text": "你都一整天没理我了……抱一下嘛，就一下。"}], "ref": "audio/R3_ref.mp3", "ref_dur": 5.3, "cands": [{"label": "A", "file": "audio/R3_41294a48.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「邻家男孩」，带英文情绪标签 + 中文语气说明", "dur": 3.5, "asr": "你都一整天没理我了,抱一下嘛,就一下。", "issues": []}, {"label": "B", "file": "audio/R3_e3d7eff7.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 角色 Rowan，线上同一个 ElevenLabs 声音", "dur": 5.6, "asr": "你都一整天没理我了。抱一下嘛,就一下。", "issues": []}, {"label": "C", "file": "audio/R3_44c98e16.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「高冷沉稳」，带英文情绪标签 + 中文语气说明", "dur": 5.1, "asr": "你都一整天没理我了,抱一下嘛,就一下。", "issues": []}, {"label": "D", "file": "audio/R3_744dfbf3.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「温柔少年」，用 emotion 参数 + 语气词", "dur": 5.3, "asr": "你都一整天没理我了,抱一下嘛,就一下。", "issues": []}, {"label": "E", "file": "audio/R3_d27f9fa9.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 角色 Rowan，用同一条参考音频复刻", "dur": 2.7, "asr": "你都一整天没理我了,抱一下嘛,就一下。", "issues": []}, {"label": "F", "file": "audio/R3_dc80e4e7.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 角色 Rowan，用线上同一条参考音频复刻", "dur": 5.3, "asr": "你都一整天没理我了。抱一下嘛,就一下。", "issues": []}]}, {"id": "R4", "scene": "怒斥 + 旁白穿插", "note": "女长老压着火质问，中间一句旁白", "segs": [{"who": "角色", "text": "连个人都看不住，竟然能让人跑了！"}, {"who": "旁白", "text": "玄威的声音不高，却字字带着压不住的火气。"}, {"who": "角色", "text": "灵虚，这就是你教出来的好弟子！"}], "ref": "audio/R4_ref.mp3", "ref_dur": 9.2, "cands": [{"label": "A", "file": "audio/R4_15a7cab9.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「成熟女性」，旁白句用「知性女声」，用 emotion 参数 + 语气词", "dur": 13.8, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵虚,这就是你交出来的好弟子。", "issues": []}, {"label": "B", "file": "audio/R4_0c555551.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 角色 Celine（旁白句用 Narra 旁白），用同一条参考音频复刻", "dur": 11.0, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵虚,这就是你交出来的好弟子。", "issues": []}, {"label": "C", "file": "audio/R4_61b0003d.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 角色 Celine（旁白句用 Narra 旁白），线上同一个 ElevenLabs 声音", "dur": 12.0, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵胥,这就是你交出来的好弟子。", "issues": []}, {"label": "D", "file": "audio/R4_1c9f88e3.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「高冷御姐，旁白句用 新闻解说女」，带英文情绪标签 + 中文语气说明", "dur": 12.0, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵虚,这就是你教出来的好弟子。", "issues": []}, {"label": "E", "file": "audio/R4_673eac4c.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 角色 Celine（旁白句用 Narra 旁白），用线上同一条参考音频复刻", "dur": 12.4, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵虚,这就是你交出来的好弟子。", "issues": []}, {"label": "F", "file": "audio/R4_2269ea24.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「武则天，旁白句用 温柔知识解说女」，带英文情绪标签 + 中文语气说明", "dur": 13.7, "asr": "连个人都看不住,竟然能让人跑了。玄威的声音不高,却字字带着压不住的火气。灵虚,这就是你交出来的好弟子。", "issues": []}]}, {"id": "R5", "scene": "反派 · 冷笑低语", "note": "温润伪君子，压低声音、慢、带讥讽的笑意（Rubii 这里是低沉男声）", "segs": [{"who": "角色", "text": "我不过是说了些大家都想听的话，做了些大家觉得对的事……怎么到了你嘴里，就成了如此不堪的词汇。"}], "ref": "audio/R5_ref.mp3", "ref_dur": 6.7, "cands": [{"label": "A", "file": "audio/R5_221f6e90.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 角色 Victor，用线上同一条参考音频复刻", "dur": 9.6, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事。怎么到了你嘴里,就成了如此不堪的词汇。", "issues": []}, {"label": "B", "file": "audio/R5_f5bf5a7b.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 角色 Victor，线上同一个 ElevenLabs 声音", "dur": 9.2, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事,怎么到了你嘴里就成了如此不堪的词汇。", "issues": []}, {"label": "C", "file": "audio/R5_a0c3b5fd.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 角色 Victor，用同一条参考音频复刻", "dur": 8.8, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事,怎么到了你嘴里,就成了如此不堪的词汇。", "issues": []}, {"label": "D", "file": "audio/R5_ef414ed1.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「multi_male_ruyayichen_v3_uranus_bigtts」，带英文情绪标签 + 中文语气说明", "dur": 10.3, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事。怎么到了你嘴里,就成了如此不堪的词汇。", "issues": []}, {"label": "E", "file": "audio/R5_da2eedc5.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「高冷沉稳」，带英文情绪标签 + 中文语气说明", "dur": 8.9, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事,怎么到了你嘴里就成了如此不堪的词汇?", "issues": []}, {"label": "F", "file": "audio/R5_3421f696.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「Elegant_Man」，用 emotion 参数 + 语气词", "dur": 9.0, "asr": "我不过是说了些大家都想听的话,做了些大家觉得对的事,怎么到了你嘴里就成了如此不堪的词汇。", "issues": []}]}, {"id": "R6", "scene": "旁白叙述", "note": "小说旁白，画面感、节奏", "segs": [{"who": "旁白", "text": "玄威端坐于主位，剑眉紧蹙，指节扣在扶手上，发出沉闷的声响，一声接一声，像在敲谁的脑壳。"}], "ref": "audio/R6_ref.mp3", "ref_dur": 8.2, "cands": [{"label": "A", "file": "audio/R6_e64b8218.mp3", "col": "omni", "model": "OmniVoice 复刻（Narra 现用）", "voice": "Narra 旁白，用线上同一条参考音频复刻", "dur": 11.3, "asr": "玄威端坐于主位,见眉紧簇,指节扣在扶手上,发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": []}, {"label": "B", "file": "audio/R6_58d943bb.mp3", "col": "seedA", "model": "Seed TTS 3.0 · 音色 A", "voice": "系统音色「温柔知识解说女」，带英文情绪标签 + 中文语气说明", "dur": 9.7, "asr": "玄威端坐于主位,见眉紧簇,指节扣在扶手上发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": []}, {"label": "C", "file": "audio/R6_efe562f2.mp3", "col": "seedB", "model": "Seed TTS 3.0 · 音色 B", "voice": "系统音色「新闻解说女」，带英文情绪标签 + 中文语气说明", "dur": 10.5, "asr": "玄威端坐于主位,见眉紧簇,指节扣在扶手上发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": []}, {"label": "D", "file": "audio/R6_dab5307c.mp3", "col": "qwen", "model": "Qwen3-TTS 复刻", "voice": "Narra 旁白，用同一条参考音频复刻", "dur": 10.3, "asr": "玄威端坐于主位,见眉紧簇,指节扣在扶手上,发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": []}, {"label": "E", "file": "audio/R6_e0b9efde.mp3", "col": "v4", "model": "ElevenLabs v4", "voice": "Narra 旁白，线上同一个 ElevenLabs 声音", "dur": 10.8, "asr": "玄威端坐于主位,见眉景簇,指节扣在扶手上发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": [{"op": "读成", "want": "紧蹙", "got": "景簇"}]}, {"label": "F", "file": "audio/R6_5df2fc8f.mp3", "col": "mm", "model": "MiniMax Speech 2.8 HD", "voice": "系统音色「知性女声」，用 emotion 参数 + 语气词", "dur": 11.4, "asr": "玄威端坐于主位,见眉紧簇,指节扣在扶手上,发出沉闷的声响,一声接一声,像在敲谁的脑壳。", "issues": []}]}], "notes": {}};
+const KEY = 'narra-zh-tts-1206';
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function issueHtml(c) {
+  if (!c.issues || !c.issues.length) return '<span class="ok">识别核对：和原文一致</span>';
+  const t = c.issues.map(i => i.op === '漏' ? `漏「${esc(i.want)}」` : i.op === '多' ? `多「${esc(i.got)}」` : `「${esc(i.want)}」听成「${esc(i.got)}」`).join('；');
+  return `<span class="warn">识别核对：${t}</span>`;
+}
+
+function render() {
+  $('#nt').textContent = DATA.rows.length;
+  $('#rows').innerHTML = DATA.rows.map(r => `
+  <section class="row" id="${r.id}">
+    <div class="rh"><span class="rid">${r.id}</span><span class="scene">${esc(r.scene)}</span><span class="note">${esc(r.note)}</span></div>
+    <div class="lines">${r.segs.map(s => `<p>${r.segs.length > 1 ? `<span class="who">${s.who}</span>` : ''}${esc(s.text)}</p>`).join('')}</div>
+    <div class="ref"><div class="t">Rubii 参照 <span>· ${r.ref_dur} 秒</span></div><audio controls preload="none" src="${r.ref}"></audio></div>
+    <div class="grid">${r.cands.map(c => `
+      <div class="cand" data-row="${r.id}" data-k="${c.label}">
+        <div class="ch"><span class="lab">${c.label}</span><span class="d">${c.dur} 秒</span></div>
+        <audio controls preload="none" src="${c.file}"></audio>
+        <div class="picks">
+          <button type="button" class="pick b" data-act="best">最好</button>
+          <button type="button" class="pick n" data-act="no">不行</button>
+        </div>
+        <div class="rev"><div class="m">${esc(c.model)}</div><div class="v">${esc(c.voice)}</div><div>${issueHtml(c)}</div></div>
+      </div>`).join('')}
+    </div>
+  </section>`).join('');
+  paint();
+}
+
+function paint() {
+  let n = 0;
+  DATA.rows.forEach(r => {
+    const st = S[r.id] || {};
+    if (st.best) n++;
+    r.cands.forEach(c => {
+      const el = document.querySelector(`.cand[data-row="${r.id}"][data-k="${c.label}"]`);
+      const isB = st.best === c.label, isN = (st.no || []).includes(c.label);
+      el.classList.toggle('best', isB); el.classList.toggle('no', isN);
+      $('.pick.b', el).classList.toggle('on', isB); $('.pick.n', el).classList.toggle('on', isN);
+      $('.pick.b', el).setAttribute('aria-pressed', isB); $('.pick.n', el).setAttribute('aria-pressed', isN);
+    });
+  });
+  $('#np').textContent = n;
+  if (document.body.classList.contains('revealed')) summary();
+}
+
+function summary() {
+  const models = {};
+  DATA.rows.forEach(r => r.cands.forEach(c => {
+    const m = models[c.model] || (models[c.model] = {best: [], no: [], err: 0});
+    const st = S[r.id] || {};
+    if (st.best === c.label) m.best.push(r.id);
+    if ((st.no || []).includes(c.label)) m.no.push(r.id);
+    if (c.issues && c.issues.length) m.err++;
+  }));
+  const rows = Object.entries(models).sort((a, b) => b[1].best.length - a[1].best.length || a[1].no.length - b[1].no.length);
+  $('#sum').innerHTML = `<b>我的选择汇总</b>
+  <table><thead><tr><th>模型</th><th>选为最好</th><th>标为不行</th><th>识别有出入（6 行中）</th></tr></thead><tbody>
+  ${rows.map(([k, m]) => `<tr><td>${esc(k)}</td><td class="n">${m.best.length}${m.best.length ? ' · ' + m.best.join(' ') : ''}</td><td class="n">${m.no.length}${m.no.length ? ' · ' + m.no.join(' ') : ''}</td><td class="n">${m.err}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('.pick'); if (!b) return;
+  const el = b.closest('.cand'), id = el.dataset.row, k = el.dataset.k;
+  const st = S[id] || (S[id] = {best: null, no: []});
+  st.no = st.no || [];
+  if (b.dataset.act === 'best') { st.best = st.best === k ? null : k; st.no = st.no.filter(x => x !== k); }
+  else { st.no = st.no.includes(k) ? st.no.filter(x => x !== k) : st.no.concat(k); if (st.best === k) st.best = null; }
+  save(); paint();
+});
+document.addEventListener('play', e => {
+  document.querySelectorAll('audio').forEach(a => { if (a !== e.target) a.pause(); });
+}, true);
+
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); }
+$('#reveal').addEventListener('click', () => {
+  const on = !document.body.classList.contains('revealed');
+  document.body.classList.toggle('revealed', on);
+  $('#reveal').textContent = on ? '回到盲听' : '揭晓模型';
+  if (on) { summary(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+});
+$('#copy').addEventListener('click', async () => {
+  const lines = DATA.rows.map(r => {
+    const st = S[r.id] || {}, name = k => { const c = r.cands.find(x => x.label === k); return c ? `${k}（${c.model}）` : k; };
+    return `${r.id} ${r.scene}：最好 ${st.best ? name(st.best) : '未选'}；不行 ${(st.no || []).length ? st.no.map(name).join('、') : '无'}`;
+  });
+  const t = 'Narra 中文配音盲听 12-06\n' + lines.join('\n');
+  try { await navigator.clipboard.writeText(t); toast('已复制'); }
+  catch (e) { prompt('复制下面的文字', t); }
+});
+render();
+</script>
+</body>
+</html>
