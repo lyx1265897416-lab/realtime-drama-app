@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>他本该毁了我 选角</title><meta name="robots" content="noindex,nofollow"><style>
-:root{--bg:#f5f2ee;--card:#fff;--ink:#1c1a18;--mute:#6b645c;--line:#e3ddd4;--acc:#1f5b45;--warn:#9a3b1f;--chip:#eef4f0}
-@media (prefers-color-scheme:dark){:root{--bg:#121110;--card:#1c1a18;--ink:#eee8df;--mute:#a49b90;--line:#322d28;--acc:#7fc4a4;--warn:#f09a7a;--chip:#1e2a24}}
+:root{--bg:#f5f2ee;--card:#fff;--ink:#1c1a18;--mute:#6b645c;--line:#e3ddd4;--acc:#1f5b45;--chip:#eef4f0;--tag:#7a4b2a}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--card:#1c1a18;--ink:#eee8df;--mute:#a49b90;--line:#322d28;--acc:#7fc4a4;--chip:#1e2a24;--tag:#e0a571}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;overflow-x:auto;white-space:nowrap;font-size:13px}
@@ -10,156 +10,48 @@ main{max-width:1060px;margin:0 auto;padding:20px 16px 80px}
 h1{font-size:24px;margin:8px 0 2px}.en{color:var(--mute);font-size:15px;margin:0 0 12px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
 .box p{margin:4px 0}.small{font-size:13px;color:var(--mute)}
-table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
-th{color:var(--mute);font-weight:600}td b{color:var(--acc)}
-.tw{overflow-x:auto}
+.banner{background:var(--chip);border-left:4px solid var(--acc);border-radius:8px;padding:10px 14px;margin:12px 0;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600}.tw{overflow-x:auto}
 section{margin-top:34px}
 h2{font-size:19px;margin:0 0 4px;padding:10px 14px;background:var(--card);border-left:4px solid var(--acc);border-radius:6px}
 h2 .g{font-size:13px;color:var(--mute);font-weight:400;margin-left:6px}
-.look{font-size:13px;color:var(--mute);margin:6px 2px 10px}
+.look{font-size:13px;color:var(--mute);margin:6px 2px 4px}
 h3{font-size:14px;margin:16px 2px 8px;color:var(--mute);font-weight:600}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;position:relative}
-.card.first{border:2px solid var(--acc)}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.pair figure{margin:0}.pair img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:6px;background:#eee}
-.pair img.body{object-fit:contain;background:#fafafa}
-figcaption{font-size:11.5px;color:var(--mute);text-align:center}
-.no{font-weight:700;margin-top:6px;font-size:15px}.grp{font-size:12px;color:var(--mute)}
-.why{font-size:13px;margin:4px 0 0}
-.badge{display:inline-block;background:var(--acc);color:#fff;font-size:12px;padding:0 8px;border-radius:10px;margin-left:6px;vertical-align:middle}
-@media (prefers-color-scheme:dark){.badge{color:#10201a}}
-.outs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.out{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;gap:10px}
-.out.first{border:2px solid var(--acc)}
-.out img{width:44%;max-width:220px;aspect-ratio:2/3;object-fit:contain;background:#fff;border-radius:6px;flex:none}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}
+figure img{display:block;width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;margin-top:6px}
+.lead{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
+.lead figure.ref{border:2px solid var(--tag)}
+.tag{display:inline-block;font-size:12px;padding:0 8px;border-radius:10px;background:var(--tag);color:#fff;margin-right:6px}
+@media (prefers-color-scheme:dark){.tag{color:#1c1a18}}
+.wide{margin-top:12px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ab .k{font-size:18px;font-weight:700;color:var(--acc);margin-right:6px}
+.pair{max-width:560px;margin:12px auto 0}
 .note{font-size:13px;background:var(--chip);border-radius:8px;padding:8px 12px;margin-top:10px}
-.gen{color:var(--warn);font-weight:600}
 ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
-@media (max-width:760px){.cards{grid-template-columns:1fr}.outs{grid-template-columns:1fr}}
-</style></head><body><nav><a href="#her">你 · 黛芬·哈罗</a><a href="#knox">诺克斯·德雷科特</a><a href="#sylvie">西尔维·贝拉米</a><a href="#hugo">雨果·德雷科特</a><a href="#priya">普丽娅·南达库马尔</a><a href="#gerald">杰拉德·哈罗</a><a href="#honora">霍诺拉·德雷科特</a><a href="#gen">需新生成</a></nav><main>
-<h1>《他本该毁了我》 选角候选</h1><p class="en">He Was Written to Ruin Me · offscript · 12-06</p>
+@media (max-width:760px){.lead{grid-template-columns:1fr 1fr}}
+</style></head><body><nav><a href="#leads">男女主定妆</a><a href="#pair">同框身高</a><a href="#sylvie">西尔维·贝拉米</a><a href="#hugo">雨果·德雷科特</a><a href="#priya">普丽娅·南达库马尔</a><a href="#honora">霍诺拉·德雷科特</a><a href="#gerald">杰拉德·哈罗</a></nav><main>
+<h1>《他本该毁了我》选角</h1><p class="en">He Was Written to Ruin Me · offscript</p>
+<div class="banner">12-06 改为插画画风，男女主按 Vicky 给的图</div>
 <div class="box"><p>一个声音在你耳朵里念书——你是这本书的恶毒女配，九十九天后死在初雪那晚；你不照书演了，书开始「修正」，而那个本该亲手毁掉你的疯批未婚夫，第一次只看着你。</p><p class="small">A voice inside your ear is reading a book: you&#x27;re its villainess, and you die the night of the first snow, ninety-nine days from now. You stop following the script. The book starts correcting, and the man written to ruin you can&#x27;t look away.</p></div>
-<div class="box"><p><b>怎么看：</b>每个角色 3 张脸、2 套衣服，绿框 + 「首选」是推荐。脸写「角色 #编号」，衣服写「服装 #编号」（两个编号体系互相独立，同一个数字不是同一个东西）。每张脸卡左边是库里正面图，右边是库里全身图。</p>
-<p class="small">只从角色库写实五组里挑（欧美男 28 组、男角色 31 组、男角色第二版 23 组、白底女角色 32 组、女角色 24 组）；已查共享选角登记表和各剧选角文档，Narra 已上线剧和各内容包用过的脸、服装都已排除。这一步只选不生成，挑定后再出定妆照。身高差（诺克斯约 190cm / 8 头身，黛芬约 170cm / 7.5 头身）在定妆照里统一做。</p></div>
-<div class="box tw"><table><tr><th>角色</th><th>年龄</th><th>推荐脸</th><th>推荐服装</th></tr><tr><td><a href="#her">你 · 黛芬·哈罗</a><br><span class="small">Delphine Harrow</span></td><td>24 岁</td><td><b>角色 #396</b><br><span class="small">备选 #381、#391</span></td><td><b>服装 #3512</b><br><span class="small">备选 #376</span></td></tr><tr><td><a href="#knox">诺克斯·德雷科特</a><br><span class="small">Knox Draycott（男主）</span></td><td>28 岁</td><td><b>角色 #696</b><br><span class="small">备选 #690、#236</span></td><td><b>服装 #364</b><br><span class="small">备选 #766</span></td></tr><tr><td><a href="#sylvie">西尔维·贝拉米</a><br><span class="small">Sylvie Bellamy</span></td><td>23 岁</td><td><b>角色 #511</b><br><span class="small">备选 #481、#386</span></td><td><b>服装 #2973</b><br><span class="small">备选 #2549</span></td></tr><tr><td><a href="#hugo">雨果·德雷科特</a><br><span class="small">Hugo Draycott</span></td><td>31 岁</td><td><b>角色 #218</b><br><span class="small">备选 #1187、#1278</span></td><td><b>服装 #360</b><br><span class="small">备选 #789</span></td></tr><tr><td><a href="#priya">普丽娅·南达库马尔</a><br><span class="small">Priya Nandakumar</span></td><td>27 岁</td><td><b>角色 #426</b><br><span class="small">备选 #194、#401</span></td><td><b>服装 #1601</b><br><span class="small">备选 #1272</span></td></tr><tr><td><a href="#gerald">杰拉德·哈罗</a><br><span class="small">Gerald Harrow</span></td><td>57 岁</td><td><b>角色 #224</b>（老化底脸，需生成 57 岁版）<br><span class="small">备选 #1159、#1222</span></td><td><b>服装 #3152</b><br><span class="small">备选 #1635</span></td></tr><tr><td><a href="#honora">霍诺拉·德雷科特</a><br><span class="small">Honora Draycott</span></td><td>74 岁</td><td class="gen">库里没有，需按库画风新生成</td><td class="gen">库里没有，需生成</td></tr><tr><td>书页之声<br><span class="small">PAGE</span></td><td>—</td><td colspan="2" class="small">不出镜，只选声线（之后单独出试音）</td></tr></table></div>
-<section id="her"><h2>你 · 黛芬·哈罗<span class="g">Delphine Harrow · 24 岁 · 约 170cm · 约 7.5 头身 · 「你」露脸不配音</span></h2>
-<p class="look">设定外形：乌黑及腰直发挽低发髻；冷白皮、浅灰眼、正红唇；方形祖母绿订婚戒；黑丝绒长袖礼服 + 黑长手套</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f396_front.jpg" alt="角色 #396 正面" loading="lazy"><figcaption>正面 #396</figcaption></figure>
-<figure><img class="body" src="img/f396_body.jpg" alt="角色 #396 全身" loading="lazy"><figcaption>全身 #400</figcaption></figure></div>
-<div class="no">角色 #396<span class="badge">首选</span></div>
-<div class="grp">白底女角色32组；头部多角度 #397</div><p class="why">黑色长发、五官成熟明艳，自带「最美也最刻薄」的气场；全身照已是白西装阔腿，人前的锋利感最像黛芬</p></div><div class="card"><div class="pair">
-<figure><img src="img/f381_front.jpg" alt="角色 #381 正面" loading="lazy"><figcaption>正面 #381</figcaption></figure>
-<figure><img class="body" src="img/f381_body.jpg" alt="角色 #381 全身" loading="lazy"><figcaption>全身 #385</figcaption></figure></div>
-<div class="no">角色 #381</div>
-<div class="grp">白底女角色32组；头部多角度 #382</div><p class="why">黑长直、冷白皮，脸冷、不笑也有距离感；偏清冷，比 #396 少一点艳</p></div><div class="card"><div class="pair">
-<figure><img src="img/f391_front.jpg" alt="角色 #391 正面" loading="lazy"><figcaption>正面 #391</figcaption></figure>
-<figure><img class="body" src="img/f391_body.jpg" alt="角色 #391 全身" loading="lazy"><figcaption>全身 #395</figcaption></figure></div>
-<div class="no">角色 #391</div>
-<div class="grp">白底女角色32组；头部多角度 #392</div><p class="why">黑长直、冷白皮，眉眼更柔；挽低发髻、上正红唇后能出「人前刻薄、人后脆」的反差</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o3512.jpg" alt="服装 #3512" loading="lazy"><div>
-<div class="no">服装 #3512<span class="badge">首选</span></div><div class="grp">黑色缎领长西装裙</div><p class="why">黑色缎领长款礼服外套 + 黑长手套，和她订婚舞会的黑礼服 + 长手套最贴；改：面料改黑丝绒、去墨镜</p></div></div><div class="out"><img src="img/o376.jpg" alt="服装 #376" loading="lazy"><div>
-<div class="no">服装 #376</div><div class="grp">黑色权力垫肩西装</div><p class="why">黑色强肩西装阔裤，白天谈账目、对付债主时穿；第 2 集起的日常装</p></div></div></div>
-<div class="note">祖母绿方戒是全剧关键道具，定装时单独出特写，全程同一枚。</div></section><section id="knox"><h2>诺克斯·德雷科特<span class="g">Knox Draycott（男主） · 28 岁 · 约 190cm · 约 8 头身 · 身高比黛芬高一个头左右</span></h2>
-<p class="look">设定外形：灰棕偏长背头、几缕垂额；浅琥珀色眼；左眉一道细疤；黑三件套 + 黑衬衫不打领带；旧银打火机</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f696_front.jpg" alt="角色 #696 正面" loading="lazy"><figcaption>正面 #697</figcaption></figure>
-<figure><img class="body" src="img/f696_body.jpg" alt="角色 #696 全身" loading="lazy"><figcaption>全身 #701</figcaption></figure></div>
-<div class="no">角色 #696<span class="badge">首选</span></div>
-<div class="grp">男角色31组；头部多角度 #698</div><p class="why">浅色眼、轮廓锋利，眼神有压迫感，全身照肩宽腿长、模特比例；把卷发梳成偏长背头、加眉疤就是诺克斯</p></div><div class="card"><div class="pair">
-<figure><img src="img/f690_front.jpg" alt="角色 #690 正面" loading="lazy"><figcaption>正面 #691</figcaption></figure>
-<figure><img class="body" src="img/f690_body.jpg" alt="角色 #690 全身" loading="lazy"><figcaption>全身 #695</figcaption></figure></div>
-<div class="no">角色 #690</div>
-<div class="grp">男角色31组；头部多角度 #692</div><p class="why">前额碎发、眼神慵懒带危险，像「懒得演」的疯；发量足，偏长背头最好做</p></div><div class="card"><div class="pair">
-<figure><img src="img/f236_front.jpg" alt="角色 #236 正面" loading="lazy"><figcaption>正面 #237</figcaption></figure>
-<figure><img class="body" src="img/f236_body.jpg" alt="角色 #236 全身" loading="lazy"><figcaption>全身 #241</figcaption></figure></div>
-<div class="no">角色 #236</div>
-<div class="grp">男角色第二版23组；头部多角度 #238</div><p class="why">五官干净清冷，安静时更冷；疯批感要靠表演和光，比前两位克制</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o364.jpg" alt="服装 #364" loading="lazy"><div>
-<div class="no">服装 #364<span class="badge">首选</span></div><div class="grp">黑西装皮手套</div><p class="why">黑色双排扣西装 + 黑皮手套，压迫感最强；改：白衬衫换黑衬衫、不打领带，去眼镜</p></div></div><div class="out"><img src="img/o766.jpg" alt="服装 #766" loading="lazy"><div>
-<div class="no">服装 #766</div><div class="grp">黑色衬衫全黑造型</div><p class="why">黑衬衫全黑造型，私下 / 深夜戏用；配同一只旧银打火机</p></div></div></div>
-<div class="note">库里脸都偏 20 岁出头，定装时把年龄做到 28：略收脸颊、加一点胡茬阴影、眼神更沉；身高按 190cm、8 头身出全身，和黛芬同框要差一个头左右。</div></section><section id="sylvie"><h2>西尔维·贝拉米<span class="g">Sylvie Bellamy · 23 岁 · 约 165cm · 成年女性，五官成熟</span></h2>
-<p class="look">设定外形：暖浅棕波浪长发、淡雀斑、榛色眼；黑色长袖乐手长裙 + 银色小提琴胸针</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f511_front.jpg" alt="角色 #511 正面" loading="lazy"><figcaption>正面 #511</figcaption></figure>
-<figure><img class="body" src="img/f511_body.jpg" alt="角色 #511 全身" loading="lazy"><figcaption>全身 #515</figcaption></figure></div>
-<div class="no">角色 #511<span class="badge">首选</span></div>
-<div class="grp">白底女角色32组；头部多角度 #512</div><p class="why">金棕长发、浅色眼，五官成熟有温度；侧马尾 + 丝巾自带艺术气，像受雇来演奏的小提琴手</p></div><div class="card"><div class="pair">
-<figure><img src="img/f481_front.jpg" alt="角色 #481 正面" loading="lazy"><figcaption>正面 #481</figcaption></figure>
-<figure><img class="body" src="img/f481_body.jpg" alt="角色 #481 全身" loading="lazy"><figcaption>全身 #485</figcaption></figure></div>
-<div class="no">角色 #481</div>
-<div class="grp">白底女角色32组；头部多角度 #482</div><p class="why">蓬松棕长卷发、素净自然，「书里女主角」的亲和感最强</p></div><div class="card"><div class="pair">
-<figure><img src="img/f386_front.jpg" alt="角色 #386 正面" loading="lazy"><figcaption>正面 #386</figcaption></figure>
-<figure><img class="body" src="img/f386_body.jpg" alt="角色 #386 全身" loading="lazy"><figcaption>全身 #390</figcaption></figure></div>
-<div class="no">角色 #386</div>
-<div class="grp">白底女角色32组；头部多角度 #387</div><p class="why">雀斑 + 刘海，脸更有个性；适合她后面「反扑」那几集的倔</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o2973.jpg" alt="服装 #2973" loading="lazy"><div>
-<div class="no">服装 #2973<span class="badge">首选</span></div><div class="grp">黑开衫灰条纹束身长裙</div><p class="why">黑开衫 + 灰条纹束身长裙，全黑长款最接近演奏用的乐手长裙；演奏时脱开衫、加小提琴胸针</p></div></div><div class="out"><img src="img/o2549.jpg" alt="服装 #2549" loading="lazy"><div>
-<div class="no">服装 #2549</div><div class="grp">雾紫系带衬衫棕长裙</div><p class="why">雾紫系带衬衫 + 棕色长裙，台下的日常装，和黛芬的黑色拉开</p></div></div></div>
-<div class="note">黑色长袖乐手长裙库里没有完全一致的款，首选 #2973 改：去开衫、换成长袖；若要完全一致，标「库里没有，需生成」。</div></section><section id="hugo"><h2>雨果·德雷科特<span class="g">Hugo Draycott · 31 岁 · 约 186cm · 约 8 头身 · 比诺克斯略矮</span></h2>
-<p class="look">设定外形：浅金短发、蓝眼、笑容温和；藏青西装 + 浅蓝领带 + 白口袋巾；手里一杯从不喝的冰酒</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f218_front.jpg" alt="角色 #218 正面" loading="lazy"><figcaption>正面 #219</figcaption></figure>
-<figure><img class="body" src="img/f218_body.jpg" alt="角色 #218 全身" loading="lazy"><figcaption>全身 #223</figcaption></figure></div>
-<div class="no">角色 #218<span class="badge">首选</span></div>
-<div class="grp">男角色第二版23组；头部多角度 #220</div><p class="why">眼睛浅、笑起来最暖，「人人喜欢的那一个」；头发改浅金、剪短整齐，温柔底下藏得住刀</p></div><div class="card"><div class="pair">
-<figure><img src="img/f1187_front.jpg" alt="角色 #1187 正面" loading="lazy"><figcaption>正面 #1188</figcaption></figure>
-<figure><img class="body" src="img/f1187_body.jpg" alt="角色 #1187 全身" loading="lazy"><figcaption>全身 #1191</figcaption></figure></div>
-<div class="no">角色 #1187</div>
-<div class="grp">欧美男28组；头部多角度 #1192/#1193</div><p class="why">笑容开朗、亲和力强，像会替所有人圆场的堂兄；要改浅金短发</p></div><div class="card"><div class="pair">
-<figure><img src="img/f1278_front.jpg" alt="角色 #1278 正面" loading="lazy"><figcaption>正面 #1279</figcaption></figure>
-<figure><img class="body" src="img/f1278_body.jpg" alt="角色 #1278 全身" loading="lazy"><figcaption>全身 #1282</figcaption></figure></div>
-<div class="no">角色 #1278</div>
-<div class="grp">欧美男28组；头部多角度 #1283/#1284</div><p class="why">长脸、五官端正，笑意淡一点，更像「看不出在想什么」的男二；要改浅金短发</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o360.jpg" alt="服装 #360" loading="lazy"><div>
-<div class="no">服装 #360<span class="badge">首选</span></div><div class="grp">灰米宽肩双排西装</div><p class="why">灰米宽肩双排西装 + 金表，老钱的松弛体面；改：换成藏青面料、配浅蓝领带 + 白口袋巾</p></div></div><div class="out"><img src="img/o789.jpg" alt="服装 #789" loading="lazy"><div>
-<div class="no">服装 #789</div><div class="grp">藏蓝高领衬衫</div><p class="why">藏蓝高领衬衫 + 黑阔腿裤，私下 / 白天的版本，同一套藏青色系</p></div></div></div>
-<div class="note">库里五组写实男角色都没有浅金短发的人，三位都要定装时改发色发型（不换脸）。</div></section><section id="priya"><h2>普丽娅·南达库马尔<span class="g">Priya Nandakumar · 27 岁 · 约 160cm · 南亚裔美国人</span></h2>
-<p class="look">设定外形：黑色齐下巴短发、细金框眼镜；炭灰西装外套 + 白衬衫 + 平板</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f426_front.jpg" alt="角色 #426 正面" loading="lazy"><figcaption>正面 #426</figcaption></figure>
-<figure><img class="body" src="img/f426_body.jpg" alt="角色 #426 全身" loading="lazy"><figcaption>全身 #430</figcaption></figure></div>
-<div class="no">角色 #426<span class="badge">首选</span></div>
-<div class="grp">白底女角色32组；头部多角度 #427</div><p class="why">南亚裔、深黑长发、五官成熟利落，毒舌能干的助理感最强；剪成齐下巴短发 + 金框眼镜</p></div><div class="card"><div class="pair">
-<figure><img src="img/f194_front.jpg" alt="角色 #194 正面" loading="lazy"><figcaption>正面 #195</figcaption></figure>
-<figure><img class="body" src="img/f194_body.jpg" alt="角色 #194 全身" loading="lazy"><figcaption>全身 #198</figcaption></figure></div>
-<div class="no">角色 #194</div>
-<div class="grp">女角色24组；头部多角度 #199</div><p class="why">南亚裔、长棕发，眉眼更柔；比 #426 年轻感强一点，定装要往 27 岁做</p></div><div class="card"><div class="pair">
-<figure><img src="img/f401_front.jpg" alt="角色 #401 正面" loading="lazy"><figcaption>正面 #401</figcaption></figure>
-<figure><img class="body" src="img/f401_body.jpg" alt="角色 #401 全身" loading="lazy"><figcaption>全身 #405</figcaption></figure></div>
-<div class="no">角色 #401</div>
-<div class="grp">白底女角色32组；头部多角度 #402</div><p class="why">拉丁裔、蓬松卷发已近短发长度，气质干练；若不坚持南亚裔可用</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o1601.jpg" alt="服装 #1601" loading="lazy"><div>
-<div class="no">服装 #1601<span class="badge">首选</span></div><div class="grp">深灰条纹马甲阔腿</div><p class="why">深灰条纹马甲 + 西装外套 + 阔腿裤，炭灰职业装最贴；内搭改白衬衫、加平板</p></div></div><div class="out"><img src="img/o1272.jpg" alt="服装 #1272" loading="lazy"><div>
-<div class="no">服装 #1272</div><div class="grp">灰格西装棕裤</div><p class="why">灰格粗呢西装 + 棕色喇叭裤，私人助理的另一套工作装</p></div></div></div>
-<div class="note">细金框眼镜是她的辨识点，定装时单独锁款式。</div></section><section id="gerald"><h2>杰拉德·哈罗<span class="g">Gerald Harrow · 57 岁 · 约 183cm · 黛芬的父亲</span></h2>
-<p class="look">设定外形：花白后梳、疲惫灰眼；旧而合身的粗花呢外套 + 浅蓝衬衫 + 褪色藏青领带</p>
-<h3>脸（3 选 1）</h3><div class="cards"><div class="card first"><div class="pair">
-<figure><img src="img/f224_front.jpg" alt="角色 #224 正面" loading="lazy"><figcaption>正面 #225</figcaption></figure>
-<figure><img class="body" src="img/f224_body.jpg" alt="角色 #224 全身" loading="lazy"><figcaption>全身 #229</figcaption></figure></div>
-<div class="no">角色 #224<span class="badge">首选</span></div>
-<div class="grp">男角色第二版23组；头部多角度 #226</div><p class="why">五官最成熟、下颌有力，做到 57 岁（花白后梳、法令纹、眼袋）后最像「撑着体面的父亲」</p></div><div class="card"><div class="pair">
-<figure><img src="img/f1159_front.jpg" alt="角色 #1159 正面" loading="lazy"><figcaption>正面 #1160</figcaption></figure>
-<figure><img class="body" src="img/f1159_body.jpg" alt="角色 #1159 全身" loading="lazy"><figcaption>全身 #1163</figcaption></figure></div>
-<div class="no">角色 #1159</div>
-<div class="grp">欧美男28组；头部多角度 #1164/#1165</div><p class="why">深色头发、眼神重，老化后更显疲惫；适合「靠婚约挡债」的狼狈</p></div><div class="card"><div class="pair">
-<figure><img src="img/f1222_front.jpg" alt="角色 #1222 正面" loading="lazy"><figcaption>正面 #1223</figcaption></figure>
-<figure><img class="body" src="img/f1222_body.jpg" alt="角色 #1222 全身" loading="lazy"><figcaption>全身 #1226</figcaption></figure></div>
-<div class="no">角色 #1222</div>
-<div class="grp">欧美男28组；头部多角度 #1227/#1228</div><p class="why">深色卷发、浓眉，老化后偏严厉；备选</p></div></div>
-<h3>服装（2 选 1）</h3><div class="outs"><div class="out first"><img src="img/o3152.jpg" alt="服装 #3152" loading="lazy"><div>
-<div class="no">服装 #3152<span class="badge">首选</span></div><div class="grp">红衬黑披衣与灰色双排扣条纹西装</div><p class="why">灰细条纹双排三件套 + 黑长大衣，订婚舞会上「最后的体面」</p></div></div><div class="out"><img src="img/o1635.jpg" alt="服装 #1635" loading="lazy"><div>
-<div class="no">服装 #1635</div><div class="grp">蓝细条纹炭灰阔腿</div><p class="why">蓝细条纹衬衫 + 炭灰阔腿裤，在家对账的版本；加旧粗花呢外套</p></div></div></div>
-<div class="note">库里写实男角色都在 20–30 岁，没有 57 岁的人：这三位只作「老化底脸」，选定后按库画风生成 57 岁版本（列在下方「需新生成」）。粗花呢外套库里没有，需生成。</div></section><section id="honora"><h2>霍诺拉·德雷科特<span class="g">Honora Draycott · 74 岁 · 约 168cm · 腰背笔直</span></h2>
-<p class="look">设定外形：银白低发髻、浅灰眼、细纹；深绿高领真丝裙、一串珍珠、银柄黑手杖</p>
-<div class="box"><p class="gen">脸：库里没有，需按库画风新生成</p><p class="small">写实五组里没有 60 岁以上的女性。按白底女角色 32 组的画风（白底、正面平视、自然光、写实皮肤质感）新生成：74 岁、银白低发髻、浅灰眼、细纹、腰背笔直、气场压人但不刻薄。</p>
-<p class="gen">服装：库里没有，需生成</p><p class="small">深绿高领真丝长裙 + 一串珍珠 + 银柄黑手杖；库里的深绿礼服都是年轻款的露肩 / 束身，不适合 74 岁老夫人。</p></div></section>
-<section id="gen"><h2>需新生成的清单<span class="g">挑定后一起做</span></h2><div class="box"><ul>
-<li><b>霍诺拉</b>：脸（74 岁，按库画风新生成）+ 深绿高领真丝长裙、珍珠项链、银柄黑手杖</li>
-<li><b>杰拉德</b>：57 岁版本（用选定的底脸老化，花白后梳、法令纹、眼袋）+ 旧粗花呢外套 + 褪色藏青领带</li>
-<li><b>西尔维</b>：黑色长袖乐手长裙（若 #2973 改款不够贴）+ 银色小提琴胸针</li>
-<li><b>道具</b>：黛芬的方形祖母绿订婚戒、诺克斯的旧银打火机、普丽娅的细金框眼镜（全剧同一款）</li>
-<li><b>全员定妆照</b>：选定脸 + 服装后统一出，诺克斯 / 雨果按 8 头身、黛芬按 7.5 头身，同框比身高</li>
-</ul><p class="small">以下按原样能用、只需定装时改：诺克斯梳偏长背头 + 左眉细疤；雨果改浅金短发；普丽娅剪齐下巴短发；各服装按卡片上写的「改」调整。</p></div></section>
-<p class="small" style="margin-top:30px">定妆、试音都等挑定后再做。</p></main></body></html>
+<div class="box"><p><b>画风：</b>精细线稿感的日韩漫半写实插画，暖米灰低饱和。你（黛芬）和诺克斯的脸就是她给的两张图，定死不换；其他五个人按同一画风各出 A / B 两个候选，请挑一个。四个主要角色发色一眼区分：你深棕长发、诺克斯浅金短发、西尔维铜红波浪、雨果乌黑短发。</p></div>
+<div class="box tw"><table><tr><th>角色</th><th>年龄</th><th>发色 / 记号</th><th>状态</th></tr><tr><td>你 · 黛芬<br><span class="small">Delphine Harrow</span></td><td>24 岁</td><td>深棕长发 + 空气刘海、灰眼</td><td><b>已定</b>（Vicky 给的图）</td></tr><tr><td>诺克斯<br><span class="small">Knox Draycott</span></td><td>28 岁</td><td>浅金凌乱短发、蓝眼</td><td><b>已定</b>（Vicky 给的图）</td></tr><tr><td>西尔维·贝拉米<br><span class="small">Sylvie Bellamy</span></td><td>23 岁</td><td>铜红色波浪长发（12-06 由浅棕改，和诺克斯的浅金拉开）、淡雀斑、榛色眼</td><td><a href="#sylvie">A / B 待选</a></td></tr><tr><td>雨果·德雷科特<br><span class="small">Hugo Draycott</span></td><td>31 岁</td><td>乌黑短发整齐侧分（12-06 由浅金改，避免和诺克斯撞色）、深棕眼、笑容温和</td><td><a href="#hugo">A / B 待选</a></td></tr><tr><td>普丽娅·南达库马尔<br><span class="small">Priya Nandakumar</span></td><td>27 岁</td><td>黑色齐下巴短发、细金框眼镜、暖棕肤色</td><td><a href="#priya">A / B 待选</a></td></tr><tr><td>霍诺拉·德雷科特<br><span class="small">Honora Draycott</span></td><td>74 岁</td><td>银白低发髻、浅灰眼、细纹</td><td><a href="#honora">A / B 待选</a></td></tr><tr><td>杰拉德·哈罗<br><span class="small">Gerald Harrow</span></td><td>57 岁</td><td>花白深发后梳、疲惫灰眼</td><td><a href="#gerald">A / B 待选</a></td></tr><tr><td>书页之声<br><span class="small">PAGE</span></td><td>—</td><td colspan="2" class="small">不出镜，只选声线</td></tr></table></div>
+<section id="leads"><h2 id="her">你 · 黛芬·哈罗<span class="g">Delphine Harrow · 24 岁 · 约 170cm · 约 7.5 头身 · 「你」露脸不配音</span></h2>
+<p class="look">外形：深棕及腰长发、空气刘海、发丝有层次略凌乱；冷白皮、灰眼、眼妆略深、表情冷淡；双耳银色小圈耳环；左手无名指方形祖母绿订婚戒</p><p class="look">服装：舞会：黑丝绒长袖及地礼服（方领、不露背）+ 黑长手套 + 祖母绿戒（只戴左手）；日常：黑色立领西装外套（参考图那件）</p>
+<div class="lead"><figure class="ref"><img src="img/her_ref.jpg" alt="你 · 黛芬·哈罗 参考原图" loading="lazy"><figcaption><span class="tag">原图</span>Vicky 给的图（定死的脸）</figcaption></figure><figure><img src="img/her_bust.jpg" alt="你 · 黛芬·哈罗 胸像正面（高清重绘）" loading="lazy"><figcaption>胸像正面（高清重绘）</figcaption></figure><figure><img src="img/her_full.jpg" alt="你 · 黛芬·哈罗 全身正面 · 舞会装" loading="lazy"><figcaption>全身正面 · 舞会装</figcaption></figure></div>
+<figure class="wide"><img src="img/her_turn.jpg" alt="你 · 黛芬·哈罗 三视图" loading="lazy"><figcaption>三视图：正面 / 侧面 / 背面</figcaption></figure><div style="height:26px"></div><h2 id="knox">诺克斯·德雷科特<span class="g">Knox Draycott（男主） · 28 岁 · 约 190cm · 约 8 头身</span></h2>
+<p class="look">外形：浅金色凌乱短发、刘海半遮眼、后颈略长；蓝眼；窄脸、下颌利落、颈线长。原设眉疤已去掉（图上没有）</p><p class="look">服装：正装：黑三件套 + 黑衬衫不扣顶扣、不打领带、不戴戒指，右手旧银打火机；日常：驼色衬衫敞领（参考图那件）</p>
+<div class="lead"><figure class="ref"><img src="img/knox_ref.jpg" alt="诺克斯·德雷科特 参考原图" loading="lazy"><figcaption><span class="tag">原图</span>Vicky 给的图（定死的脸）</figcaption></figure><figure><img src="img/knox_bust.jpg" alt="诺克斯·德雷科特 胸像正面（高清重绘）" loading="lazy"><figcaption>胸像正面（高清重绘）</figcaption></figure><figure><img src="img/knox_full.jpg" alt="诺克斯·德雷科特 全身正面 · 正装" loading="lazy"><figcaption>全身正面 · 正装</figcaption></figure></div>
+<figure class="wide"><img src="img/knox_turn.jpg" alt="诺克斯·德雷科特 三视图" loading="lazy"><figcaption>三视图：正面 / 侧面 / 背面</figcaption></figure><div style="height:26px"></div></section><section id="pair"><h2>同框看身高差<span class="g">平视机位</span></h2>
+<figure class="pair"><img src="img/pair.jpg" alt="黛芬和诺克斯同框全身" loading="lazy"><figcaption>诺克斯约 190cm / 8 头身，黛芬约 170cm / 7.5 头身（平底鞋），她头顶到他锁骨；祖母绿戒指只在她左手，诺克斯不戴戒指。</figcaption></figure></section><section id="sylvie"><h2>西尔维·贝拉米<span class="g">Sylvie Bellamy · 23 岁 · 约 165cm · 小提琴手，书里的女主角</span></h2>
+<p class="look">设定外形：铜红色波浪长发（12-06 由浅棕改，和诺克斯的浅金拉开）、淡雀斑、榛色眼；黑色长袖乐手长裙 + 银色小提琴胸针</p><div class="ab"><figure><img src="img/sylvie_A.jpg" alt="西尔维·贝拉米 候选 A" loading="lazy"><figcaption><span class="k">A</span>五官偏成熟、眼神冷静带防备，穿演奏用黑长裙 + 小提琴胸针；和黛芬同是「美人脸」，同框时靠发色和气质拉开</figcaption></figure><figure><img src="img/sylvie_B.jpg" alt="西尔维·贝拉米 候选 B" loading="lazy"><figcaption><span class="k">B</span>圆脸、齐刘海、大圆眼、淡妆，温柔里带怯，最像「被书宠着的女主角」；和黛芬的冷脸差别最大（图里是台下开衫装）</figcaption></figure></div></section><section id="hugo"><h2>雨果·德雷科特<span class="g">Hugo Draycott · 31 岁 · 约 186cm · 约 8 头身 · 书里温柔的男二、真凶</span></h2>
+<p class="look">设定外形：乌黑短发整齐侧分（12-06 由浅金改，避免和诺克斯撞色）、深棕眼、笑容温和；藏青西装 + 浅蓝领带 + 白口袋巾</p><div class="ab"><figure><img src="img/hugo_A.jpg" alt="雨果·德雷科特 候选 A" loading="lazy"><figcaption><span class="k">A</span>国字脸、笑出牙，一看就是「人人喜欢的堂兄」，可信度最高，越到后面反转越狠</figcaption></figure><figure><img src="img/hugo_B.jpg" alt="雨果·德雷科特 候选 B" loading="lazy"><figcaption><span class="k">B</span>长脸、高颧骨、眼皮略垂、只抿着笑，「看不出在想什么」，危险感更早露一点</figcaption></figure></div></section><section id="priya"><h2>普丽娅·南达库马尔<span class="g">Priya Nandakumar · 27 岁 · 约 160cm · 南亚裔美国人 · 你的私人助理</span></h2>
+<p class="look">设定外形：黑色齐下巴短发、细金框眼镜、暖棕肤色；炭灰西装外套 + 白衬衫</p><div class="ab"><figure><img src="img/priya_A.jpg" alt="普丽娅·南达库马尔 候选 A" loading="lazy"><figcaption><span class="k">A</span>斜刘海短发、方框金边眼镜、面无表情，毒舌干练感最强</figcaption></figure><figure><img src="img/priya_B.jpg" alt="普丽娅·南达库马尔 候选 B" loading="lazy"><figcaption><span class="k">B</span>侧分别耳后、圆框金边眼镜、带一点冷笑，更像会顶嘴也会护着你的人</figcaption></figure></div></section><section id="honora"><h2>霍诺拉·德雷科特<span class="g">Honora Draycott · 74 岁 · 约 168cm · 德雷科特家老夫人</span></h2>
+<p class="look">设定外形：银白低发髻、浅灰眼、细纹；深绿高领真丝长裙、一串珍珠（或珍珠胸针）、银柄黑手杖</p><div class="ab"><figure><img src="img/honora_A.jpg" alt="霍诺拉·德雷科特 候选 A" loading="lazy"><figcaption><span class="k">A</span>不笑、法令纹和抬头纹都很深，「像宣判」的那种压迫感；珍珠项链</figcaption></figure><figure><img src="img/honora_B.jpg" alt="霍诺拉·德雷科特 候选 B" loading="lazy"><figcaption><span class="k">B</span>眼角笑纹、嘴角似笑非笑，什么都看穿了的老狐狸；珍珠胸针</figcaption></figure></div></section><section id="gerald"><h2>杰拉德·哈罗<span class="g">Gerald Harrow · 57 岁 · 约 183cm · 你的父亲</span></h2>
+<p class="look">设定外形：花白深发后梳、疲惫灰眼；旧而合身的粗花呢外套 + 浅蓝衬衫 + 褪色藏青领带</p><div class="ab"><figure><img src="img/gerald_A.jpg" alt="杰拉德·哈罗 候选 A" loading="lazy"><figcaption><span class="k">A</span>眼袋、皱眉、一脸焦虑，「债快压垮了」写在脸上，软弱感最强</figcaption></figure><figure><img src="img/gerald_B.jpg" alt="杰拉德·哈罗 候选 B" loading="lazy"><figcaption><span class="k">B</span>发际线后移、胡茬、强撑出来的笑，体面还没塌，更像会拿婚约挡债的人</figcaption></figure></div></section><section><h2>说明</h2><div class="box"><ul>
+<li>候选图都是胸像、白底，和原图同一画风；只取了原图的画风、线条和配色，脸是新画的，和男女主、彼此都不一样。</li>
+<li>选定后再给配角补全身定装和三视图；诺克斯的日常驼色衬衫、黛芬的日常立领西装就是原图那两件。</li>
+<li>写实选角（上一版）已作废，不再使用。</li>
+</ul></div></section></main></body></html>
