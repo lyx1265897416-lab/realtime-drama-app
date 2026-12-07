@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>闭馆之后 封面候选</title>
+<style>body{margin:0;background:#0d0d10;color:#eee;font:15px/1.5 -apple-system,"PingFang SC",sans-serif;padding:16px}h1{font-size:18px;margin:0 0 4px}h2{font-size:15px;margin:22px 0 10px;color:#c9a86a}p{color:#aaa;margin:0 0 12px}
+.rec{background:#1d1a14;border:1px solid #c9a86a55;border-radius:10px;padding:10px 12px;color:#e6dcc6;margin:0 0 16px}
+.tabs{display:flex;gap:8px;margin:0 0 12px}.tabs button{background:#1c1c22;color:#ccc;border:1px solid #333;border-radius:16px;padding:4px 12px;font-size:13px}.tabs button.on{background:#c9a86a;color:#111;border-color:#c9a86a}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.c{background:#18181d;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}
+.card{aspect-ratio:3/4;background-size:cover;position:relative}body.m-hero .card{aspect-ratio:1/1}.card b{position:absolute;left:8px;top:8px;background:#c9a86a;color:#111;font-size:12px;padding:2px 6px;border-radius:4px}
+.card i{position:absolute;right:8px;top:8px;background:#e8e2d6;color:#111;font-size:12px;font-style:normal;padding:2px 6px;border-radius:4px}
+.card::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,rgba(0,0,0,.75))}.card em{position:absolute;left:10px;bottom:8px;z-index:1;font-style:normal;font-weight:700;font-size:15px;letter-spacing:.02em;color:#fff}
+.t{padding:8px 10px}.t div{font-weight:600}.t small{color:#999}
+details{margin-top:28px;border-top:1px solid #2a2a30;padding-top:6px}summary{cursor:pointer;color:#c9a86a;font-size:15px;padding:8px 0}</style></head><body>
+<h1>Perhaps · 闭馆之后 After Hours · 封面候选</h1>
+<p>开场已确认（第 32 批）。人物和场景全部按定装：Elias 炭灰三件套、白衬衫、海军蓝领带松开、黑色碎发；闭馆后的法学院档案室（格子柜、通高书架、绿罩台灯暖光、拱窗冷月光、夹层栏杆）。上面的按钮切换预览框：首页小卡（3:4，底部叠片名）/ 世界页大图（约 1:1，按建议的 hero_pos 对齐）。点图看完整竖版原图。</p>
+<div class="rec" id="rec"></div>
+<div class="tabs"><button class="on" data-m="card">首页小卡 3:4</button><button data-m="hero">世界页大图 ≈1:1</button></div>
+<h2>生成 · 中近景（12-07）</h2><div class="g" id="gh"></div>
+<details><summary>对照 · 开场截帧（3 张）</summary><div class="g" id="gc"></div></details>
+<script>
+const H=[["h1", "近景 · 靠在格子柜上，把扎绳的纸捆举在脸边，越过纸边看你（“在我放回去之前”），格子线引向脸", "center 34%"], ["h2", "中景 · 从楼下仰拍，他双臂交叠搭在夹层栏杆上俯看你，身后书架和拱窗月光", "center 10%"], ["h3", "近景 · 阅览桌边，绿罩台灯在画左前景，暖光打左半边脸、右半边冷月光，低头只抬眼", "center 30%"], ["h4", "中景 · 楼梯扶手斜线从左下引到他，他小臂搭着扶手停在半段，俯身看下来", "center 10%"], ["h5", "中近景 · 你的视角，你背靠格子柜，他肩膀抵着柜子逼近、双手插兜，低头看你", "center 30%"], ["h6", "中景 · 他把纸捆塞进格子，回头越过左肩看你，背景整面格子柜几何线", "center 23%"], ["h7", "近景 · 隔着书架空隙偷看，前景素面皮书脊和隔板围成画框，他发现你在看", "center 39%"], ["h8", "中景偏全 · 夹层拱窗正中，拱形月光像光环框住他，站在楼梯口垂眼看下来", "center 10%"]], C=[["c1", "3.5 秒 · 夹层栏杆后，拱窗月光，他从手机上抬眼看你（全身，空间最大）", "center 5%"], ["c2", "25.9 秒 · 靠格子柜，纸捆在手，嘴角带笑（膝上）", "center 10%"], ["c3", "28.7 秒 · 结尾近景，纸捆贴在脸旁，直视镜头", "center 16%"]], R=["h4", "和你在恶意收购里选的 h6 同一种构图：扶手斜线把视线一路引到他，他靠着扶手俯看你；楼梯就是开场他从夹层走下来的那段，一眼认得出这部；脸在上三分之一、光干净，下半是西装和台阶的深色块，3:4 小卡底部叠片名不压脸，世界页方图（hero_pos center 10%）正好框住脸和扶手。想要更近、道具更有故事感就选 h1。"];
+let mode='card';
+const card=([f,d,pos])=>`<a class="c" href="${f}.jpg?v=1" target="_blank"><div class="card" style="background-image:url(${f}.jpg?v=1);background-position:${mode==='card'?'center 22%':pos}"><b>${f}</b>${f===R[0]?'<i>推荐</i>':''}${mode==='card'?'<em>After Hours</em>':''}</div><div class="t"><div>候选 ${f}</div><small>${d}</small><br><small style="color:#777">hero_pos ${pos}</small></div></a>`;
+function draw(){document.body.className='m-'+mode;gh.innerHTML=H.map(card).join('');gc.innerHTML=C.map(card).join('');}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw();});
+rec.innerHTML='<b>推荐 '+R[0]+'</b>：'+R[1];draw();
+</script></body></html>
