@@ -453,5 +453,103 @@
   ],
   "cost": 482,
   "poster": true
+ },
+ {
+  "id": "g-offscript",
+  "title": {
+   "en": "He Was Written to Ruin Me",
+   "zh": "他本该毁了我"
+  },
+  "hook": {
+   "en": "A voice in your ear is reading the book you live in. You're the villainess who planted the ring — and the fiancé written to ruin you just caught you taking it back.",
+   "zh": "耳朵里有个声音在念你活在其中的那本书。你是栽赃戒指的恶毒女配——而那个本该亲手毁掉你的未婚夫，刚好撞见你把戒指拿回来。"
+  },
+  "tags": [
+   "villainess / book world / dark old-money romance",
+   "fated enemy fiancé / obsessive",
+   "old-money heir written to ruin her"
+  ],
+  "him": {
+   "name": "Knox Draycott",
+   "age": 28,
+   "lib": []
+  },
+  "options": [
+   {
+    "en": "I step closer and tell him the truth: a voice is reading my life, and in it, you ruin me.",
+    "zh": "我往前一步，说实话：有个声音在念我的人生——书里，是你毁了我。"
+   },
+   {
+    "en": "\"Your fiancée, Draycott. The rest you'll have to earn.\"",
+    "zh": "「你的未婚妻，德雷科特。剩下的，你自己挣。」"
+   }
+  ],
+  "caps": [
+   {
+    "s": 0.0,
+    "e": 3.46,
+    "who": "THE PAGE",
+    "en": "Chapter Three. Delphine Harrow had already hidden the ring.",
+    "zh": "第三章。黛芬已经藏好戒指。"
+   },
+   {
+    "s": 3.66,
+    "e": 4.92,
+    "who": "KNOX",
+    "en": "Looking for something, Harrow?",
+    "zh": "找东西呢，哈罗？"
+   },
+   {
+    "s": 5.1,
+    "e": 8.44,
+    "who": "THE PAGE",
+    "en": "And Knox would end the engagement — and begin to end her.",
+    "zh": "诺克斯会当众解除婚约——然后，一点点毁掉她。"
+   },
+   {
+    "s": 8.58,
+    "e": 10.7,
+    "who": "THE PAGE",
+    "en": "Delphine lied as easily as she breathed.",
+    "zh": "黛芬撒谎，像呼吸一样容易。"
+   },
+   {
+    "s": 10.9,
+    "e": 11.46,
+    "who": "YOU",
+    "en": "I put it there.",
+    "zh": "是我放的。"
+   },
+   {
+    "s": 12.15,
+    "e": 13.06,
+    "who": "YOU",
+    "en": "I came to take it back.",
+    "zh": "我来拿回去。"
+   },
+   {
+    "s": 13.42,
+    "e": 14.38,
+    "who": "THE PAGE",
+    "en": "Deviation. One.",
+    "zh": "偏离。一次。"
+   },
+   {
+    "s": 15.68,
+    "e": 16.58,
+    "who": "KNOX",
+    "en": "...Say that again.",
+    "zh": "……再说一遍。"
+   },
+   {
+    "s": 18.7,
+    "e": 19.62,
+    "who": "KNOX",
+    "en": "Who are you?",
+    "zh": "你是谁？"
+   }
+  ],
+  "cost": "391",
+  "poster": true
  }
 ]
