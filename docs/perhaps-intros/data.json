@@ -461,8 +461,8 @@
    "zh": "他本该毁了我"
   },
   "hook": {
-   "en": "A voice in your ear is reading the book you live in. You're the villainess who planted the ring — and the fiancé written to ruin you just caught you taking it back.",
-   "zh": "耳朵里有个声音在念你活在其中的那本书。你是栽赃戒指的恶毒女配——而那个本该亲手毁掉你的未婚夫，刚好撞见你把戒指拿回来。"
+   "en": "The book you live in already wrote your ending: the first snow, the widow's walk, and no one weeps. Three minutes before that story starts, the fiancé written to ruin you catches you stealing back the ring — and instead of exposing you, he puts it on your finger while security is at the door.",
+   "zh": "你活在一本书里，结局早写好了：初雪那晚，从寡妇观景台坠下，无人落泪。故事开场前三分钟，本该毁掉你的未婚夫撞见你偷回戒指——他没有揭穿你，而是在保安敲门前，把戒指戴上了你的手指。"
   },
   "tags": [
    "villainess / book world / dark old-money romance",
@@ -476,80 +476,108 @@
   },
   "options": [
    {
-    "en": "I step closer and tell him the truth: a voice is reading my life, and in it, you ruin me.",
-    "zh": "我往前一步，说实话：有个声音在念我的人生——书里，是你毁了我。"
+    "en": "I lace my fingers through his: \"Hide me a little longer, and I'll tell you who I am.\"",
+    "zh": "我反扣住他的手指，压低声音：“再替我藏一会儿，我就告诉你我是谁。”"
    },
    {
-    "en": "\"Your fiancée, Draycott. The rest you'll have to earn.\"",
-    "zh": "「你的未婚妻，德雷科特。剩下的，你自己挣。」"
+    "en": "I pull my hand back, ring and all: \"You're not saving me, Knox. You're buying my secret.\"",
+    "zh": "我把手抽回来，戒指留在指上：“你不是在救我，诺克斯。你是在买我的秘密。”"
    }
   ],
   "caps": [
    {
     "s": 0.0,
-    "e": 3.46,
+    "e": 0.9,
     "who": "THE PAGE",
-    "en": "Chapter Three. Delphine Harrow had already hidden the ring.",
-    "zh": "第三章。黛芬已经藏好戒指。"
+    "en": "The last chapter.",
+    "zh": "最后一章。"
    },
    {
-    "s": 3.66,
-    "e": 4.92,
+    "s": 1.24,
+    "e": 3.52,
+    "who": "THE PAGE",
+    "en": "Delphine Harrow fell from the widow's walk.",
+    "zh": "黛芬·哈罗从寡妇观景台坠落。"
+   },
+   {
+    "s": 3.84,
+    "e": 4.7,
+    "who": "THE PAGE",
+    "en": "No one wept.",
+    "zh": "无人落泪。"
+   },
+   {
+    "s": 5.56,
+    "e": 6.8,
+    "who": "THE PAGE",
+    "en": "Three minutes remained.",
+    "zh": "还剩三分钟。"
+   },
+   {
+    "s": 7.1,
+    "e": 8.34,
     "who": "KNOX",
     "en": "Looking for something, Harrow?",
     "zh": "找东西呢，哈罗？"
    },
    {
-    "s": 5.1,
-    "e": 8.44,
-    "who": "THE PAGE",
-    "en": "And Knox would end the engagement — and begin to end her.",
-    "zh": "诺克斯会当众解除婚约——然后，一点点毁掉她。"
-   },
-   {
-    "s": 8.58,
-    "e": 10.7,
+    "s": 8.76,
+    "e": 11.36,
     "who": "THE PAGE",
     "en": "Delphine lied as easily as she breathed.",
     "zh": "黛芬撒谎，像呼吸一样容易。"
    },
    {
-    "s": 10.9,
-    "e": 11.46,
+    "s": 11.56,
+    "e": 12.54,
     "who": "YOU",
     "en": "I put it there.",
     "zh": "是我放的。"
    },
    {
-    "s": 12.15,
-    "e": 13.06,
+    "s": 12.78,
+    "e": 13.98,
     "who": "YOU",
     "en": "I came to take it back.",
     "zh": "我来拿回去。"
    },
    {
-    "s": 13.42,
-    "e": 14.38,
+    "s": 15.18,
+    "e": 16.5,
     "who": "THE PAGE",
     "en": "Deviation. One.",
     "zh": "偏离。一次。"
    },
    {
-    "s": 15.68,
-    "e": 16.58,
+    "s": 17.16,
+    "e": 18.08,
     "who": "KNOX",
     "en": "...Say that again.",
     "zh": "……再说一遍。"
    },
    {
-    "s": 18.7,
-    "e": 19.62,
+    "s": 18.38,
+    "e": 19.3,
     "who": "KNOX",
     "en": "Who are you?",
     "zh": "你是谁？"
+   },
+   {
+    "s": 19.46,
+    "e": 21.88,
+    "who": "HUGO",
+    "en": "Knox? Security's checking the musicians' cases.",
+    "zh": "诺克斯？保安在查乐手的琴盒。"
+   },
+   {
+    "s": 22.48,
+    "e": 23.44,
+    "who": "KNOX",
+    "en": "Give it to me.",
+    "zh": "给我。"
    }
   ],
-  "cost": "391",
+  "cost": "422",
   "poster": true
  }
 ]
