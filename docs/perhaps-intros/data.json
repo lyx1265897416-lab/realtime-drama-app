@@ -461,8 +461,8 @@
    "zh": "他本该毁了我"
   },
   "hook": {
-   "en": "The book you live in already wrote your ending: the first snow, the widow's walk, and no one weeps. Three minutes before that story starts, the fiancé written to ruin you catches you stealing back the ring — and instead of exposing you, he puts it on your finger while security is at the door.",
-   "zh": "你活在一本书里，结局早写好了：初雪那晚，从寡妇观景台坠下，无人落泪。故事开场前三分钟，本该毁掉你的未婚夫撞见你偷回戒指——他没有揭穿你，而是在保安敲门前，把戒指戴上了你的手指。"
+   "en": "A voice at your ear is reading your life aloud: Delphine Harrow has ninety-nine days left to live. The fiancé waltzing you across the ballroom was written to ruin you. Tonight the book hands you your next line - and for the first time, you refuse it. He stops mid-turn, pulls you in, and asks: \"Who are you?\"",
+   "zh": "耳边有个声音在念你的人生：黛芬·哈罗只剩九十九天可活。此刻搂着你跳华尔兹的未婚夫，是被写来毁掉你的人。今晚书替你说好了下一句台词——你第一次没照着说。他停在转身中途，把你带进怀里：“你是谁？”"
   },
   "tags": [
    "villainess / book world / dark old-money romance",
@@ -476,108 +476,87 @@
   },
   "options": [
    {
-    "en": "I lace my fingers through his: \"Hide me a little longer, and I'll tell you who I am.\"",
-    "zh": "我反扣住他的手指，压低声音：“再替我藏一会儿，我就告诉你我是谁。”"
+    "en": "I don't pull away. I rise onto my toes, my lips at his ear: \"Someone who's done dying on schedule.\"",
+    "zh": "我没躲，踮起脚贴到他耳边：“一个不打算按剧本去死的人。”"
    },
    {
-    "en": "I pull my hand back, ring and all: \"You're not saving me, Knox. You're buying my secret.\"",
-    "zh": "我把手抽回来，戒指留在指上：“你不是在救我，诺克斯。你是在买我的秘密。”"
+    "en": "I press my palm flat to his chest and take back half a step: \"Your fiancée, Knox. Or did you forget your lines too?\"",
+    "zh": "我掌心抵住他胸口，退回半步：“你的未婚妻，诺克斯。还是说，你也忘词了？”"
    }
   ],
   "caps": [
    {
     "s": 0.0,
-    "e": 0.9,
+    "e": 3.86,
     "who": "THE PAGE",
-    "en": "The last chapter.",
-    "zh": "最后一章。"
+    "en": "Delphine Harrow had ninety-nine days left to live.",
+    "zh": "黛芬·哈罗只剩九十九天可活。"
    },
    {
-    "s": 1.24,
-    "e": 3.52,
-    "who": "THE PAGE",
-    "en": "Delphine Harrow fell from the widow's walk.",
-    "zh": "黛芬·哈罗从寡妇观景台坠落。"
+    "s": 4.32,
+    "e": 5.02,
+    "who": "YOU",
+    "en": "...What?",
+    "zh": "……什么？"
    },
    {
-    "s": 3.84,
-    "e": 4.7,
-    "who": "THE PAGE",
-    "en": "No one wept.",
-    "zh": "无人落泪。"
-   },
-   {
-    "s": 5.56,
-    "e": 6.8,
-    "who": "THE PAGE",
-    "en": "Three minutes remained.",
-    "zh": "还剩三分钟。"
-   },
-   {
-    "s": 7.1,
-    "e": 8.34,
+    "s": 6.58,
+    "e": 9.56,
     "who": "KNOX",
-    "en": "Looking for something, Harrow?",
-    "zh": "找东西呢，哈罗？"
+    "en": "You're shaking, Harrow. You never shake.",
+    "zh": "你在发抖，哈罗。你从来不抖。"
    },
    {
-    "s": 8.76,
-    "e": 11.36,
+    "s": 9.72,
+    "e": 12.82,
     "who": "THE PAGE",
-    "en": "Delphine lied as easily as she breathed.",
-    "zh": "黛芬撒谎，像呼吸一样容易。"
+    "en": "And the man holding her was written to ruin her.",
+    "zh": "而抱着她的这个男人，被写来毁掉她。"
    },
    {
-    "s": 11.56,
-    "e": 12.54,
-    "who": "YOU",
-    "en": "I put it there.",
-    "zh": "是我放的。"
+    "s": 13.02,
+    "e": 14.4,
+    "who": "KNOX",
+    "en": "Who are we ruining tonight?",
+    "zh": "今晚我们毁谁？"
    },
    {
-    "s": 12.78,
-    "e": 13.98,
-    "who": "YOU",
-    "en": "I came to take it back.",
-    "zh": "我来拿回去。"
-   },
-   {
-    "s": 15.18,
-    "e": 16.5,
+    "s": 14.64,
+    "e": 17.78,
     "who": "THE PAGE",
-    "en": "Deviation. One.",
-    "zh": "偏离。一次。"
+    "en": "Delphine smiled, and named the violinist.",
+    "zh": "黛芬笑了，说出了小提琴手的名字。"
    },
    {
-    "s": 17.16,
-    "e": 18.08,
+    "s": 18.0,
+    "e": 20.12,
+    "who": "YOU",
+    "en": "No one. Not anymore.",
+    "zh": "没有谁。再也不了。"
+   },
+   {
+    "s": 21.5,
+    "e": 22.2,
+    "who": "THE PAGE",
+    "en": "Deviation.",
+    "zh": "偏离。"
+   },
+   {
+    "s": 24.4,
+    "e": 25.1,
     "who": "KNOX",
     "en": "...Say that again.",
     "zh": "……再说一遍。"
    },
    {
-    "s": 18.38,
-    "e": 19.3,
+    "s": 27.06,
+    "e": 27.72,
     "who": "KNOX",
     "en": "Who are you?",
     "zh": "你是谁？"
-   },
-   {
-    "s": 19.46,
-    "e": 21.88,
-    "who": "HUGO",
-    "en": "Knox? Security's checking the musicians' cases.",
-    "zh": "诺克斯？保安在查乐手的琴盒。"
-   },
-   {
-    "s": 22.48,
-    "e": 23.44,
-    "who": "KNOX",
-    "en": "Give it to me.",
-    "zh": "给我。"
    }
   ],
-  "cost": "422",
+  "cost": "321",
   "poster": true
  }
 ]
