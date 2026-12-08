@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Narra 封面标题位置调整（12-08）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111013;color:#eee;font:14px/1.5 -apple-system,"PingFang SC",sans-serif;-webkit-user-select:none;user-select:none}
+main{max-width:1200px;margin:0 auto;padding:12px}
+h1{font-size:18px;margin:4px 0 8px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.bar .lab{color:#999;font-size:12px;min-width:36px}
+button{background:#2a2830;color:#eee;border:1px solid #3a3840;border-radius:7px;padding:7px 11px;font:inherit;cursor:pointer;touch-action:manipulation}
+button.on{background:#e7b45a;color:#111;border-color:#e7b45a;font-weight:600}
+button.sm{padding:4px 9px;font-size:13px}
+label.ck{display:inline-flex;align-items:center;gap:4px;margin-right:8px;font-size:13px}
+.wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+#stage{position:relative;flex:0 1 auto;min-width:0;max-width:100%}
+#cv{display:block;touch-action:none;border-radius:6px;background:#000;cursor:grab;max-width:100%}
+#cv.drag{cursor:grabbing}
+#sq{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(520px,calc(100vw - 28px))}
+#sq figure{margin:0} #sq canvas{width:100%;display:block} #sq figcaption{font-size:12px;color:#aaa;text-align:center}
+.side{flex:1 1 300px;min-width:280px}
+.box{background:#1c1a20;border-radius:10px;padding:10px 12px;margin:8px 0}
+.warn{color:#ff8a7a} .info{color:#9fb0c0;font-size:13px} .okc{color:#8fd0b0}
+#msgs div{margin:2px 0;font-size:13px}
+textarea{width:100%;height:150px;background:#0b0a0d;color:#cfe;border:1px solid #333;border-radius:6px;font:12px/1.4 ui-monospace,Menlo,monospace;-webkit-user-select:text;user-select:text}
+input[type=range]{width:180px;vertical-align:middle}
+.pos{font:12px ui-monospace,Menlo,monospace;color:#cde}
+.tag{font-size:11px;background:#e7b45a;color:#111;border-radius:4px;padding:0 4px;margin-left:3px}
+</style></head><body><main>
+<h1>Narra 封面 · 标题位置调整</h1>
+<div class="info">默认位置 = 按 2:3 原版式换算（标题贴画面最下方，academia 蓝字贴顶）。按住文字上下拖；勾「允许左右」可以横着拖；选中的层可以缩放。改动自动存在本机浏览器里；调好点「导出位置」，把 JSON 发过来即可按它重出图。</div>
+<div class="bar"><span class="lab">剧</span><span id="b-sid"></span></div>
+<div class="bar"><span class="lab">尺寸</span><span id="b-sz"></span></div>
+<div class="bar"><span class="lab">底图</span><span id="b-base"></span>
+  <label class="ck"><input type="checkbox" id="c-guide" checked>App 参考线</label>
+  <label class="ck"><input type="checkbox" id="c-x">允许左右</label></div>
+<div class="bar" id="b-layer-row"><span class="lab">层</span><span id="b-layer"></span>
+  <span>缩放 <input type="range" id="r-s" min="50" max="150" step="1"> <b id="t-s"></b>%</span>
+  <button class="sm" id="b-s1">100%</button></div>
+<div class="bar"><span class="lab">微调</span>
+  <button class="sm" data-nudge="0,-10">上 10</button><button class="sm" data-nudge="0,-2">上 2</button>
+  <button class="sm" data-nudge="0,2">下 2</button><button class="sm" data-nudge="0,10">下 10</button>
+  <button class="sm" data-nudge="-2,0">左 2</button><button class="sm" data-nudge="2,0">右 2</button>
+  <button class="sm" id="b-reset">本尺寸复原</button><button class="sm" id="b-reset-all">全部复原</button></div>
+<div class="wrap">
+  <div id="stage"><canvas id="cv"></canvas><div id="sq"></div></div>
+  <div class="side">
+    <div class="box"><div id="msgs"></div><div class="pos" id="posline"></div></div>
+    <div class="box"><b>导出位置</b>（三部 × 三个尺寸全部，含没改的默认值）
+      <div class="bar"><button id="b-export">生成 JSON</button><button id="b-copy">复制</button><button id="b-dl">下载 .json</button></div>
+      <textarea id="ta" readonly placeholder="点「生成 JSON」"></textarea>
+      <details><summary class="info">导入之前导出的 JSON</summary>
+        <textarea id="ta-in" placeholder="粘贴 JSON 后点导入"></textarea><button class="sm" id="b-import">导入</button></details>
+    </div>
+    <div class="box info">参考线说明：<br>
+      3:4 卡片：虚线是 10% / 79% 安全带（1:1 方框任何裁法都看得到的范围），红色块是播放键区（右 30% × 下 25%），细框是 App 里四种 1:1 方框的裁切位置（只作参考）。<br>
+      9:16：分享图 / 锁屏，整张显示，没有额外参考线。2:3：和原版同比例的对照稿。<br>
+      「1:1 方框预览」按当前 3:4 卡片的位置实时裁出四种方框（含 21% 圆角），要改去 3:4 卡片里拖。</div>
+  </div>
+</div>
+</main>
+<script src="data.js?v=d453bf8e"></script>
+<script>
+(() => {
+const A = window.ADJ, K = A.k, SIDS = Object.keys(A.series);
+const SZ = [['x23', '2:3'], ['c11', '3:4 卡片'], ['m7', '9:16'], ['sq', '1:1 方框预览']];
+const LSK = 'narra-adj-' + A.v;
+const clone = o => JSON.parse(JSON.stringify(o));
+const defPos = () => Object.fromEntries(SIDS.map(s => [s, clone(A.series[s].def)]));
+let pos = defPos();
+try { const sv = JSON.parse(localStorage.getItem(LSK) || 'null'); if (sv && sv.pos) merge(sv.pos); } catch (e) {}
+const st = { sid: SIDS[0], sz: 'c11', base: 'plain', sel: null };
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const imgs = {};
+function img(src) {
+  if (!imgs[src]) { const im = new Image(); im.decoding = 'async'; imgs[src] = new Promise(r => { im.onload = () => r(im); im.onerror = () => r(null); }); im.src = src; }
+  return imgs[src];
+}
+function merge(p) {
+  for (const s in p) for (const z in p[s]) for (const l in p[s][z])
+    if (pos[s] && pos[s][z] && pos[s][z][l]) { const q = p[s][z][l]; pos[s][z][l] = { x: +q.x, y: +q.y, s: +(q.s || 1) }; }
+}
+function save() { try { localStorage.setItem(LSK, JSON.stringify({ pos })); } catch (e) {} }
+function btns(el, items, cur, fn) {
+  el.innerHTML = '';
+  for (const [k, t, tag] of items) { const b = document.createElement('button'); b.textContent = t; if (k === cur) b.className = 'on';
+    if (tag) { const s = document.createElement('span'); s.className = 'tag'; s.textContent = tag; b.appendChild(s); }
+    b.onclick = () => fn(k); el.appendChild(b); }
+}
+const changed = (s, z) => JSON.stringify(pos[s][z]) !== JSON.stringify(A.series[s].def[z]);
+function ui() {
+  btns(document.getElementById('b-sid'), SIDS.map(s => [s, A.series[s].name, ['x23', 'c11', 'm7'].some(z => changed(s, z)) ? '已改' : '']), st.sid, k => { st.sid = k; st.sel = null; ui(); draw(); });
+  btns(document.getElementById('b-sz'), SZ.map(([k, t]) => [k, t, k !== 'sq' && changed(st.sid, k) ? '已改' : '']), st.sz, k => { st.sz = k; ui(); draw(); });
+  btns(document.getElementById('b-base'), [['plain', '纯底图 + 新标题'], ['orig', '原版对照']], st.base, k => { st.base = k; ui(); draw(); });
+  const L = A.series[st.sid].layers;
+  if (!st.sel || !L.find(l => l.id === st.sel)) st.sel = L[L.length - 1].id;
+  btns(document.getElementById('b-layer'), L.map(l => [l.id, l.label]), st.sel, k => { st.sel = k; ui(); draw(); });
+  const z = st.sz === 'sq' ? 'c11' : st.sz, q = pos[st.sid][z][st.sel];
+  document.getElementById('r-s').value = Math.round(q.s * 100);
+  document.getElementById('t-s').textContent = Math.round(q.s * 100);
+}
+function layerBox(l, q) { return [q.x + l.gb[0] * q.s, q.y + l.gb[1] * q.s, q.x + l.gb[2] * q.s, q.y + l.gb[3] * q.s]; }
+async function compose(sid, z, base, c) {
+  const S = A.series[sid], [W, H] = A.sizes[z], b = S.bases[z];
+  c.width = Math.round(W * K); c.height = Math.round(H * K);
+  const x = c.getContext('2d');
+  const bi = await img(b[base]);
+  x.clearRect(0, 0, c.width, c.height);
+  if (bi) x.drawImage(bi, 0, 0, c.width, c.height);
+  if (base === 'orig') return;
+  for (const l of S.layers) {
+    const q = pos[sid][z][l.id], li = await img(l.src);
+    if (li) x.drawImage(li, q.x * K, q.y * K, l.w * q.s * K, l.h * q.s * K);
+    if (l.id === 'top' && b.fg) { const fg = await img(b.fg); if (fg) x.drawImage(fg, 0, 0, c.width, c.height); }
+  }
+}
+function rr(x, X, Y, w, r) {
+  x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + w, r); x.arcTo(X + w, Y + w, X, Y + w, r); x.arcTo(X, Y + w, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath();
+}
+let drawing = 0;
+async function draw() {
+  const my = ++drawing;
+  const sq = document.getElementById('sq');
+  if (st.sz === 'sq') {
+    cv.style.display = 'none'; sq.style.display = 'grid';
+    const off = document.createElement('canvas');
+    await compose(st.sid, 'c11', st.base, off);
+    if (my !== drawing) return;
+    sq.innerHTML = '';
+    const w = off.width, R = 12 / 56;
+    for (const fy of A.sq_focus) {
+      const f = document.createElement('figure'), c = document.createElement('canvas');
+      c.width = c.height = w; const x = c.getContext('2d');
+      const o = (off.height - w) * (1 + fy) / 2;
+      rr(x, 0, 0, w, R * w); x.clip(); x.drawImage(off, 0, o, w, w, 0, 0, w, w);
+      const cap = document.createElement('figcaption'); cap.textContent = `对焦 ${fy}（${{'-0.2': '题材格', '-0.53': '解锁弹窗', '-0.56': '迷你播放器', '-0.64': '继续收听'}[String(fy)] || ''}）`;
+      f.append(c, cap); sq.appendChild(f);
+    }
+    msgs(); return;
+  }
+  cv.style.display = 'block'; sq.style.display = 'none';
+  const off = document.createElement('canvas');
+  await compose(st.sid, st.sz, st.base, off);
+  if (my !== drawing) return;
+  cv.width = off.width; cv.height = off.height;
+  const vh = Math.max(320, window.innerHeight * 0.78), vw = Math.min(document.querySelector('main').clientWidth - 4, 620);
+  const sc = Math.min(vw / cv.width, vh / cv.height);
+  cv.style.width = Math.round(cv.width * sc) + 'px'; cv.style.height = Math.round(cv.height * sc) + 'px';
+  ctx.drawImage(off, 0, 0);
+  const [W, H] = A.sizes[st.sz];
+  if (document.getElementById('c-guide').checked && st.sz === 'c11') {
+    ctx.save(); ctx.lineWidth = 2;
+    ctx.fillStyle = 'rgba(255,60,60,.28)'; ctx.fillRect(0.7 * W * K, 0.75 * H * K, 0.3 * W * K, 0.25 * H * K);
+    ctx.fillStyle = '#ff8a7a'; ctx.font = '13px sans-serif'; ctx.fillText('播放键区', 0.72 * W * K, 0.75 * H * K + 16);
+    ctx.setLineDash([8, 6]); ctx.strokeStyle = 'rgba(120,255,200,.9)';
+    for (const f of [0.10, 0.79]) { ctx.beginPath(); ctx.moveTo(0, f * H * K); ctx.lineTo(W * K, f * H * K); ctx.stroke(); ctx.fillStyle = 'rgba(120,255,200,.95)'; ctx.fillText((f * 100) + '%', 4, f * H * K - 4); }
+    ctx.setLineDash([]); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(160,200,255,.55)';
+    for (const fy of A.sq_focus) { const o = (H - W) * (1 + fy) / 2; rr(ctx, 1, o * K + 1, W * K - 2, 12 / 56 * W * K); ctx.stroke(); }
+    ctx.restore();
+  }
+  if (st.base === 'plain') {   // 选中层的框
+    const l = A.series[st.sid].layers.find(l => l.id === st.sel), b = layerBox(l, pos[st.sid][st.sz][l.id]);
+    ctx.save(); ctx.strokeStyle = 'rgba(231,180,90,.9)'; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5;
+    ctx.strokeRect(b[0] * K, b[1] * K, (b[2] - b[0]) * K, (b[3] - b[1]) * K); ctx.restore();
+  }
+  msgs();
+}
+function msgs() {
+  const z = st.sz === 'sq' ? 'c11' : st.sz, [W, H] = A.sizes[z], S = A.series[st.sid], out = [];
+  if (st.base === 'orig') out.push(['info', '原版对照：显示线上原封面（新标题不叠），切回「纯底图 + 新标题」才能拖']);
+  for (const l of S.layers) {
+    const b = layerBox(l, pos[st.sid][z][l.id]);
+    const o = Math.round(Math.max(0, -b[0], -b[1], b[2] - W, b[3] - H));
+    if (o > 0) out.push(l.bleed_ok ? ['info', `${l.label}：照 2:3 原版出血（右 / 底边）${o}px`] : ['warn', `${l.label}：出画 ${o}px，字会被裁掉`]);
+    else out.push(['okc', `${l.label}：完整在画面里`]);
+    if (z === 'c11' && !l.bleed_ok && b[2] / W > 0.7 && b[3] / H > 0.75) out.push(['info', `${l.label}：压到播放键区（只作参考）`]);
+  }
+  document.getElementById('msgs').innerHTML = out.map(([c, t]) => `<div class="${c}">${t}</div>`).join('');
+  document.getElementById('posline').textContent = S.layers.map(l => { const q = pos[st.sid][z][l.id]; return `${l.id}: x ${Math.round(q.x)} · y ${Math.round(q.y)} · ${Math.round(q.s * 100)}%（${W}×${H}）`; }).join('\n');
+}
+// 拖动
+let drag = null;
+function pt(e) { const r = cv.getBoundingClientRect(), [W, H] = A.sizes[st.sz]; return [(e.clientX - r.left) / r.width * W, (e.clientY - r.top) / r.height * H]; }
+cv.addEventListener('pointerdown', e => {
+  if (st.sz === 'sq' || st.base !== 'plain') return;
+  const [fx, fy] = pt(e), S = A.series[st.sid];
+  const hit = [...S.layers].reverse().find(l => { const b = layerBox(l, pos[st.sid][st.sz][l.id]); return fx >= b[0] - 20 && fx <= b[2] + 20 && fy >= b[1] - 20 && fy <= b[3] + 20; });
+  if (hit) st.sel = hit.id;
+  const q = pos[st.sid][st.sz][st.sel];
+  drag = { fx, fy, x: q.x, y: q.y }; cv.setPointerCapture(e.pointerId); cv.classList.add('drag'); ui(); draw(); e.preventDefault();
+});
+cv.addEventListener('pointermove', e => {
+  if (!drag) return;
+  const [fx, fy] = pt(e), q = pos[st.sid][st.sz][st.sel];
+  q.y = Math.round(drag.y + fy - drag.fy);
+  if (document.getElementById('c-x').checked) q.x = Math.round(drag.x + fx - drag.fx);
+  draw(); e.preventDefault();
+});
+const end = () => { if (drag) { drag = null; cv.classList.remove('drag'); save(); ui(); } };
+cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+document.getElementById('r-s').addEventListener('input', e => {
+  const z = st.sz === 'sq' ? 'c11' : st.sz, l = A.series[st.sid].layers.find(l => l.id === st.sel), q = pos[st.sid][z][st.sel], s2 = e.target.value / 100;
+  const cx = q.x + (l.gb[0] + l.gb[2]) / 2 * q.s, cy = q.y + (l.gb[1] + l.gb[3]) / 2 * q.s;   // 以字形中心缩放
+  q.x = Math.round(cx - (l.gb[0] + l.gb[2]) / 2 * s2); q.y = Math.round(cy - (l.gb[1] + l.gb[3]) / 2 * s2); q.s = s2;
+  document.getElementById('t-s').textContent = Math.round(s2 * 100); save(); draw();
+});
+document.getElementById('r-s').addEventListener('change', ui);
+document.getElementById('b-s1').onclick = () => { const r = document.getElementById('r-s'); r.value = 100; r.dispatchEvent(new Event('input')); ui(); };
+document.querySelectorAll('[data-nudge]').forEach(b => b.onclick = () => {
+  const z = st.sz === 'sq' ? 'c11' : st.sz, [dx, dy] = b.dataset.nudge.split(',').map(Number), q = pos[st.sid][z][st.sel];
+  q.x += dx; q.y += dy; save(); ui(); draw();
+});
+document.getElementById('b-reset').onclick = () => { const z = st.sz === 'sq' ? 'c11' : st.sz; pos[st.sid][z] = clone(A.series[st.sid].def[z]); save(); ui(); draw(); };
+document.getElementById('b-reset-all').onclick = () => { if (confirm('三部剧所有尺寸都回到默认位置？')) { pos = defPos(); save(); ui(); draw(); } };
+document.getElementById('c-guide').onchange = draw;
+function exportJson() {
+  const p = {};
+  for (const s of SIDS) { p[s] = {}; for (const z of ['x23', 'c11', 'm7']) { p[s][z] = {}; for (const l in pos[s][z]) { const q = pos[s][z][l]; p[s][z][l] = { x: Math.round(q.x), y: Math.round(q.y), s: Math.round(q.s * 1000) / 1000 }; } } }
+  return JSON.stringify({ v: A.v, card_t: A.card_t, exported: new Date().toISOString(), pos: p }, null, 1);
+}
+document.getElementById('b-export').onclick = () => { document.getElementById('ta').value = exportJson(); };
+document.getElementById('b-copy').onclick = async () => {
+  const ta = document.getElementById('ta'); if (!ta.value) ta.value = exportJson();
+  try { await navigator.clipboard.writeText(ta.value); alert('已复制'); } catch (e) { ta.removeAttribute('readonly'); ta.select(); document.execCommand('copy'); ta.setAttribute('readonly', ''); alert('已复制（如果没成功，手动全选复制）'); }
+};
+document.getElementById('b-dl').onclick = () => {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([exportJson()], { type: 'application/json' }));
+  a.download = 'narra-cover-pos-' + A.v + '.json'; a.click();
+};
+document.getElementById('b-import').onclick = () => {
+  try { const j = JSON.parse(document.getElementById('ta-in').value); merge(j.pos || {}); save(); ui(); draw(); alert('已导入'); } catch (e) { alert('JSON 格式不对：' + e.message); }
+};
+window.addEventListener('resize', () => draw());
+for (const s of SIDS) for (const l of A.series[s].layers) img(l.src);
+ui(); draw();
+})();
+</script>
+</body></html>
