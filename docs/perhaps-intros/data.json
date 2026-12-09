@@ -493,7 +493,7 @@
     "zh": "黛芬·哈罗只剩九十九天可活。"
    },
    {
-    "s": 4.66,
+    "s": 4.7,
     "e": 7.4,
     "who": "KNOX",
     "en": "You're shaking, Harrow. You never shake.",
@@ -507,70 +507,70 @@
     "zh": "她用自己的戒指，陷害了那个小提琴手。"
    },
    {
-    "s": 10.44,
-    "e": 13.82,
+    "s": 10.48,
+    "e": 13.78,
     "who": "THE PAGE",
     "en": "And the man holding her was written to ruin her.",
     "zh": "而抱着她的这个男人，被写来毁掉她。"
    },
    {
-    "s": 14.38,
-    "e": 15.46,
+    "s": 14.0,
+    "e": 15.22,
     "who": "YOU",
     "en": "Not this time.",
     "zh": "这次不会了。"
    },
    {
-    "s": 15.78,
-    "e": 17.08,
+    "s": 15.76,
+    "e": 17.1,
     "who": "THE PAGE",
     "en": "Three minutes remained.",
     "zh": "还剩三分钟。"
    },
    {
-    "s": 19.68,
-    "e": 21.16,
+    "s": 19.51,
+    "e": 20.89,
     "who": "KNOX",
     "en": "Looking for something, Harrow?",
     "zh": "在找什么吗，哈罗？"
    },
    {
-    "s": 21.36,
-    "e": 24.36,
+    "s": 21.11,
+    "e": 24.07,
     "who": "THE PAGE",
     "en": "Delphine lied as easily as she breathed.",
     "zh": "黛芬撒谎，就像呼吸一样自然。"
    },
    {
-    "s": 24.86,
-    "e": 27.38,
+    "s": 24.57,
+    "e": 27.09,
     "who": "YOU",
     "en": "I put it there. I'm taking it back.",
     "zh": "是我放进去的。我要把它拿回来。"
    },
    {
-    "s": 27.76,
-    "e": 28.44,
+    "s": 27.51,
+    "e": 28.15,
     "who": "THE PAGE",
     "en": "Deviation.",
     "zh": "偏离。"
    },
    {
-    "s": 28.54,
-    "e": 31.06,
+    "s": 28.21,
+    "e": 30.69,
     "who": "HUGO",
     "en": "Knox? Security's checking the musicians' cases!",
     "zh": "诺克斯？保安在查乐手的琴盒！"
    },
    {
-    "s": 31.92,
-    "e": 32.6,
+    "s": 31.06,
+    "e": 31.77,
     "who": "KNOX",
     "en": "Who are you?",
     "zh": "你是谁？"
    }
   ],
-  "cost": "440",
+  "cost": "577",
   "poster": true
  }
 ]
