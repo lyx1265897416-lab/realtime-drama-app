@@ -82,13 +82,13 @@ function drawCard(play){const s=D[cur]; if(!s)return; const keep=$('#v')&&$('#v'
   end.innerHTML=`<p>${T[L].your}</p>`+s.options.map(o=>`<button class="opt">${esc(o[L]||o.en)}</button>`).join('')+`<button class="replay" id="rp">${T[L].replay}</button>`;
   end.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{end.querySelectorAll('.opt').forEach(x=>x.style.opacity=x===b?1:.35)});
   $('#rp').onclick=()=>{end.hidden=true;v.currentTime=0;v.play()};
-  const go=()=>{tap.hidden=true;v.muted=false;v.play().catch(()=>{v.muted=true;v.play()})};
-  tap.onclick=go; v.onclick=()=>{if(v.paused)v.play();else v.pause()};
+  const go=()=>{tap.hidden=true;v.muted=false;v.play().catch(e=>{if(e&&e.name==='NotAllowedError'){v.muted=true;tap.hidden=false;v.play().catch(()=>{})}})};
+  tap.onclick=go; v.onclick=()=>{if(v.muted){go();return}if(v.paused)v.play();else v.pause()};
   v.ontimeupdate=()=>{if(!end.hidden){cap.innerHTML='';return}const t=v.currentTime,i=s.caps.findIndex(c=>t>=c.s&&t<c.e),c=s.caps[i];
     cap.innerHTML=c?`${c.who?`<small>${esc(c.who)}</small>`:''}${esc(c[L]||c.en)}`:'';
     document.querySelectorAll('.line').forEach(el=>el.dataset.on=(+el.dataset.i===i))};
   v.onended=()=>{cap.innerHTML='';end.hidden=false};
-  let retried=false; v.onerror=()=>{if(retried)return; retried=true; const t=v.currentTime||0, wasPlaying=!tap.hidden; v.src=v.src.split('&r=')[0]+'&r='+Date.now(); v.load(); v.addEventListener('loadedmetadata',()=>{v.currentTime=t; if(wasPlaying)v.play().catch(()=>{})},{once:true})};
+  let retried=false; v.onerror=()=>{if(retried)return; retried=true; const t=v.currentTime||0, wasPlaying=!tap.hidden; v.src=v.src.split('&r=')[0]+'&r='+Date.now(); v.muted=false; v.load(); v.addEventListener('loadedmetadata',()=>{v.currentTime=t; if(wasPlaying)go()},{once:true})};
   document.querySelectorAll('.line').forEach(el=>el.onclick=()=>{v.currentTime=s.caps[+el.dataset.i].s+.01;end.hidden=true;go()});
   if(keep!=null){v.currentTime=keep}
   if(play)go();
